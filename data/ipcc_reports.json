@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ipcc_ar6_wg1_summary",
+    "title": "IPCC AR6 Working Group I: Climate Change 2021 - The Physical Science Basis",
+    "source": "IPCC",
+    "type": "report",
+    "year": 2021,
+    "content": "\n            The Intergovernmental Panel on Climate Change (IPCC) Sixth Assessment Report Working Group I \n            contribution provides a comprehensive assessment of the physical science basis of climate change.\n            \n            Key Findings:\n            1. Global surface temperature has increased by approximately 1.1\u00b0C since 1850-1900.\n            2. Human influence has warmed the climate at a rate unprecedented in at least the last 2000 years.\n            3. Global warming of 1.5\u00b0C and 2\u00b0C will be exceeded during the 21st century unless deep \n               reductions in CO2 and other greenhouse gas emissions occur.\n            4. Many changes due to past and future greenhouse gas emissions are irreversible for \n               centuries to millennia, especially changes in the ocean, ice sheets and global sea level.\n            5. Limiting human-induced global warming requires limiting cumulative CO2 emissions, reaching \n               at least net zero CO2 emissions, along with strong reductions in other greenhouse gas emissions.\n            "
+  },
+  {
+    "id": "ipcc_ar6_wg2_summary",
+    "title": "IPCC AR6 Working Group II: Climate Change 2022 - Impacts, Adaptation and Vulnerability",
+    "source": "IPCC",
+    "type": "report",
+    "year": 2022,
+    "content": "\n            This report assesses the impacts of climate change, looking at ecosystems, biodiversity, \n            and human communities at global and regional levels. It also reviews vulnerabilities and \n            the capacities and limits of the natural world and human societies to adapt.\n            \n            Key Findings:\n            1. Climate change has caused substantial damages and increasingly irreversible losses.\n            2. Approximately 3.3 to 3.6 billion people live in contexts that are highly vulnerable to climate change.\n            3. Climate change impacts and risks are becoming increasingly complex and more difficult to manage.\n            4. Multiple climate hazards will occur simultaneously, and multiple climatic and non-climatic \n               risks will interact, resulting in compounding overall risk.\n            5. Near-term actions that limit global warming to close to 1.5\u00b0C would substantially reduce \n               projected losses and damages related to climate change in human systems and ecosystems.\n            "
+  },
+  {
+    "id": "ipcc_ar6_wg3_summary",
+    "title": "IPCC AR6 Working Group III: Climate Change 2022 - Mitigation of Climate Change",
+    "source": "IPCC",
+    "type": "report",
+    "year": 2022,
+    "content": "\n            This report provides an updated global assessment of climate change mitigation progress and \n            pledges, and examines the sources of global emissions. It explains developments in emission \n            reduction and mitigation efforts, assessing the impact of national climate pledges in relation \n            to long-term emissions goals.\n            \n            Key Findings:\n            1. Global greenhouse gas emissions have continued to increase, with unequal historical and \n               ongoing contributions arising from unsustainable energy use, land use and land-use change, \n               lifestyles and patterns of consumption and production.\n            2. Without immediate and deep emissions reductions across all sectors, limiting global warming \n               to 1.5\u00b0C is beyond reach.\n            3. There are options in all sectors to at least halve emissions by 2030.\n            4. Limiting warming to around 1.5\u00b0C requires global greenhouse gas emissions to peak before 2025 \n               at the latest, and be reduced by 43% by 2030.\n            5. The economic benefits of limiting warming to 2\u00b0C exceed the costs of mitigation in most of \n               the literature.\n            "
+  }
+]

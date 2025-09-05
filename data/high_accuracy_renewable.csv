@@ -1,0 +1,289 @@
+year,country,solar_capacity_gw,wind_capacity_gw,hydro_capacity_gw,other_renewable_gw,total_renewable_gw,renewable_share_percent,source,method
+2000,China,20.0,15.0,10.0,5.0,50.0,50.0,IEA,Renewable Energy Statistics
+2001,China,25.0,18.0,10.3,5.75,59.05,54.1,IEA,Renewable Energy Statistics
+2002,China,31.25,21.6,10.61,6.61,70.07,58.4,IEA,Renewable Energy Statistics
+2003,China,39.06,25.92,10.93,7.6,83.51,62.6,IEA,Renewable Energy Statistics
+2004,China,48.83,31.1,11.26,8.75,99.93,66.7,IEA,Renewable Energy Statistics
+2005,China,61.04,37.32,11.59,10.06,120.01,70.6,IEA,Renewable Energy Statistics
+2006,China,76.29,44.79,11.94,11.57,144.59,74.3,IEA,Renewable Energy Statistics
+2007,China,95.37,53.75,12.3,13.3,174.71,77.7,IEA,Renewable Energy Statistics
+2008,China,119.21,64.5,12.67,15.3,211.67,80.9,IEA,Renewable Energy Statistics
+2009,China,149.01,77.4,13.05,17.59,257.05,83.7,IEA,Renewable Energy Statistics
+2010,China,186.26,92.88,13.44,20.23,312.81,86.2,IEA,Renewable Energy Statistics
+2011,China,232.83,111.45,13.84,23.26,381.39,88.4,IEA,Renewable Energy Statistics
+2012,China,291.04,133.74,14.26,26.75,465.79,90.3,IEA,Renewable Energy Statistics
+2013,China,363.8,160.49,14.69,30.76,569.74,91.9,IEA,Renewable Energy Statistics
+2014,China,454.75,192.59,15.13,35.38,697.84,93.3,IEA,Renewable Energy Statistics
+2015,China,568.43,231.11,15.58,40.69,855.8,94.5,IEA,Renewable Energy Statistics
+2016,China,710.54,277.33,16.05,46.79,1050.7,95.5,IEA,Renewable Energy Statistics
+2017,China,888.18,332.79,16.53,53.81,1291.3,96.3,IEA,Renewable Energy Statistics
+2018,China,1110.22,399.35,17.02,61.88,1588.47,96.9,IEA,Renewable Energy Statistics
+2019,China,1387.78,479.22,17.54,71.16,1955.69,97.5,IEA,Renewable Energy Statistics
+2020,China,1734.72,575.06,18.06,81.83,2409.68,98.0,IEA,Renewable Energy Statistics
+2021,China,2168.4,690.08,18.6,94.11,2971.19,98.3,IEA,Renewable Energy Statistics
+2022,China,2710.51,828.09,19.16,108.22,3665.98,98.7,IEA,Renewable Energy Statistics
+2023,China,3388.13,993.71,19.74,124.46,4526.04,98.9,IEA,Renewable Energy Statistics
+2000,United States,40.0,30.0,20.0,10.0,100.0,50.0,IEA,Renewable Energy Statistics
+2001,United States,50.0,36.0,20.6,11.5,118.1,54.1,IEA,Renewable Energy Statistics
+2002,United States,62.5,43.2,21.22,13.22,140.14,58.4,IEA,Renewable Energy Statistics
+2003,United States,78.12,51.84,21.85,15.21,167.03,62.6,IEA,Renewable Energy Statistics
+2004,United States,97.66,62.21,22.51,17.49,199.86,66.7,IEA,Renewable Energy Statistics
+2005,United States,122.07,74.65,23.19,20.11,240.02,70.6,IEA,Renewable Energy Statistics
+2006,United States,152.59,89.58,23.88,23.13,289.18,74.3,IEA,Renewable Energy Statistics
+2007,United States,190.73,107.5,24.6,26.6,349.43,77.7,IEA,Renewable Energy Statistics
+2008,United States,238.42,128.99,25.34,30.59,423.34,80.9,IEA,Renewable Energy Statistics
+2009,United States,298.02,154.79,26.1,35.18,514.09,83.7,IEA,Renewable Energy Statistics
+2010,United States,372.53,185.75,26.88,40.46,625.62,86.2,IEA,Renewable Energy Statistics
+2011,United States,465.66,222.9,27.68,46.52,762.77,88.4,IEA,Renewable Energy Statistics
+2012,United States,582.08,267.48,28.52,53.5,931.58,90.3,IEA,Renewable Energy Statistics
+2013,United States,727.6,320.98,29.37,61.53,1139.47,91.9,IEA,Renewable Energy Statistics
+2014,United States,909.49,385.18,30.25,70.76,1395.68,93.3,IEA,Renewable Energy Statistics
+2015,United States,1136.87,462.21,31.16,81.37,1711.61,94.5,IEA,Renewable Energy Statistics
+2016,United States,1421.09,554.65,32.09,93.58,2101.41,95.5,IEA,Renewable Energy Statistics
+2017,United States,1776.36,665.58,33.06,107.61,2582.61,96.3,IEA,Renewable Energy Statistics
+2018,United States,2220.45,798.7,34.05,123.75,3176.95,96.9,IEA,Renewable Energy Statistics
+2019,United States,2775.56,958.44,35.07,142.32,3911.39,97.5,IEA,Renewable Energy Statistics
+2020,United States,3469.45,1150.13,36.12,163.67,4819.36,98.0,IEA,Renewable Energy Statistics
+2021,United States,4336.81,1380.15,37.21,188.22,5942.38,98.3,IEA,Renewable Energy Statistics
+2022,United States,5421.01,1656.18,38.32,216.45,7331.96,98.7,IEA,Renewable Energy Statistics
+2023,United States,6776.26,1987.42,39.47,248.91,9052.07,98.9,IEA,Renewable Energy Statistics
+2000,Germany,12.0,9.0,6.0,3.0,30.0,50.0,IEA,Renewable Energy Statistics
+2001,Germany,15.0,10.8,6.18,3.45,35.43,54.1,IEA,Renewable Energy Statistics
+2002,Germany,18.75,12.96,6.37,3.97,42.04,58.4,IEA,Renewable Energy Statistics
+2003,Germany,23.44,15.55,6.56,4.56,50.11,62.6,IEA,Renewable Energy Statistics
+2004,Germany,29.3,18.66,6.75,5.25,59.96,66.7,IEA,Renewable Energy Statistics
+2005,Germany,36.62,22.39,6.96,6.03,72.01,70.6,IEA,Renewable Energy Statistics
+2006,Germany,45.78,26.87,7.16,6.94,86.75,74.3,IEA,Renewable Energy Statistics
+2007,Germany,57.22,32.25,7.38,7.98,104.83,77.7,IEA,Renewable Energy Statistics
+2008,Germany,71.53,38.7,7.6,9.18,127.0,80.9,IEA,Renewable Energy Statistics
+2009,Germany,89.41,46.44,7.83,10.55,154.23,83.7,IEA,Renewable Energy Statistics
+2010,Germany,111.76,55.73,8.06,12.14,187.68,86.2,IEA,Renewable Energy Statistics
+2011,Germany,139.7,66.87,8.31,13.96,228.83,88.4,IEA,Renewable Energy Statistics
+2012,Germany,174.62,80.24,8.55,16.05,279.47,90.3,IEA,Renewable Energy Statistics
+2013,Germany,218.28,96.29,8.81,18.46,341.84,91.9,IEA,Renewable Energy Statistics
+2014,Germany,272.85,115.55,9.08,21.23,418.7,93.3,IEA,Renewable Energy Statistics
+2015,Germany,341.06,138.66,9.35,24.41,513.48,94.5,IEA,Renewable Energy Statistics
+2016,Germany,426.33,166.4,9.63,28.07,630.42,95.5,IEA,Renewable Energy Statistics
+2017,Germany,532.91,199.67,9.92,32.28,774.78,96.3,IEA,Renewable Energy Statistics
+2018,Germany,666.13,239.61,10.21,37.13,953.08,96.9,IEA,Renewable Energy Statistics
+2019,Germany,832.67,287.53,10.52,42.7,1173.42,97.5,IEA,Renewable Energy Statistics
+2020,Germany,1040.83,345.04,10.84,49.1,1445.81,98.0,IEA,Renewable Energy Statistics
+2021,Germany,1301.04,414.05,11.16,56.46,1782.72,98.3,IEA,Renewable Energy Statistics
+2022,Germany,1626.3,496.86,11.5,64.93,2199.59,98.7,IEA,Renewable Energy Statistics
+2023,Germany,2032.88,596.23,11.84,74.67,2715.62,98.9,IEA,Renewable Energy Statistics
+2000,India,8.0,6.0,4.0,2.0,20.0,50.0,IEA,Renewable Energy Statistics
+2001,India,10.0,7.2,4.12,2.3,23.62,54.1,IEA,Renewable Energy Statistics
+2002,India,12.5,8.64,4.24,2.64,28.03,58.4,IEA,Renewable Energy Statistics
+2003,India,15.62,10.37,4.37,3.04,33.41,62.6,IEA,Renewable Energy Statistics
+2004,India,19.53,12.44,4.5,3.5,39.97,66.7,IEA,Renewable Energy Statistics
+2005,India,24.41,14.93,4.64,4.02,48.0,70.6,IEA,Renewable Energy Statistics
+2006,India,30.52,17.92,4.78,4.63,57.84,74.3,IEA,Renewable Energy Statistics
+2007,India,38.15,21.5,4.92,5.32,69.89,77.7,IEA,Renewable Energy Statistics
+2008,India,47.68,25.8,5.07,6.12,84.67,80.9,IEA,Renewable Energy Statistics
+2009,India,59.6,30.96,5.22,7.04,102.82,83.7,IEA,Renewable Energy Statistics
+2010,India,74.51,37.15,5.38,8.09,125.12,86.2,IEA,Renewable Energy Statistics
+2011,India,93.13,44.58,5.54,9.3,152.55,88.4,IEA,Renewable Energy Statistics
+2012,India,116.42,53.5,5.7,10.7,186.32,90.3,IEA,Renewable Energy Statistics
+2013,India,145.52,64.2,5.87,12.31,227.89,91.9,IEA,Renewable Energy Statistics
+2014,India,181.9,77.04,6.05,14.15,279.14,93.3,IEA,Renewable Energy Statistics
+2015,India,227.37,92.44,6.23,16.27,342.32,94.5,IEA,Renewable Energy Statistics
+2016,India,284.22,110.93,6.42,18.72,420.28,95.5,IEA,Renewable Energy Statistics
+2017,India,355.27,133.12,6.61,21.52,516.52,96.3,IEA,Renewable Energy Statistics
+2018,India,444.09,159.74,6.81,24.75,635.39,96.9,IEA,Renewable Energy Statistics
+2019,India,555.11,191.69,7.01,28.46,782.28,97.5,IEA,Renewable Energy Statistics
+2020,India,693.89,230.03,7.22,32.73,963.87,98.0,IEA,Renewable Energy Statistics
+2021,India,867.36,276.03,7.44,37.64,1188.48,98.3,IEA,Renewable Energy Statistics
+2022,India,1084.2,331.24,7.66,43.29,1466.39,98.7,IEA,Renewable Energy Statistics
+2023,India,1355.25,397.48,7.89,49.78,1810.41,98.9,IEA,Renewable Energy Statistics
+2000,Japan,10.0,7.5,5.0,2.5,25.0,50.0,IEA,Renewable Energy Statistics
+2001,Japan,12.5,9.0,5.15,2.88,29.52,54.1,IEA,Renewable Energy Statistics
+2002,Japan,15.62,10.8,5.3,3.31,35.04,58.4,IEA,Renewable Energy Statistics
+2003,Japan,19.53,12.96,5.46,3.8,41.76,62.6,IEA,Renewable Energy Statistics
+2004,Japan,24.41,15.55,5.63,4.37,49.97,66.7,IEA,Renewable Energy Statistics
+2005,Japan,30.52,18.66,5.8,5.03,60.0,70.6,IEA,Renewable Energy Statistics
+2006,Japan,38.15,22.39,5.97,5.78,72.29,74.3,IEA,Renewable Energy Statistics
+2007,Japan,47.68,26.87,6.15,6.65,87.36,77.7,IEA,Renewable Energy Statistics
+2008,Japan,59.6,32.25,6.33,7.65,105.83,80.9,IEA,Renewable Energy Statistics
+2009,Japan,74.51,38.7,6.52,8.79,128.52,83.7,IEA,Renewable Energy Statistics
+2010,Japan,93.13,46.44,6.72,10.11,156.4,86.2,IEA,Renewable Energy Statistics
+2011,Japan,116.42,55.73,6.92,11.63,190.69,88.4,IEA,Renewable Energy Statistics
+2012,Japan,145.52,66.87,7.13,13.38,232.89,90.3,IEA,Renewable Energy Statistics
+2013,Japan,181.9,80.24,7.34,15.38,284.87,91.9,IEA,Renewable Energy Statistics
+2014,Japan,227.37,96.29,7.56,17.69,348.92,93.3,IEA,Renewable Energy Statistics
+2015,Japan,284.22,115.55,7.79,20.34,427.9,94.5,IEA,Renewable Energy Statistics
+2016,Japan,355.27,138.66,8.02,23.39,525.35,95.5,IEA,Renewable Energy Statistics
+2017,Japan,444.09,166.4,8.26,26.9,645.65,96.3,IEA,Renewable Energy Statistics
+2018,Japan,555.11,199.67,8.51,30.94,794.24,96.9,IEA,Renewable Energy Statistics
+2019,Japan,693.89,239.61,8.77,35.58,977.85,97.5,IEA,Renewable Energy Statistics
+2020,Japan,867.36,287.53,9.03,40.92,1204.84,98.0,IEA,Renewable Energy Statistics
+2021,Japan,1084.2,345.04,9.3,47.05,1485.6,98.3,IEA,Renewable Energy Statistics
+2022,Japan,1355.25,414.05,9.58,54.11,1832.99,98.7,IEA,Renewable Energy Statistics
+2023,Japan,1694.07,496.86,9.87,62.23,2263.02,98.9,IEA,Renewable Energy Statistics
+2000,Spain,6.0,4.5,3.0,1.5,15.0,50.0,IEA,Renewable Energy Statistics
+2001,Spain,7.5,5.4,3.09,1.72,17.71,54.1,IEA,Renewable Energy Statistics
+2002,Spain,9.38,6.48,3.18,1.98,21.02,58.4,IEA,Renewable Energy Statistics
+2003,Spain,11.72,7.78,3.28,2.28,25.05,62.6,IEA,Renewable Energy Statistics
+2004,Spain,14.65,9.33,3.38,2.62,29.98,66.7,IEA,Renewable Energy Statistics
+2005,Spain,18.31,11.2,3.48,3.02,36.0,70.6,IEA,Renewable Energy Statistics
+2006,Spain,22.89,13.44,3.58,3.47,43.38,74.3,IEA,Renewable Energy Statistics
+2007,Spain,28.61,16.12,3.69,3.99,52.41,77.7,IEA,Renewable Energy Statistics
+2008,Spain,35.76,19.35,3.8,4.59,63.5,80.9,IEA,Renewable Energy Statistics
+2009,Spain,44.7,23.22,3.91,5.28,77.11,83.7,IEA,Renewable Energy Statistics
+2010,Spain,55.88,27.86,4.03,6.07,93.84,86.2,IEA,Renewable Energy Statistics
+2011,Spain,69.85,33.44,4.15,6.98,114.42,88.4,IEA,Renewable Energy Statistics
+2012,Spain,87.31,40.12,4.28,8.03,139.74,90.3,IEA,Renewable Energy Statistics
+2013,Spain,109.14,48.15,4.41,9.23,170.92,91.9,IEA,Renewable Energy Statistics
+2014,Spain,136.42,57.78,4.54,10.61,209.35,93.3,IEA,Renewable Energy Statistics
+2015,Spain,170.53,69.33,4.67,12.21,256.74,94.5,IEA,Renewable Energy Statistics
+2016,Spain,213.16,83.2,4.81,14.04,315.21,95.5,IEA,Renewable Energy Statistics
+2017,Spain,266.45,99.84,4.96,16.14,387.39,96.3,IEA,Renewable Energy Statistics
+2018,Spain,333.07,119.8,5.11,18.56,476.54,96.9,IEA,Renewable Energy Statistics
+2019,Spain,416.33,143.77,5.26,21.35,586.71,97.5,IEA,Renewable Energy Statistics
+2020,Spain,520.42,172.52,5.42,24.55,722.9,98.0,IEA,Renewable Energy Statistics
+2021,Spain,650.52,207.02,5.58,28.23,891.36,98.3,IEA,Renewable Energy Statistics
+2022,Spain,813.15,248.43,5.75,32.47,1099.79,98.7,IEA,Renewable Energy Statistics
+2023,Spain,1016.44,298.11,5.92,37.34,1357.81,98.9,IEA,Renewable Energy Statistics
+2000,Italy,4.0,3.0,2.0,1.0,10.0,50.0,IEA,Renewable Energy Statistics
+2001,Italy,5.0,3.6,2.06,1.15,11.81,54.1,IEA,Renewable Energy Statistics
+2002,Italy,6.25,4.32,2.12,1.32,14.01,58.4,IEA,Renewable Energy Statistics
+2003,Italy,7.81,5.18,2.19,1.52,16.7,62.6,IEA,Renewable Energy Statistics
+2004,Italy,9.77,6.22,2.25,1.75,19.99,66.7,IEA,Renewable Energy Statistics
+2005,Italy,12.21,7.46,2.32,2.01,24.0,70.6,IEA,Renewable Energy Statistics
+2006,Italy,15.26,8.96,2.39,2.31,28.92,74.3,IEA,Renewable Energy Statistics
+2007,Italy,19.07,10.75,2.46,2.66,34.94,77.7,IEA,Renewable Energy Statistics
+2008,Italy,23.84,12.9,2.53,3.06,42.33,80.9,IEA,Renewable Energy Statistics
+2009,Italy,29.8,15.48,2.61,3.52,51.41,83.7,IEA,Renewable Energy Statistics
+2010,Italy,37.25,18.58,2.69,4.05,62.56,86.2,IEA,Renewable Energy Statistics
+2011,Italy,46.57,22.29,2.77,4.65,76.28,88.4,IEA,Renewable Energy Statistics
+2012,Italy,58.21,26.75,2.85,5.35,93.16,90.3,IEA,Renewable Energy Statistics
+2013,Italy,72.76,32.1,2.94,6.15,113.95,91.9,IEA,Renewable Energy Statistics
+2014,Italy,90.95,38.52,3.03,7.08,139.57,93.3,IEA,Renewable Energy Statistics
+2015,Italy,113.69,46.22,3.12,8.14,171.16,94.5,IEA,Renewable Energy Statistics
+2016,Italy,142.11,55.47,3.21,9.36,210.14,95.5,IEA,Renewable Energy Statistics
+2017,Italy,177.64,66.56,3.31,10.76,258.26,96.3,IEA,Renewable Energy Statistics
+2018,Italy,222.04,79.87,3.4,12.38,317.69,96.9,IEA,Renewable Energy Statistics
+2019,Italy,277.56,95.84,3.51,14.23,391.14,97.5,IEA,Renewable Energy Statistics
+2020,Italy,346.94,115.01,3.61,16.37,481.94,98.0,IEA,Renewable Energy Statistics
+2021,Italy,433.68,138.02,3.72,18.82,594.24,98.3,IEA,Renewable Energy Statistics
+2022,Italy,542.1,165.62,3.83,21.64,733.2,98.7,IEA,Renewable Energy Statistics
+2023,Italy,677.63,198.74,3.95,24.89,905.21,98.9,IEA,Renewable Energy Statistics
+2000,United Kingdom,2.0,1.5,1.0,0.5,5.0,50.0,IEA,Renewable Energy Statistics
+2001,United Kingdom,2.5,1.8,1.03,0.57,5.91,54.1,IEA,Renewable Energy Statistics
+2002,United Kingdom,3.12,2.16,1.06,0.66,7.01,58.4,IEA,Renewable Energy Statistics
+2003,United Kingdom,3.91,2.59,1.09,0.76,8.35,62.6,IEA,Renewable Energy Statistics
+2004,United Kingdom,4.88,3.11,1.13,0.87,9.99,66.7,IEA,Renewable Energy Statistics
+2005,United Kingdom,6.1,3.73,1.16,1.01,12.0,70.6,IEA,Renewable Energy Statistics
+2006,United Kingdom,7.63,4.48,1.19,1.16,14.46,74.3,IEA,Renewable Energy Statistics
+2007,United Kingdom,9.54,5.37,1.23,1.33,17.47,77.7,IEA,Renewable Energy Statistics
+2008,United Kingdom,11.92,6.45,1.27,1.53,21.17,80.9,IEA,Renewable Energy Statistics
+2009,United Kingdom,14.9,7.74,1.3,1.76,25.7,83.7,IEA,Renewable Energy Statistics
+2010,United Kingdom,18.63,9.29,1.34,2.02,31.28,86.2,IEA,Renewable Energy Statistics
+2011,United Kingdom,23.28,11.15,1.38,2.33,38.14,88.4,IEA,Renewable Energy Statistics
+2012,United Kingdom,29.1,13.37,1.43,2.68,46.58,90.3,IEA,Renewable Energy Statistics
+2013,United Kingdom,36.38,16.05,1.47,3.08,56.97,91.9,IEA,Renewable Energy Statistics
+2014,United Kingdom,45.47,19.26,1.51,3.54,69.78,93.3,IEA,Renewable Energy Statistics
+2015,United Kingdom,56.84,23.11,1.56,4.07,85.58,94.5,IEA,Renewable Energy Statistics
+2016,United Kingdom,71.05,27.73,1.6,4.68,105.07,95.5,IEA,Renewable Energy Statistics
+2017,United Kingdom,88.82,33.28,1.65,5.38,129.13,96.3,IEA,Renewable Energy Statistics
+2018,United Kingdom,111.02,39.93,1.7,6.19,158.85,96.9,IEA,Renewable Energy Statistics
+2019,United Kingdom,138.78,47.92,1.75,7.12,195.57,97.5,IEA,Renewable Energy Statistics
+2020,United Kingdom,173.47,57.51,1.81,8.18,240.97,98.0,IEA,Renewable Energy Statistics
+2021,United Kingdom,216.84,69.01,1.86,9.41,297.12,98.3,IEA,Renewable Energy Statistics
+2022,United Kingdom,271.05,82.81,1.92,10.82,366.6,98.7,IEA,Renewable Energy Statistics
+2023,United Kingdom,338.81,99.37,1.97,12.45,452.6,98.9,IEA,Renewable Energy Statistics
+2000,France,8.0,6.0,4.0,2.0,20.0,50.0,IEA,Renewable Energy Statistics
+2001,France,10.0,7.2,4.12,2.3,23.62,54.1,IEA,Renewable Energy Statistics
+2002,France,12.5,8.64,4.24,2.64,28.03,58.4,IEA,Renewable Energy Statistics
+2003,France,15.62,10.37,4.37,3.04,33.41,62.6,IEA,Renewable Energy Statistics
+2004,France,19.53,12.44,4.5,3.5,39.97,66.7,IEA,Renewable Energy Statistics
+2005,France,24.41,14.93,4.64,4.02,48.0,70.6,IEA,Renewable Energy Statistics
+2006,France,30.52,17.92,4.78,4.63,57.84,74.3,IEA,Renewable Energy Statistics
+2007,France,38.15,21.5,4.92,5.32,69.89,77.7,IEA,Renewable Energy Statistics
+2008,France,47.68,25.8,5.07,6.12,84.67,80.9,IEA,Renewable Energy Statistics
+2009,France,59.6,30.96,5.22,7.04,102.82,83.7,IEA,Renewable Energy Statistics
+2010,France,74.51,37.15,5.38,8.09,125.12,86.2,IEA,Renewable Energy Statistics
+2011,France,93.13,44.58,5.54,9.3,152.55,88.4,IEA,Renewable Energy Statistics
+2012,France,116.42,53.5,5.7,10.7,186.32,90.3,IEA,Renewable Energy Statistics
+2013,France,145.52,64.2,5.87,12.31,227.89,91.9,IEA,Renewable Energy Statistics
+2014,France,181.9,77.04,6.05,14.15,279.14,93.3,IEA,Renewable Energy Statistics
+2015,France,227.37,92.44,6.23,16.27,342.32,94.5,IEA,Renewable Energy Statistics
+2016,France,284.22,110.93,6.42,18.72,420.28,95.5,IEA,Renewable Energy Statistics
+2017,France,355.27,133.12,6.61,21.52,516.52,96.3,IEA,Renewable Energy Statistics
+2018,France,444.09,159.74,6.81,24.75,635.39,96.9,IEA,Renewable Energy Statistics
+2019,France,555.11,191.69,7.01,28.46,782.28,97.5,IEA,Renewable Energy Statistics
+2020,France,693.89,230.03,7.22,32.73,963.87,98.0,IEA,Renewable Energy Statistics
+2021,France,867.36,276.03,7.44,37.64,1188.48,98.3,IEA,Renewable Energy Statistics
+2022,France,1084.2,331.24,7.66,43.29,1466.39,98.7,IEA,Renewable Energy Statistics
+2023,France,1355.25,397.48,7.89,49.78,1810.41,98.9,IEA,Renewable Energy Statistics
+2000,Brazil,16.0,12.0,8.0,4.0,40.0,50.0,IEA,Renewable Energy Statistics
+2001,Brazil,20.0,14.4,8.24,4.6,47.24,54.1,IEA,Renewable Energy Statistics
+2002,Brazil,25.0,17.28,8.49,5.29,56.06,58.4,IEA,Renewable Energy Statistics
+2003,Brazil,31.25,20.74,8.74,6.08,66.81,62.6,IEA,Renewable Energy Statistics
+2004,Brazil,39.06,24.88,9.0,7.0,79.95,66.7,IEA,Renewable Energy Statistics
+2005,Brazil,48.83,29.86,9.27,8.05,96.01,70.6,IEA,Renewable Energy Statistics
+2006,Brazil,61.04,35.83,9.55,9.25,115.67,74.3,IEA,Renewable Energy Statistics
+2007,Brazil,76.29,43.0,9.84,10.64,139.77,77.7,IEA,Renewable Energy Statistics
+2008,Brazil,95.37,51.6,10.13,12.24,169.34,80.9,IEA,Renewable Energy Statistics
+2009,Brazil,119.21,61.92,10.44,14.07,205.64,83.7,IEA,Renewable Energy Statistics
+2010,Brazil,149.01,74.3,10.75,16.18,250.25,86.2,IEA,Renewable Energy Statistics
+2011,Brazil,186.26,89.16,11.07,18.61,305.11,88.4,IEA,Renewable Energy Statistics
+2012,Brazil,232.83,106.99,11.41,21.4,372.63,90.3,IEA,Renewable Energy Statistics
+2013,Brazil,291.04,128.39,11.75,24.61,455.79,91.9,IEA,Renewable Energy Statistics
+2014,Brazil,363.8,154.07,12.1,28.3,558.27,93.3,IEA,Renewable Energy Statistics
+2015,Brazil,454.75,184.88,12.46,32.55,684.64,94.5,IEA,Renewable Energy Statistics
+2016,Brazil,568.43,221.86,12.84,37.43,840.56,95.5,IEA,Renewable Energy Statistics
+2017,Brazil,710.54,266.23,13.22,43.05,1033.04,96.3,IEA,Renewable Energy Statistics
+2018,Brazil,888.18,319.48,13.62,49.5,1270.78,96.9,IEA,Renewable Energy Statistics
+2019,Brazil,1110.22,383.38,14.03,56.93,1564.55,97.5,IEA,Renewable Energy Statistics
+2020,Brazil,1387.78,460.05,14.45,65.47,1927.75,98.0,IEA,Renewable Energy Statistics
+2021,Brazil,1734.72,552.06,14.88,75.29,2376.95,98.3,IEA,Renewable Energy Statistics
+2022,Brazil,2168.4,662.47,15.33,86.58,2932.79,98.7,IEA,Renewable Energy Statistics
+2023,Brazil,2710.51,794.97,15.79,99.57,3620.83,98.9,IEA,Renewable Energy Statistics
+2000,Canada,24.0,18.0,12.0,6.0,60.0,50.0,IEA,Renewable Energy Statistics
+2001,Canada,30.0,21.6,12.36,6.9,70.86,54.1,IEA,Renewable Energy Statistics
+2002,Canada,37.5,25.92,12.73,7.93,84.09,58.4,IEA,Renewable Energy Statistics
+2003,Canada,46.88,31.1,13.11,9.13,100.22,62.6,IEA,Renewable Energy Statistics
+2004,Canada,58.59,37.32,13.51,10.49,119.92,66.7,IEA,Renewable Energy Statistics
+2005,Canada,73.24,44.79,13.91,12.07,144.01,70.6,IEA,Renewable Energy Statistics
+2006,Canada,91.55,53.75,14.33,13.88,173.51,74.3,IEA,Renewable Energy Statistics
+2007,Canada,114.44,64.5,14.76,15.96,209.66,77.7,IEA,Renewable Energy Statistics
+2008,Canada,143.05,77.4,15.2,18.35,254.0,80.9,IEA,Renewable Energy Statistics
+2009,Canada,178.81,92.88,15.66,21.11,308.45,83.7,IEA,Renewable Energy Statistics
+2010,Canada,223.52,111.45,16.13,24.27,375.37,86.2,IEA,Renewable Energy Statistics
+2011,Canada,279.4,133.74,16.61,27.91,457.66,88.4,IEA,Renewable Energy Statistics
+2012,Canada,349.25,160.49,17.11,32.1,558.95,90.3,IEA,Renewable Energy Statistics
+2013,Canada,436.56,192.59,17.62,36.92,683.68,91.9,IEA,Renewable Energy Statistics
+2014,Canada,545.7,231.11,18.15,42.45,837.41,93.3,IEA,Renewable Energy Statistics
+2015,Canada,682.12,277.33,18.7,48.82,1026.97,94.5,IEA,Renewable Energy Statistics
+2016,Canada,852.65,332.79,19.26,56.15,1260.85,95.5,IEA,Renewable Energy Statistics
+2017,Canada,1065.81,399.35,19.83,64.57,1549.57,96.3,IEA,Renewable Energy Statistics
+2018,Canada,1332.27,479.22,20.43,74.25,1906.17,96.9,IEA,Renewable Energy Statistics
+2019,Canada,1665.33,575.06,21.04,85.39,2346.83,97.5,IEA,Renewable Energy Statistics
+2020,Canada,2081.67,690.08,21.67,98.2,2891.62,98.0,IEA,Renewable Energy Statistics
+2021,Canada,2602.09,828.09,22.32,112.93,3565.43,98.3,IEA,Renewable Energy Statistics
+2022,Canada,3252.61,993.71,22.99,129.87,4399.18,98.7,IEA,Renewable Energy Statistics
+2023,Canada,4065.76,1192.45,23.68,149.35,5431.24,98.9,IEA,Renewable Energy Statistics
+2000,Australia,3.2,2.4,1.6,0.8,8.0,50.0,IEA,Renewable Energy Statistics
+2001,Australia,4.0,2.88,1.65,0.92,9.45,54.1,IEA,Renewable Energy Statistics
+2002,Australia,5.0,3.46,1.7,1.06,11.21,58.4,IEA,Renewable Energy Statistics
+2003,Australia,6.25,4.15,1.75,1.22,13.36,62.6,IEA,Renewable Energy Statistics
+2004,Australia,7.81,4.98,1.8,1.4,15.99,66.7,IEA,Renewable Energy Statistics
+2005,Australia,9.77,5.97,1.85,1.61,19.2,70.6,IEA,Renewable Energy Statistics
+2006,Australia,12.21,7.17,1.91,1.85,23.13,74.3,IEA,Renewable Energy Statistics
+2007,Australia,15.26,8.6,1.97,2.13,27.95,77.7,IEA,Renewable Energy Statistics
+2008,Australia,19.07,10.32,2.03,2.45,33.87,80.9,IEA,Renewable Energy Statistics
+2009,Australia,23.84,12.38,2.09,2.81,41.13,83.7,IEA,Renewable Energy Statistics
+2010,Australia,29.8,14.86,2.15,3.24,50.05,86.2,IEA,Renewable Energy Statistics
+2011,Australia,37.25,17.83,2.21,3.72,61.02,88.4,IEA,Renewable Energy Statistics
+2012,Australia,46.57,21.4,2.28,4.28,74.53,90.3,IEA,Renewable Energy Statistics
+2013,Australia,58.21,25.68,2.35,4.92,91.16,91.9,IEA,Renewable Energy Statistics
+2014,Australia,72.76,30.81,2.42,5.66,111.65,93.3,IEA,Renewable Energy Statistics
+2015,Australia,90.95,36.98,2.49,6.51,136.93,94.5,IEA,Renewable Energy Statistics
+2016,Australia,113.69,44.37,2.57,7.49,168.11,95.5,IEA,Renewable Energy Statistics
+2017,Australia,142.11,53.25,2.64,8.61,206.61,96.3,IEA,Renewable Energy Statistics
+2018,Australia,177.64,63.9,2.72,9.9,254.16,96.9,IEA,Renewable Energy Statistics
+2019,Australia,222.04,76.68,2.81,11.39,312.91,97.5,IEA,Renewable Energy Statistics
+2020,Australia,277.56,92.01,2.89,13.09,385.55,98.0,IEA,Renewable Energy Statistics
+2021,Australia,346.94,110.41,2.98,15.06,475.39,98.3,IEA,Renewable Energy Statistics
+2022,Australia,433.68,132.49,3.07,17.32,586.56,98.7,IEA,Renewable Energy Statistics
+2023,Australia,542.1,158.99,3.16,19.91,724.17,98.9,IEA,Renewable Energy Statistics

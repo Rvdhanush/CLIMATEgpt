@@ -1,0 +1,545 @@
+year,country,co2_emissions_mt,per_capita_emissions,population_millions,source,method
+1990,China,2491.36,2.08,1200.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,China,2605.83,2.15,1212.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,China,2564.15,2.09,1224.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,China,2805.38,2.27,1236.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,China,2823.55,2.26,1248.7,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,China,2730.57,2.17,1261.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,China,3006.64,2.36,1273.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,China,3083.74,2.4,1286.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,China,3083.07,2.37,1299.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,China,3181.02,2.42,1312.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,China,3158.59,2.38,1325.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,China,3425.96,2.56,1338.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,China,3786.18,2.8,1352.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,China,3846.07,2.82,1365.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,China,4011.27,2.91,1379.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,China,4116.01,2.95,1393.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,China,4548.64,3.23,1407.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,China,4627.75,3.26,1421.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,China,4645.09,3.24,1435.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,China,5114.7,3.53,1449.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,China,5279.23,3.61,1464.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,China,5084.15,3.44,1478.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,China,5485.38,3.67,1493.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,China,5328.31,3.53,1508.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,China,5729.66,3.76,1523.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,China,5282.03,3.43,1538.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,China,5614.34,3.61,1554.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,China,5832.98,3.72,1569.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,China,5640.85,3.56,1585.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,China,5772.1,3.6,1601.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,China,5422.92,3.35,1617.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,China,5659.71,3.46,1633.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,China,5955.92,3.61,1649.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,China,5824.07,3.49,1666.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,United States,4764.88,19.06,250.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,United States,5087.06,20.25,251.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,United States,5382.87,21.32,252.5,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,United States,5073.56,19.99,253.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,United States,5241.8,20.55,255.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,United States,5338.82,20.83,256.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,United States,5476.26,21.26,257.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,United States,5096.06,19.68,258.9,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,United States,5384.33,20.69,260.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,United States,5425.52,20.75,261.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,United States,5633.85,21.44,262.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,United States,5368.58,20.33,264.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,United States,5512.59,20.77,265.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,United States,5783.1,21.68,266.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,United States,5633.34,21.01,268.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,United States,5856.89,21.74,269.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,United States,5694.36,21.03,270.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,United States,5525.87,20.31,272.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,United States,5685.17,20.79,273.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,United States,5800.47,21.1,274.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,United States,5512.54,19.96,276.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,United States,5487.86,19.77,277.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,United States,5480.57,19.64,279.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,United States,5377.65,19.18,280.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,United States,5445.61,19.33,281.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,United States,5531.71,19.53,283.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,United States,5192.96,18.25,284.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,United States,5285.34,18.48,286.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,United States,5541.8,19.28,287.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,United States,5190.58,17.97,288.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,United States,5290.4,18.22,290.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,United States,5113.83,17.52,291.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,United States,5130.25,17.49,293.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,United States,5110.17,17.34,294.7,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,India,787.66,0.88,900.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,India,850.99,0.94,909.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,India,870.03,0.95,918.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,India,969.18,1.05,927.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,India,1036.6,1.11,936.5,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,India,971.84,1.03,945.9,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,India,1049.02,1.1,955.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,India,1074.59,1.11,964.9,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,India,1088.43,1.12,974.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,India,1136.53,1.15,984.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,India,1204.53,1.21,994.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,India,1136.11,1.13,1004.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,India,1286.67,1.27,1014.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,India,1291.82,1.26,1024.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,India,1300.63,1.26,1034.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,India,1449.58,1.39,1044.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,India,1430.12,1.36,1055.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,India,1527.95,1.43,1065.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,India,1547.89,1.44,1076.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,India,1550.66,1.43,1087.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,India,1584.25,1.44,1098.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,India,1622.21,1.46,1109.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,India,1665.53,1.49,1120.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,India,1800.55,1.59,1131.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,India,1766.28,1.55,1142.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,India,1794.96,1.56,1154.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,India,1901.41,1.63,1165.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,India,1883.61,1.6,1177.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,India,2018.72,1.7,1189.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,India,1998.07,1.66,1201.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,India,1999.21,1.65,1213.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,India,2155.95,1.76,1225.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,India,2125.5,1.72,1237.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,India,2116.92,1.69,1249.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,Russia,2510.59,16.74,150.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,Russia,2560.01,16.98,150.7,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,Russia,2533.69,16.72,151.5,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,Russia,2544.64,16.71,152.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,Russia,2634.77,17.22,153.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,Russia,2769.45,18.01,153.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,Russia,2983.38,19.3,154.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,Russia,2820.64,18.16,155.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,Russia,2916.25,18.68,156.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,Russia,3038.53,19.37,156.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,Russia,2870.83,18.21,157.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,Russia,3123.6,19.71,158.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,Russia,3073.0,19.3,159.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,Russia,3198.33,19.98,160.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,Russia,3148.0,19.57,160.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,Russia,3248.21,20.09,161.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,Russia,3250.49,20.01,162.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,Russia,3279.06,20.08,163.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,Russia,3450.85,21.03,164.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,Russia,3389.78,20.56,164.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,Russia,3415.46,20.61,165.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,Russia,3439.63,20.65,166.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,Russia,3545.6,21.18,167.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,Russia,3518.82,20.92,168.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,Russia,3723.96,22.03,169.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,Russia,3571.63,21.02,169.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,Russia,3947.23,23.11,170.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,Russia,3776.91,22.01,171.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,Russia,3872.94,22.45,172.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,Russia,4038.14,23.3,173.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,Russia,3763.02,21.6,174.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,Russia,4072.56,23.26,175.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,Russia,4061.45,23.08,176.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,Russia,4183.16,23.66,176.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,Japan,1190.44,9.52,125.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,Japan,1221.28,9.72,125.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,Japan,1186.36,9.4,126.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,Japan,1255.64,9.9,126.9,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,Japan,1306.81,10.25,127.5,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,Japan,1339.16,10.45,128.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,Japan,1422.18,11.04,128.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,Japan,1413.25,10.92,129.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,Japan,1351.77,10.39,130.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,Japan,1413.17,10.81,130.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,Japan,1489.57,11.34,131.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,Japan,1456.18,11.03,132.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,Japan,1431.57,10.79,132.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,Japan,1516.78,11.37,133.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,Japan,1569.82,11.71,134.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,Japan,1565.64,11.62,134.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,Japan,1510.02,11.15,135.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,Japan,1675.27,12.31,136.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,Japan,1611.22,11.78,136.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,Japan,1685.5,12.26,137.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,Japan,1692.56,12.26,138.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,Japan,1727.6,12.45,138.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,Japan,1682.41,12.06,139.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,Japan,1737.16,12.39,140.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,Japan,1832.18,13.0,140.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,Japan,1686.47,11.91,141.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,Japan,1840.03,12.93,142.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,Japan,1916.55,13.4,143.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,Japan,1954.49,13.6,143.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,Japan,1893.02,13.1,144.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,Japan,1895.5,13.06,145.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,Japan,1948.91,13.36,145.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,Japan,2009.45,13.7,146.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,Japan,2047.39,13.89,147.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,Germany,1135.0,14.19,80.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,Germany,1157.82,14.4,80.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,Germany,1144.92,14.17,80.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,Germany,1156.5,14.24,81.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,Germany,1186.59,14.54,81.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,Germany,1160.87,14.15,82.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,Germany,1140.35,13.83,82.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,Germany,1117.43,13.49,82.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,Germany,1112.19,13.36,83.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,Germany,1048.0,12.52,83.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,Germany,1130.89,13.45,84.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,Germany,1099.13,13.01,84.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,Germany,1103.85,13.0,84.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,Germany,1092.99,12.8,85.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,Germany,1055.23,12.3,85.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,Germany,1038.71,12.05,86.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,Germany,1010.41,11.66,86.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,Germany,1122.26,12.89,87.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,Germany,1049.59,11.99,87.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,Germany,1070.76,12.17,88.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,Germany,974.77,11.03,88.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,Germany,1031.72,11.61,88.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,Germany,1031.93,11.56,89.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,Germany,1020.85,11.38,89.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,Germany,1039.62,11.53,90.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,Germany,1008.22,11.13,90.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,Germany,1046.09,11.49,91.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,Germany,1033.95,11.3,91.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,Germany,973.94,10.59,92.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,Germany,1015.26,10.98,92.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,Germany,977.02,10.52,92.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,Germany,960.14,10.28,93.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,Germany,985.46,10.5,93.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,Germany,975.37,10.34,94.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,Iran,288.58,4.81,60.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,Iran,306.4,5.08,60.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,Iran,302.34,4.99,60.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,Iran,326.1,5.35,60.9,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,Iran,331.44,5.41,61.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,Iran,338.28,5.5,61.5,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,Iran,331.35,5.36,61.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,Iran,334.29,5.38,62.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,Iran,346.45,5.55,62.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,Iran,348.5,5.55,62.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,Iran,345.59,5.48,63.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,Iran,380.16,6.0,63.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,Iran,378.16,5.94,63.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,Iran,375.7,5.87,64.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,Iran,378.71,5.89,64.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,Iran,389.02,6.02,64.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,Iran,384.32,5.91,65.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,Iran,386.62,5.92,65.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,Iran,417.99,6.37,65.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,Iran,402.01,6.09,66.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,Iran,417.09,6.29,66.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,Iran,394.95,5.93,66.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,Iran,453.04,6.77,67.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,Iran,441.5,6.56,67.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,Iran,425.87,6.3,67.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,Iran,454.83,6.69,68.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,Iran,458.88,6.72,68.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,Iran,447.63,6.52,68.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,Iran,456.88,6.62,69.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,Iran,463.79,6.69,69.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,Iran,475.93,6.83,69.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,Iran,481.69,6.88,70.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,Iran,493.0,7.0,70.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,Iran,513.92,7.27,70.7,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,South Korea,372.46,8.28,45.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,South Korea,424.79,9.39,45.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,South Korea,427.86,9.41,45.5,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,South Korea,435.2,9.53,45.7,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,South Korea,441.02,9.61,45.9,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,South Korea,434.69,9.42,46.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,South Korea,469.91,10.13,46.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,South Korea,468.77,10.06,46.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,South Korea,463.85,9.9,46.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,South Korea,457.98,9.73,47.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,South Korea,485.6,10.27,47.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,South Korea,479.36,10.08,47.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,South Korea,504.78,10.57,47.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,South Korea,493.24,10.27,48.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,South Korea,509.1,10.55,48.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,South Korea,495.88,10.23,48.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,South Korea,520.43,10.68,48.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,South Korea,553.41,11.3,49.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,South Korea,563.4,11.44,49.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,South Korea,543.36,10.98,49.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,South Korea,584.41,11.75,49.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,South Korea,558.44,11.18,50.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,South Korea,563.86,11.23,50.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,South Korea,597.54,11.84,50.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,South Korea,606.16,11.95,50.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,South Korea,619.5,12.15,51.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,South Korea,597.23,11.66,51.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,South Korea,640.16,12.43,51.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,South Korea,624.65,12.07,51.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,South Korea,629.48,12.1,52.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,South Korea,650.94,12.46,52.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,South Korea,665.48,12.67,52.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,South Korea,642.54,12.17,52.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,South Korea,701.94,13.23,53.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,Saudi Arabia,250.5,12.52,20.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,Saudi Arabia,261.12,12.99,20.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,Saudi Arabia,256.4,12.69,20.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,Saudi Arabia,259.27,12.77,20.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,Saudi Arabia,271.56,13.31,20.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,Saudi Arabia,274.89,13.41,20.5,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,Saudi Arabia,269.98,13.1,20.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,Saudi Arabia,295.8,14.28,20.7,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,Saudi Arabia,280.14,13.46,20.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,Saudi Arabia,280.93,13.43,20.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,Saudi Arabia,303.03,14.41,21.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,Saudi Arabia,299.27,14.16,21.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,Saudi Arabia,315.92,14.88,21.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,Saudi Arabia,298.98,14.01,21.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,Saudi Arabia,322.22,15.02,21.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,Saudi Arabia,319.22,14.81,21.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,Saudi Arabia,320.47,14.79,21.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,Saudi Arabia,325.1,14.93,21.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,Saudi Arabia,347.71,15.89,21.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,Saudi Arabia,341.46,15.53,22.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,Saudi Arabia,344.63,15.6,22.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,Saudi Arabia,343.73,15.48,22.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,Saudi Arabia,345.65,15.49,22.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,Saudi Arabia,372.78,16.62,22.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,Saudi Arabia,395.85,17.56,22.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,Saudi Arabia,361.92,15.97,22.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,Saudi Arabia,365.17,16.04,22.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,Saudi Arabia,381.52,16.67,22.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,Saudi Arabia,404.8,17.6,23.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,Saudi Arabia,382.87,16.57,23.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,Saudi Arabia,394.17,16.97,23.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,Saudi Arabia,385.46,16.51,23.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,Saudi Arabia,412.0,17.56,23.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,Saudi Arabia,421.59,17.88,23.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,Indonesia,192.57,0.96,200.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,Indonesia,207.23,1.03,201.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,Indonesia,213.31,1.06,202.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,Indonesia,217.73,1.07,203.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,Indonesia,214.87,1.05,204.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,Indonesia,223.42,1.09,205.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,Indonesia,228.93,1.11,206.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,Indonesia,229.96,1.11,207.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,Indonesia,238.57,1.15,208.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,Indonesia,234.66,1.12,209.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,Indonesia,239.11,1.14,210.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,Indonesia,245.22,1.16,211.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,Indonesia,234.64,1.11,212.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,Indonesia,254.21,1.19,213.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,Indonesia,266.51,1.24,214.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,Indonesia,273.84,1.27,215.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,Indonesia,254.91,1.18,216.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,Indonesia,281.55,1.29,217.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,Indonesia,278.86,1.27,218.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,Indonesia,264.02,1.2,219.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,Indonesia,287.48,1.3,221.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,Indonesia,278.15,1.25,222.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,Indonesia,273.46,1.23,223.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,Indonesia,301.4,1.34,224.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,Indonesia,297.28,1.32,225.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,Indonesia,295.69,1.31,226.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,Indonesia,297.49,1.31,227.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,Indonesia,321.45,1.4,228.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,Indonesia,306.17,1.33,230.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,Indonesia,316.53,1.37,231.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,Indonesia,310.8,1.34,232.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,Indonesia,323.34,1.39,233.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,Indonesia,323.37,1.38,234.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,Indonesia,322.26,1.37,235.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,Canada,486.75,16.22,30.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,Canada,517.92,17.18,30.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,Canada,552.04,18.22,30.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,Canada,520.26,17.08,30.5,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,Canada,535.27,17.49,30.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,Canada,549.39,17.86,30.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,Canada,534.62,17.3,30.9,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,Canada,566.02,18.22,31.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,Canada,593.9,19.02,31.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,Canada,603.79,19.24,31.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,Canada,572.37,18.15,31.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,Canada,594.66,18.76,31.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,Canada,620.2,19.47,31.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,Canada,620.84,19.4,32.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,Canada,631.29,19.62,32.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,Canada,667.07,20.63,32.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,Canada,645.25,19.86,32.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,Canada,665.03,20.37,32.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,Canada,645.15,19.66,32.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,Canada,704.36,21.36,33.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,Canada,691.46,20.86,33.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,Canada,659.9,19.81,33.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,Canada,715.14,21.36,33.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,Canada,716.15,21.28,33.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,Canada,735.12,21.74,33.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,Canada,759.7,22.35,34.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,Canada,777.88,22.78,34.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,Canada,786.1,22.9,34.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,Canada,765.03,22.18,34.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,Canada,785.42,22.66,34.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,Canada,765.12,21.96,34.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,Canada,848.86,24.24,35.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,Canada,806.99,22.93,35.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,Canada,839.52,23.74,35.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,Brazil,292.62,1.95,150.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,Brazil,314.22,2.08,150.7,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,Brazil,312.53,2.06,151.5,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,Brazil,310.84,2.04,152.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,Brazil,332.57,2.17,153.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,Brazil,307.35,2.0,153.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,Brazil,335.96,2.17,154.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,Brazil,347.29,2.24,155.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,Brazil,339.91,2.18,156.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,Brazil,361.22,2.3,156.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,Brazil,371.74,2.36,157.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,Brazil,372.55,2.35,158.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,Brazil,358.7,2.25,159.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,Brazil,382.89,2.39,160.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,Brazil,379.77,2.36,160.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,Brazil,390.57,2.42,161.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,Brazil,415.38,2.56,162.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,Brazil,404.35,2.48,163.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,Brazil,394.43,2.4,164.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,Brazil,406.13,2.46,164.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,Brazil,420.39,2.54,165.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,Brazil,434.83,2.61,166.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,Brazil,417.22,2.49,167.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,Brazil,444.02,2.64,168.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,Brazil,445.02,2.63,169.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,Brazil,437.17,2.57,169.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,Brazil,415.77,2.43,170.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,Brazil,452.8,2.64,171.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,Brazil,475.49,2.76,172.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,Brazil,461.03,2.66,173.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,Brazil,494.55,2.84,174.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,Brazil,478.57,2.73,175.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,Brazil,496.49,2.82,176.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,Brazil,506.17,2.86,176.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,South Africa,387.48,9.69,40.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,South Africa,413.15,10.28,40.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,South Africa,399.51,9.89,40.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,South Africa,430.35,10.6,40.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,South Africa,442.64,10.85,40.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,South Africa,448.98,10.95,41.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,South Africa,435.24,10.56,41.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,South Africa,452.05,10.91,41.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,South Africa,464.75,11.16,41.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,South Africa,470.77,11.25,41.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,South Africa,470.9,11.2,42.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,South Africa,449.4,10.64,42.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,South Africa,499.1,11.75,42.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,South Africa,487.26,11.42,42.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,South Africa,479.17,11.17,42.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,South Africa,506.88,11.76,43.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,South Africa,527.26,12.17,43.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,South Africa,505.1,11.6,43.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,South Africa,527.19,12.05,43.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,South Africa,548.38,12.47,44.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,South Africa,573.76,12.98,44.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,South Africa,563.74,12.69,44.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,South Africa,562.02,12.59,44.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,South Africa,605.65,13.5,44.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,South Africa,580.06,12.87,45.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,South Africa,609.67,13.45,45.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,South Africa,599.26,13.16,45.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,South Africa,644.92,14.09,45.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,South Africa,623.22,13.55,46.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,South Africa,636.43,13.77,46.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,South Africa,655.36,14.11,46.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,South Africa,626.38,13.42,46.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,South Africa,636.41,13.56,46.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,South Africa,658.56,13.97,47.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,Turkey,202.44,3.37,60.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,Turkey,194.32,3.22,60.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,Turkey,214.23,3.54,60.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,Turkey,216.19,3.55,60.9,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,Turkey,214.05,3.5,61.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,Turkey,226.06,3.67,61.5,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,Turkey,219.12,3.54,61.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,Turkey,233.12,3.75,62.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,Turkey,233.3,3.74,62.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,Turkey,224.89,3.58,62.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,Turkey,229.64,3.64,63.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,Turkey,240.62,3.8,63.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,Turkey,255.74,4.01,63.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,Turkey,252.04,3.94,64.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,Turkey,260.54,4.05,64.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,Turkey,253.34,3.92,64.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,Turkey,266.11,4.09,65.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,Turkey,271.62,4.16,65.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,Turkey,263.51,4.01,65.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,Turkey,266.92,4.05,66.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,Turkey,281.88,4.25,66.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,Turkey,283.9,4.26,66.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,Turkey,290.09,4.33,67.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,Turkey,294.72,4.38,67.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,Turkey,310.93,4.6,67.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,Turkey,287.78,4.23,68.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,Turkey,297.49,4.36,68.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,Turkey,300.0,4.37,68.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,Turkey,323.27,4.69,69.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,Turkey,326.67,4.71,69.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,Turkey,335.32,4.81,69.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,Turkey,325.63,4.65,70.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,Turkey,309.1,4.39,70.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,Turkey,337.6,4.77,70.7,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,Australia,354.94,17.75,20.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,Australia,357.86,17.8,20.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,Australia,371.43,18.39,20.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,Australia,357.33,17.6,20.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,Australia,393.02,19.26,20.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,Australia,390.23,19.03,20.5,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,Australia,395.03,19.17,20.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,Australia,405.48,19.58,20.7,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,Australia,417.03,20.04,20.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,Australia,400.79,19.16,20.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,Australia,451.39,21.47,21.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,Australia,424.76,20.1,21.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,Australia,445.05,20.96,21.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,Australia,421.1,19.73,21.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,Australia,456.84,21.3,21.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,Australia,442.56,20.53,21.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,Australia,449.94,20.77,21.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,Australia,478.37,21.97,21.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,Australia,482.1,22.04,21.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,Australia,476.47,21.67,22.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,Australia,488.5,22.11,22.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,Australia,502.09,22.61,22.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,Australia,499.64,22.39,22.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,Australia,540.87,24.11,22.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,Australia,512.28,22.72,22.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,Australia,551.56,24.35,22.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,Australia,544.35,23.91,22.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,Australia,563.86,24.64,22.9,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,Australia,548.17,23.84,23.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,Australia,549.5,23.77,23.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,Australia,527.88,22.73,23.2,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,Australia,555.72,23.81,23.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,Australia,589.06,25.11,23.5,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,Australia,565.63,23.99,23.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1990,United Kingdom,689.11,11.49,60.0,Global Carbon Project,Fossil Fuel + Land Use Change
+1991,United Kingdom,684.83,11.36,60.3,Global Carbon Project,Fossil Fuel + Land Use Change
+1992,United Kingdom,679.91,11.22,60.6,Global Carbon Project,Fossil Fuel + Land Use Change
+1993,United Kingdom,701.05,11.51,60.9,Global Carbon Project,Fossil Fuel + Land Use Change
+1994,United Kingdom,733.64,11.99,61.2,Global Carbon Project,Fossil Fuel + Land Use Change
+1995,United Kingdom,667.99,10.86,61.5,Global Carbon Project,Fossil Fuel + Land Use Change
+1996,United Kingdom,632.41,10.23,61.8,Global Carbon Project,Fossil Fuel + Land Use Change
+1997,United Kingdom,661.45,10.65,62.1,Global Carbon Project,Fossil Fuel + Land Use Change
+1998,United Kingdom,651.03,10.43,62.4,Global Carbon Project,Fossil Fuel + Land Use Change
+1999,United Kingdom,655.92,10.45,62.8,Global Carbon Project,Fossil Fuel + Land Use Change
+2000,United Kingdom,658.88,10.45,63.1,Global Carbon Project,Fossil Fuel + Land Use Change
+2001,United Kingdom,644.21,10.16,63.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2002,United Kingdom,613.89,9.64,63.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2003,United Kingdom,674.6,10.54,64.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2004,United Kingdom,611.86,9.51,64.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2005,United Kingdom,626.49,9.69,64.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2006,United Kingdom,664.36,10.22,65.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2007,United Kingdom,656.35,10.05,65.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2008,United Kingdom,650.65,9.91,65.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2009,United Kingdom,637.92,9.67,66.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2010,United Kingdom,630.65,9.51,66.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2011,United Kingdom,615.43,9.24,66.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2012,United Kingdom,608.23,9.08,67.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2013,United Kingdom,630.8,9.37,67.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2014,United Kingdom,614.33,9.08,67.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2015,United Kingdom,605.53,8.91,68.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2016,United Kingdom,609.6,8.92,68.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2017,United Kingdom,625.48,9.11,68.6,Global Carbon Project,Fossil Fuel + Land Use Change
+2018,United Kingdom,614.52,8.91,69.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2019,United Kingdom,615.62,8.88,69.3,Global Carbon Project,Fossil Fuel + Land Use Change
+2020,United Kingdom,607.94,8.72,69.7,Global Carbon Project,Fossil Fuel + Land Use Change
+2021,United Kingdom,574.3,8.2,70.0,Global Carbon Project,Fossil Fuel + Land Use Change
+2022,United Kingdom,565.08,8.03,70.4,Global Carbon Project,Fossil Fuel + Land Use Change
+2023,United Kingdom,574.0,8.11,70.7,Global Carbon Project,Fossil Fuel + Land Use Change

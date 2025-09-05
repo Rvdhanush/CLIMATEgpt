@@ -1,0 +1,41 @@
+{
+  "rcp26": {
+    "name": "RCP 2.6 - Low Emissions",
+    "description": "Strong mitigation scenario",
+    "warming_2100": 1.0,
+    "warming_2050": 0.8,
+    "warming_2030": 0.6,
+    "sea_level_rise_2100": 0.4,
+    "co2_emissions_2030": 20000,
+    "co2_emissions_2050": 5000,
+    "co2_emissions_2100": 0,
+    "confidence": "High",
+    "source": "IPCC AR6 WG1"
+  },
+  "rcp45": {
+    "name": "RCP 4.5 - Intermediate Emissions",
+    "description": "Moderate mitigation scenario",
+    "warming_2100": 2.1,
+    "warming_2050": 1.4,
+    "warming_2030": 1.0,
+    "sea_level_rise_2100": 0.6,
+    "co2_emissions_2030": 35000,
+    "co2_emissions_2050": 25000,
+    "co2_emissions_2100": 15000,
+    "confidence": "High",
+    "source": "IPCC AR6 WG1"
+  },
+  "rcp85": {
+    "name": "RCP 8.5 - High Emissions",
+    "description": "Business as usual scenario",
+    "warming_2100": 4.4,
+    "warming_2050": 2.0,
+    "warming_2030": 1.2,
+    "sea_level_rise_2100": 1.0,
+    "co2_emissions_2030": 50000,
+    "co2_emissions_2050": 60000,
+    "co2_emissions_2100": 80000,
+    "confidence": "High",
+    "source": "IPCC AR6 WG1"
+  }
+}

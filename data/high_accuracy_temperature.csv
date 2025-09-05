@@ -1,0 +1,2263 @@
+year,country,temperature_celsius,anomaly,uncertainty,source,method
+1850,Global,13.759,-0.141,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1851,Global,13.87,-0.03,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1852,Global,13.773,-0.127,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1853,Global,14.003,0.103,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1854,Global,14.004,0.104,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1855,Global,14.059,0.159,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1856,Global,13.924,0.024,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1857,Global,13.973,0.073,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1858,Global,13.812,-0.088,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1859,Global,13.926,0.026,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1860,Global,13.912,0.012,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1861,Global,13.989,0.089,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1862,Global,14.079,0.179,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1863,Global,13.96,0.06,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1864,Global,13.917,0.017,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1865,Global,13.775,-0.125,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1866,Global,14.028,0.128,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1867,Global,13.835,-0.065,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1868,Global,14.001,0.101,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1869,Global,14.028,0.128,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1870,Global,13.944,0.044,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1871,Global,14.008,0.108,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1872,Global,13.747,-0.153,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1873,Global,13.89,-0.01,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1874,Global,13.736,-0.164,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1875,Global,13.955,0.055,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1876,Global,13.965,0.065,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1877,Global,14.0,0.1,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1878,Global,13.85,-0.05,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1879,Global,13.775,-0.125,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1880,Global,13.954,0.054,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1881,Global,14.065,0.165,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1882,Global,14.075,0.175,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1883,Global,13.762,-0.138,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1884,Global,13.721,-0.179,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1885,Global,14.254,0.354,0.057,Berkeley Earth,Land-Ocean Temperature Index
+1886,Global,13.973,0.073,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1887,Global,14.003,0.103,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1888,Global,14.017,0.117,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1889,Global,13.989,0.089,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1890,Global,13.996,0.096,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1891,Global,13.849,-0.051,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1892,Global,13.812,-0.088,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1893,Global,14.004,0.104,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1894,Global,13.922,0.022,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1895,Global,13.725,-0.175,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1896,Global,13.989,0.089,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1897,Global,13.931,0.031,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1898,Global,13.917,0.017,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1899,Global,14.04,0.14,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1900,Global,14.135,0.235,0.055,Berkeley Earth,Land-Ocean Temperature Index
+1901,Global,13.965,0.065,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1902,Global,14.013,0.113,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1903,Global,13.951,0.051,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1904,Global,13.887,-0.013,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1905,Global,13.958,0.058,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1906,Global,14.064,0.164,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1907,Global,13.88,-0.02,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1908,Global,14.247,0.347,0.057,Berkeley Earth,Land-Ocean Temperature Index
+1909,Global,13.873,-0.027,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1910,Global,13.97,0.07,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1911,Global,14.017,0.117,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1912,Global,13.937,0.037,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1913,Global,14.073,0.173,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1914,Global,14.047,0.147,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1915,Global,14.35,0.45,0.059,Berkeley Earth,Land-Ocean Temperature Index
+1916,Global,14.081,0.181,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1917,Global,13.948,0.048,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1918,Global,13.717,-0.183,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1919,Global,13.896,-0.004,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1920,Global,13.836,-0.064,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1921,Global,13.894,-0.006,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1922,Global,14.103,0.203,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1923,Global,14.208,0.308,0.056,Berkeley Earth,Land-Ocean Temperature Index
+1924,Global,13.971,0.071,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1925,Global,14.068,0.168,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1926,Global,14.204,0.304,0.056,Berkeley Earth,Land-Ocean Temperature Index
+1927,Global,13.999,0.099,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1928,Global,13.995,0.095,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1929,Global,14.143,0.243,0.055,Berkeley Earth,Land-Ocean Temperature Index
+1930,Global,13.919,0.019,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1931,Global,14.003,0.103,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1932,Global,14.094,0.194,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1933,Global,14.108,0.208,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1934,Global,13.783,-0.117,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1935,Global,14.164,0.264,0.055,Berkeley Earth,Land-Ocean Temperature Index
+1936,Global,13.932,0.032,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1937,Global,14.038,0.138,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1938,Global,14.277,0.377,0.058,Berkeley Earth,Land-Ocean Temperature Index
+1939,Global,13.712,-0.188,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1940,Global,14.066,0.166,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1941,Global,13.926,0.026,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1942,Global,14.064,0.164,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1943,Global,14.048,0.148,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1944,Global,14.226,0.326,0.057,Berkeley Earth,Land-Ocean Temperature Index
+1945,Global,14.112,0.212,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1946,Global,13.887,-0.013,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1947,Global,13.963,0.063,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1948,Global,13.951,0.051,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1949,Global,14.042,0.142,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1950,Global,13.897,-0.003,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1951,Global,14.138,0.238,0.055,Berkeley Earth,Land-Ocean Temperature Index
+1952,Global,13.981,0.081,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1953,Global,13.989,0.089,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1954,Global,14.005,0.105,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1955,Global,13.867,-0.033,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1956,Global,13.94,0.04,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1957,Global,14.109,0.209,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1958,Global,14.235,0.335,0.057,Berkeley Earth,Land-Ocean Temperature Index
+1959,Global,13.991,0.091,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1960,Global,14.004,0.104,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1961,Global,13.989,0.089,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1962,Global,14.031,0.131,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1963,Global,14.088,0.188,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1964,Global,14.017,0.117,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1965,Global,14.008,0.108,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1966,Global,14.066,0.166,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1967,Global,14.036,0.136,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1968,Global,14.112,0.212,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1969,Global,14.012,0.112,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1970,Global,13.89,-0.01,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1971,Global,14.082,0.182,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1972,Global,14.098,0.198,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1973,Global,13.953,0.053,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1974,Global,14.132,0.232,0.055,Berkeley Earth,Land-Ocean Temperature Index
+1975,Global,14.032,0.132,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1976,Global,14.141,0.241,0.055,Berkeley Earth,Land-Ocean Temperature Index
+1977,Global,13.971,0.071,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1978,Global,13.929,0.029,0.051,Berkeley Earth,Land-Ocean Temperature Index
+1979,Global,14.097,0.197,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1980,Global,14.006,0.106,0.052,Berkeley Earth,Land-Ocean Temperature Index
+1981,Global,14.074,0.174,0.053,Berkeley Earth,Land-Ocean Temperature Index
+1982,Global,13.907,0.007,0.05,Berkeley Earth,Land-Ocean Temperature Index
+1983,Global,14.207,0.307,0.056,Berkeley Earth,Land-Ocean Temperature Index
+1984,Global,14.105,0.205,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1985,Global,14.088,0.188,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1986,Global,14.084,0.184,0.054,Berkeley Earth,Land-Ocean Temperature Index
+1987,Global,14.159,0.259,0.055,Berkeley Earth,Land-Ocean Temperature Index
+1988,Global,14.277,0.377,0.058,Berkeley Earth,Land-Ocean Temperature Index
+1989,Global,14.354,0.454,0.059,Berkeley Earth,Land-Ocean Temperature Index
+1990,Global,14.15,0.25,0.055,Berkeley Earth,Land-Ocean Temperature Index
+1991,Global,14.25,0.35,0.057,Berkeley Earth,Land-Ocean Temperature Index
+1992,Global,14.191,0.291,0.056,Berkeley Earth,Land-Ocean Temperature Index
+1993,Global,14.172,0.272,0.055,Berkeley Earth,Land-Ocean Temperature Index
+1994,Global,14.355,0.455,0.059,Berkeley Earth,Land-Ocean Temperature Index
+1995,Global,14.317,0.417,0.058,Berkeley Earth,Land-Ocean Temperature Index
+1996,Global,14.277,0.377,0.058,Berkeley Earth,Land-Ocean Temperature Index
+1997,Global,14.362,0.462,0.059,Berkeley Earth,Land-Ocean Temperature Index
+1998,Global,14.417,0.517,0.06,Berkeley Earth,Land-Ocean Temperature Index
+1999,Global,14.405,0.505,0.06,Berkeley Earth,Land-Ocean Temperature Index
+2000,Global,14.342,0.442,0.059,Berkeley Earth,Land-Ocean Temperature Index
+2001,Global,14.34,0.44,0.059,Berkeley Earth,Land-Ocean Temperature Index
+2002,Global,14.289,0.389,0.058,Berkeley Earth,Land-Ocean Temperature Index
+2003,Global,14.395,0.495,0.06,Berkeley Earth,Land-Ocean Temperature Index
+2004,Global,14.583,0.683,0.064,Berkeley Earth,Land-Ocean Temperature Index
+2005,Global,14.537,0.637,0.063,Berkeley Earth,Land-Ocean Temperature Index
+2006,Global,14.526,0.626,0.063,Berkeley Earth,Land-Ocean Temperature Index
+2007,Global,14.536,0.636,0.063,Berkeley Earth,Land-Ocean Temperature Index
+2008,Global,14.5,0.6,0.062,Berkeley Earth,Land-Ocean Temperature Index
+2009,Global,14.562,0.662,0.063,Berkeley Earth,Land-Ocean Temperature Index
+2010,Global,14.6,0.7,0.064,Berkeley Earth,Land-Ocean Temperature Index
+2011,Global,14.607,0.707,0.064,Berkeley Earth,Land-Ocean Temperature Index
+2012,Global,14.513,0.613,0.062,Berkeley Earth,Land-Ocean Temperature Index
+2013,Global,14.503,0.603,0.062,Berkeley Earth,Land-Ocean Temperature Index
+2014,Global,14.626,0.726,0.065,Berkeley Earth,Land-Ocean Temperature Index
+2015,Global,14.769,0.869,0.067,Berkeley Earth,Land-Ocean Temperature Index
+2016,Global,14.68,0.78,0.066,Berkeley Earth,Land-Ocean Temperature Index
+2017,Global,14.837,0.937,0.069,Berkeley Earth,Land-Ocean Temperature Index
+2018,Global,14.706,0.806,0.066,Berkeley Earth,Land-Ocean Temperature Index
+2019,Global,14.793,0.893,0.068,Berkeley Earth,Land-Ocean Temperature Index
+2020,Global,14.788,0.888,0.068,Berkeley Earth,Land-Ocean Temperature Index
+2021,Global,14.809,0.909,0.068,Berkeley Earth,Land-Ocean Temperature Index
+2022,Global,14.903,1.003,0.07,Berkeley Earth,Land-Ocean Temperature Index
+2023,Global,14.729,0.829,0.067,Berkeley Earth,Land-Ocean Temperature Index
+1850,United States,14.056,0.156,0.085,Berkeley Earth,Regional Analysis
+1851,United States,14.298,0.398,0.092,Berkeley Earth,Regional Analysis
+1852,United States,13.803,-0.097,0.083,Berkeley Earth,Regional Analysis
+1853,United States,14.174,0.274,0.088,Berkeley Earth,Regional Analysis
+1854,United States,14.23,0.33,0.09,Berkeley Earth,Regional Analysis
+1855,United States,13.843,-0.057,0.082,Berkeley Earth,Regional Analysis
+1856,United States,13.566,-0.334,0.09,Berkeley Earth,Regional Analysis
+1857,United States,14.026,0.126,0.084,Berkeley Earth,Regional Analysis
+1858,United States,13.513,-0.387,0.092,Berkeley Earth,Regional Analysis
+1859,United States,13.681,-0.219,0.087,Berkeley Earth,Regional Analysis
+1860,United States,13.527,-0.373,0.091,Berkeley Earth,Regional Analysis
+1861,United States,13.959,0.059,0.082,Berkeley Earth,Regional Analysis
+1862,United States,13.935,0.035,0.081,Berkeley Earth,Regional Analysis
+1863,United States,14.025,0.125,0.084,Berkeley Earth,Regional Analysis
+1864,United States,14.067,0.167,0.085,Berkeley Earth,Regional Analysis
+1865,United States,14.327,0.427,0.093,Berkeley Earth,Regional Analysis
+1866,United States,14.164,0.264,0.088,Berkeley Earth,Regional Analysis
+1867,United States,14.361,0.461,0.094,Berkeley Earth,Regional Analysis
+1868,United States,14.084,0.184,0.086,Berkeley Earth,Regional Analysis
+1869,United States,13.946,0.046,0.081,Berkeley Earth,Regional Analysis
+1870,United States,13.754,-0.146,0.084,Berkeley Earth,Regional Analysis
+1871,United States,13.55,-0.35,0.091,Berkeley Earth,Regional Analysis
+1872,United States,13.867,-0.033,0.081,Berkeley Earth,Regional Analysis
+1873,United States,14.011,0.111,0.083,Berkeley Earth,Regional Analysis
+1874,United States,14.095,0.195,0.086,Berkeley Earth,Regional Analysis
+1875,United States,13.565,-0.335,0.09,Berkeley Earth,Regional Analysis
+1876,United States,14.053,0.153,0.085,Berkeley Earth,Regional Analysis
+1877,United States,14.352,0.452,0.094,Berkeley Earth,Regional Analysis
+1878,United States,14.011,0.111,0.083,Berkeley Earth,Regional Analysis
+1879,United States,13.881,-0.019,0.081,Berkeley Earth,Regional Analysis
+1880,United States,14.156,0.256,0.088,Berkeley Earth,Regional Analysis
+1881,United States,13.406,-0.494,0.095,Berkeley Earth,Regional Analysis
+1882,United States,13.993,0.093,0.083,Berkeley Earth,Regional Analysis
+1883,United States,13.813,-0.087,0.083,Berkeley Earth,Regional Analysis
+1884,United States,13.882,-0.018,0.081,Berkeley Earth,Regional Analysis
+1885,United States,13.74,-0.16,0.085,Berkeley Earth,Regional Analysis
+1886,United States,13.999,0.099,0.083,Berkeley Earth,Regional Analysis
+1887,United States,13.962,0.062,0.082,Berkeley Earth,Regional Analysis
+1888,United States,14.146,0.246,0.087,Berkeley Earth,Regional Analysis
+1889,United States,13.5,-0.4,0.092,Berkeley Earth,Regional Analysis
+1890,United States,14.12,0.22,0.087,Berkeley Earth,Regional Analysis
+1891,United States,13.982,0.082,0.082,Berkeley Earth,Regional Analysis
+1892,United States,13.684,-0.216,0.086,Berkeley Earth,Regional Analysis
+1893,United States,13.858,-0.042,0.081,Berkeley Earth,Regional Analysis
+1894,United States,14.106,0.206,0.086,Berkeley Earth,Regional Analysis
+1895,United States,13.697,-0.203,0.086,Berkeley Earth,Regional Analysis
+1896,United States,14.0,0.1,0.083,Berkeley Earth,Regional Analysis
+1897,United States,13.535,-0.365,0.091,Berkeley Earth,Regional Analysis
+1898,United States,14.157,0.257,0.088,Berkeley Earth,Regional Analysis
+1899,United States,14.421,0.521,0.096,Berkeley Earth,Regional Analysis
+1900,United States,13.522,-0.378,0.091,Berkeley Earth,Regional Analysis
+1901,United States,14.167,0.267,0.088,Berkeley Earth,Regional Analysis
+1902,United States,13.866,-0.034,0.081,Berkeley Earth,Regional Analysis
+1903,United States,13.929,0.029,0.081,Berkeley Earth,Regional Analysis
+1904,United States,13.798,-0.102,0.083,Berkeley Earth,Regional Analysis
+1905,United States,14.069,0.169,0.085,Berkeley Earth,Regional Analysis
+1906,United States,14.313,0.413,0.092,Berkeley Earth,Regional Analysis
+1907,United States,13.894,-0.006,0.08,Berkeley Earth,Regional Analysis
+1908,United States,14.231,0.331,0.09,Berkeley Earth,Regional Analysis
+1909,United States,13.841,-0.059,0.082,Berkeley Earth,Regional Analysis
+1910,United States,14.096,0.196,0.086,Berkeley Earth,Regional Analysis
+1911,United States,14.091,0.191,0.086,Berkeley Earth,Regional Analysis
+1912,United States,14.13,0.23,0.087,Berkeley Earth,Regional Analysis
+1913,United States,13.631,-0.269,0.088,Berkeley Earth,Regional Analysis
+1914,United States,13.69,-0.21,0.086,Berkeley Earth,Regional Analysis
+1915,United States,13.977,0.077,0.082,Berkeley Earth,Regional Analysis
+1916,United States,13.777,-0.123,0.084,Berkeley Earth,Regional Analysis
+1917,United States,14.16,0.26,0.088,Berkeley Earth,Regional Analysis
+1918,United States,14.277,0.377,0.091,Berkeley Earth,Regional Analysis
+1919,United States,14.184,0.284,0.089,Berkeley Earth,Regional Analysis
+1920,United States,13.924,0.024,0.081,Berkeley Earth,Regional Analysis
+1921,United States,14.055,0.155,0.085,Berkeley Earth,Regional Analysis
+1922,United States,14.426,0.526,0.096,Berkeley Earth,Regional Analysis
+1923,United States,13.919,0.019,0.081,Berkeley Earth,Regional Analysis
+1924,United States,13.777,-0.123,0.084,Berkeley Earth,Regional Analysis
+1925,United States,14.032,0.132,0.084,Berkeley Earth,Regional Analysis
+1926,United States,13.994,0.094,0.083,Berkeley Earth,Regional Analysis
+1927,United States,14.127,0.227,0.087,Berkeley Earth,Regional Analysis
+1928,United States,14.398,0.498,0.095,Berkeley Earth,Regional Analysis
+1929,United States,14.011,0.111,0.083,Berkeley Earth,Regional Analysis
+1930,United States,13.833,-0.067,0.082,Berkeley Earth,Regional Analysis
+1931,United States,14.299,0.399,0.092,Berkeley Earth,Regional Analysis
+1932,United States,14.034,0.134,0.084,Berkeley Earth,Regional Analysis
+1933,United States,14.3,0.4,0.092,Berkeley Earth,Regional Analysis
+1934,United States,14.172,0.272,0.088,Berkeley Earth,Regional Analysis
+1935,United States,13.653,-0.247,0.087,Berkeley Earth,Regional Analysis
+1936,United States,14.13,0.23,0.087,Berkeley Earth,Regional Analysis
+1937,United States,14.199,0.299,0.089,Berkeley Earth,Regional Analysis
+1938,United States,13.983,0.083,0.082,Berkeley Earth,Regional Analysis
+1939,United States,13.797,-0.103,0.083,Berkeley Earth,Regional Analysis
+1940,United States,13.964,0.064,0.082,Berkeley Earth,Regional Analysis
+1941,United States,13.823,-0.077,0.082,Berkeley Earth,Regional Analysis
+1942,United States,13.975,0.075,0.082,Berkeley Earth,Regional Analysis
+1943,United States,14.215,0.315,0.089,Berkeley Earth,Regional Analysis
+1944,United States,14.138,0.238,0.087,Berkeley Earth,Regional Analysis
+1945,United States,14.068,0.168,0.085,Berkeley Earth,Regional Analysis
+1946,United States,14.085,0.185,0.086,Berkeley Earth,Regional Analysis
+1947,United States,14.142,0.242,0.087,Berkeley Earth,Regional Analysis
+1948,United States,14.181,0.281,0.088,Berkeley Earth,Regional Analysis
+1949,United States,13.943,0.043,0.081,Berkeley Earth,Regional Analysis
+1950,United States,14.042,0.142,0.084,Berkeley Earth,Regional Analysis
+1951,United States,14.283,0.383,0.091,Berkeley Earth,Regional Analysis
+1952,United States,14.058,0.158,0.085,Berkeley Earth,Regional Analysis
+1953,United States,14.096,0.196,0.086,Berkeley Earth,Regional Analysis
+1954,United States,13.831,-0.069,0.082,Berkeley Earth,Regional Analysis
+1955,United States,14.104,0.204,0.086,Berkeley Earth,Regional Analysis
+1956,United States,14.007,0.107,0.083,Berkeley Earth,Regional Analysis
+1957,United States,13.776,-0.124,0.084,Berkeley Earth,Regional Analysis
+1958,United States,14.123,0.223,0.087,Berkeley Earth,Regional Analysis
+1959,United States,14.059,0.159,0.085,Berkeley Earth,Regional Analysis
+1960,United States,13.937,0.037,0.081,Berkeley Earth,Regional Analysis
+1961,United States,13.937,0.037,0.081,Berkeley Earth,Regional Analysis
+1962,United States,14.019,0.119,0.084,Berkeley Earth,Regional Analysis
+1963,United States,14.366,0.466,0.094,Berkeley Earth,Regional Analysis
+1964,United States,14.06,0.16,0.085,Berkeley Earth,Regional Analysis
+1965,United States,13.961,0.061,0.082,Berkeley Earth,Regional Analysis
+1966,United States,14.087,0.187,0.086,Berkeley Earth,Regional Analysis
+1967,United States,14.033,0.133,0.084,Berkeley Earth,Regional Analysis
+1968,United States,14.137,0.237,0.087,Berkeley Earth,Regional Analysis
+1969,United States,14.114,0.214,0.086,Berkeley Earth,Regional Analysis
+1970,United States,13.838,-0.062,0.082,Berkeley Earth,Regional Analysis
+1971,United States,13.825,-0.075,0.082,Berkeley Earth,Regional Analysis
+1972,United States,14.11,0.21,0.086,Berkeley Earth,Regional Analysis
+1973,United States,13.965,0.065,0.082,Berkeley Earth,Regional Analysis
+1974,United States,13.835,-0.065,0.082,Berkeley Earth,Regional Analysis
+1975,United States,13.915,0.015,0.08,Berkeley Earth,Regional Analysis
+1976,United States,13.917,0.017,0.081,Berkeley Earth,Regional Analysis
+1977,United States,14.184,0.284,0.089,Berkeley Earth,Regional Analysis
+1978,United States,13.873,-0.027,0.081,Berkeley Earth,Regional Analysis
+1979,United States,14.278,0.378,0.091,Berkeley Earth,Regional Analysis
+1980,United States,14.329,0.429,0.093,Berkeley Earth,Regional Analysis
+1981,United States,13.924,0.024,0.081,Berkeley Earth,Regional Analysis
+1982,United States,14.266,0.366,0.091,Berkeley Earth,Regional Analysis
+1983,United States,14.134,0.234,0.087,Berkeley Earth,Regional Analysis
+1984,United States,14.317,0.417,0.093,Berkeley Earth,Regional Analysis
+1985,United States,13.975,0.075,0.082,Berkeley Earth,Regional Analysis
+1986,United States,14.222,0.322,0.09,Berkeley Earth,Regional Analysis
+1987,United States,14.289,0.389,0.092,Berkeley Earth,Regional Analysis
+1988,United States,13.977,0.077,0.082,Berkeley Earth,Regional Analysis
+1989,United States,14.208,0.308,0.089,Berkeley Earth,Regional Analysis
+1990,United States,14.314,0.414,0.092,Berkeley Earth,Regional Analysis
+1991,United States,14.393,0.493,0.095,Berkeley Earth,Regional Analysis
+1992,United States,14.346,0.446,0.093,Berkeley Earth,Regional Analysis
+1993,United States,14.512,0.612,0.098,Berkeley Earth,Regional Analysis
+1994,United States,14.417,0.517,0.096,Berkeley Earth,Regional Analysis
+1995,United States,14.55,0.65,0.099,Berkeley Earth,Regional Analysis
+1996,United States,14.385,0.485,0.095,Berkeley Earth,Regional Analysis
+1997,United States,14.506,0.606,0.098,Berkeley Earth,Regional Analysis
+1998,United States,14.456,0.556,0.097,Berkeley Earth,Regional Analysis
+1999,United States,14.507,0.607,0.098,Berkeley Earth,Regional Analysis
+2000,United States,14.441,0.541,0.096,Berkeley Earth,Regional Analysis
+2001,United States,14.609,0.709,0.101,Berkeley Earth,Regional Analysis
+2002,United States,14.476,0.576,0.097,Berkeley Earth,Regional Analysis
+2003,United States,14.733,0.833,0.105,Berkeley Earth,Regional Analysis
+2004,United States,14.523,0.623,0.099,Berkeley Earth,Regional Analysis
+2005,United States,14.595,0.695,0.101,Berkeley Earth,Regional Analysis
+2006,United States,14.701,0.801,0.104,Berkeley Earth,Regional Analysis
+2007,United States,14.66,0.76,0.103,Berkeley Earth,Regional Analysis
+2008,United States,14.506,0.606,0.098,Berkeley Earth,Regional Analysis
+2009,United States,14.621,0.721,0.102,Berkeley Earth,Regional Analysis
+2010,United States,14.788,0.888,0.107,Berkeley Earth,Regional Analysis
+2011,United States,14.786,0.886,0.107,Berkeley Earth,Regional Analysis
+2012,United States,14.901,1.001,0.11,Berkeley Earth,Regional Analysis
+2013,United States,14.809,0.909,0.107,Berkeley Earth,Regional Analysis
+2014,United States,14.931,1.031,0.111,Berkeley Earth,Regional Analysis
+2015,United States,15.045,1.145,0.114,Berkeley Earth,Regional Analysis
+2016,United States,14.761,0.861,0.106,Berkeley Earth,Regional Analysis
+2017,United States,14.977,1.077,0.112,Berkeley Earth,Regional Analysis
+2018,United States,14.723,0.823,0.105,Berkeley Earth,Regional Analysis
+2019,United States,14.753,0.853,0.106,Berkeley Earth,Regional Analysis
+2020,United States,15.059,1.159,0.115,Berkeley Earth,Regional Analysis
+2021,United States,14.896,0.996,0.11,Berkeley Earth,Regional Analysis
+2022,United States,14.788,0.888,0.107,Berkeley Earth,Regional Analysis
+2023,United States,15.115,1.215,0.116,Berkeley Earth,Regional Analysis
+1850,China,13.581,-0.319,0.09,Berkeley Earth,Regional Analysis
+1851,China,13.953,0.053,0.082,Berkeley Earth,Regional Analysis
+1852,China,14.446,0.546,0.096,Berkeley Earth,Regional Analysis
+1853,China,14.071,0.171,0.085,Berkeley Earth,Regional Analysis
+1854,China,13.614,-0.286,0.089,Berkeley Earth,Regional Analysis
+1855,China,13.672,-0.228,0.087,Berkeley Earth,Regional Analysis
+1856,China,14.134,0.234,0.087,Berkeley Earth,Regional Analysis
+1857,China,13.96,0.06,0.082,Berkeley Earth,Regional Analysis
+1858,China,13.665,-0.235,0.087,Berkeley Earth,Regional Analysis
+1859,China,14.022,0.122,0.084,Berkeley Earth,Regional Analysis
+1860,China,13.69,-0.21,0.086,Berkeley Earth,Regional Analysis
+1861,China,13.869,-0.031,0.081,Berkeley Earth,Regional Analysis
+1862,China,13.946,0.046,0.081,Berkeley Earth,Regional Analysis
+1863,China,14.051,0.151,0.085,Berkeley Earth,Regional Analysis
+1864,China,13.788,-0.112,0.083,Berkeley Earth,Regional Analysis
+1865,China,13.965,0.065,0.082,Berkeley Earth,Regional Analysis
+1866,China,14.139,0.239,0.087,Berkeley Earth,Regional Analysis
+1867,China,14.06,0.16,0.085,Berkeley Earth,Regional Analysis
+1868,China,14.232,0.332,0.09,Berkeley Earth,Regional Analysis
+1869,China,13.85,-0.05,0.081,Berkeley Earth,Regional Analysis
+1870,China,13.812,-0.088,0.083,Berkeley Earth,Regional Analysis
+1871,China,13.743,-0.157,0.085,Berkeley Earth,Regional Analysis
+1872,China,13.709,-0.191,0.086,Berkeley Earth,Regional Analysis
+1873,China,14.069,0.169,0.085,Berkeley Earth,Regional Analysis
+1874,China,13.717,-0.183,0.085,Berkeley Earth,Regional Analysis
+1875,China,13.594,-0.306,0.089,Berkeley Earth,Regional Analysis
+1876,China,13.981,0.081,0.082,Berkeley Earth,Regional Analysis
+1877,China,14.103,0.203,0.086,Berkeley Earth,Regional Analysis
+1878,China,13.564,-0.336,0.09,Berkeley Earth,Regional Analysis
+1879,China,13.841,-0.059,0.082,Berkeley Earth,Regional Analysis
+1880,China,14.05,0.15,0.084,Berkeley Earth,Regional Analysis
+1881,China,13.788,-0.112,0.083,Berkeley Earth,Regional Analysis
+1882,China,14.294,0.394,0.092,Berkeley Earth,Regional Analysis
+1883,China,13.239,-0.661,0.1,Berkeley Earth,Regional Analysis
+1884,China,13.672,-0.228,0.087,Berkeley Earth,Regional Analysis
+1885,China,13.894,-0.006,0.08,Berkeley Earth,Regional Analysis
+1886,China,14.211,0.311,0.089,Berkeley Earth,Regional Analysis
+1887,China,13.831,-0.069,0.082,Berkeley Earth,Regional Analysis
+1888,China,13.816,-0.084,0.083,Berkeley Earth,Regional Analysis
+1889,China,13.94,0.04,0.081,Berkeley Earth,Regional Analysis
+1890,China,13.946,0.046,0.081,Berkeley Earth,Regional Analysis
+1891,China,14.128,0.228,0.087,Berkeley Earth,Regional Analysis
+1892,China,14.129,0.229,0.087,Berkeley Earth,Regional Analysis
+1893,China,13.858,-0.042,0.081,Berkeley Earth,Regional Analysis
+1894,China,14.134,0.234,0.087,Berkeley Earth,Regional Analysis
+1895,China,13.909,0.009,0.08,Berkeley Earth,Regional Analysis
+1896,China,14.094,0.194,0.086,Berkeley Earth,Regional Analysis
+1897,China,13.982,0.082,0.082,Berkeley Earth,Regional Analysis
+1898,China,13.987,0.087,0.083,Berkeley Earth,Regional Analysis
+1899,China,14.036,0.136,0.084,Berkeley Earth,Regional Analysis
+1900,China,14.134,0.234,0.087,Berkeley Earth,Regional Analysis
+1901,China,14.083,0.183,0.086,Berkeley Earth,Regional Analysis
+1902,China,14.005,0.105,0.083,Berkeley Earth,Regional Analysis
+1903,China,14.16,0.26,0.088,Berkeley Earth,Regional Analysis
+1904,China,14.22,0.32,0.09,Berkeley Earth,Regional Analysis
+1905,China,13.766,-0.134,0.084,Berkeley Earth,Regional Analysis
+1906,China,14.022,0.122,0.084,Berkeley Earth,Regional Analysis
+1907,China,14.031,0.131,0.084,Berkeley Earth,Regional Analysis
+1908,China,14.098,0.198,0.086,Berkeley Earth,Regional Analysis
+1909,China,13.885,-0.015,0.08,Berkeley Earth,Regional Analysis
+1910,China,13.749,-0.151,0.085,Berkeley Earth,Regional Analysis
+1911,China,13.73,-0.17,0.085,Berkeley Earth,Regional Analysis
+1912,China,13.696,-0.204,0.086,Berkeley Earth,Regional Analysis
+1913,China,13.777,-0.123,0.084,Berkeley Earth,Regional Analysis
+1914,China,14.312,0.412,0.092,Berkeley Earth,Regional Analysis
+1915,China,13.742,-0.158,0.085,Berkeley Earth,Regional Analysis
+1916,China,14.034,0.134,0.084,Berkeley Earth,Regional Analysis
+1917,China,14.19,0.29,0.089,Berkeley Earth,Regional Analysis
+1918,China,14.094,0.194,0.086,Berkeley Earth,Regional Analysis
+1919,China,13.975,0.075,0.082,Berkeley Earth,Regional Analysis
+1920,China,14.171,0.271,0.088,Berkeley Earth,Regional Analysis
+1921,China,13.906,0.006,0.08,Berkeley Earth,Regional Analysis
+1922,China,14.047,0.147,0.084,Berkeley Earth,Regional Analysis
+1923,China,14.004,0.104,0.083,Berkeley Earth,Regional Analysis
+1924,China,13.737,-0.163,0.085,Berkeley Earth,Regional Analysis
+1925,China,13.943,0.043,0.081,Berkeley Earth,Regional Analysis
+1926,China,13.937,0.037,0.081,Berkeley Earth,Regional Analysis
+1927,China,14.007,0.107,0.083,Berkeley Earth,Regional Analysis
+1928,China,14.32,0.42,0.093,Berkeley Earth,Regional Analysis
+1929,China,14.113,0.213,0.086,Berkeley Earth,Regional Analysis
+1930,China,14.313,0.413,0.092,Berkeley Earth,Regional Analysis
+1931,China,13.848,-0.052,0.082,Berkeley Earth,Regional Analysis
+1932,China,13.848,-0.052,0.082,Berkeley Earth,Regional Analysis
+1933,China,14.151,0.251,0.088,Berkeley Earth,Regional Analysis
+1934,China,13.791,-0.109,0.083,Berkeley Earth,Regional Analysis
+1935,China,14.14,0.24,0.087,Berkeley Earth,Regional Analysis
+1936,China,14.176,0.276,0.088,Berkeley Earth,Regional Analysis
+1937,China,14.209,0.309,0.089,Berkeley Earth,Regional Analysis
+1938,China,14.185,0.285,0.089,Berkeley Earth,Regional Analysis
+1939,China,13.94,0.04,0.081,Berkeley Earth,Regional Analysis
+1940,China,13.885,-0.015,0.08,Berkeley Earth,Regional Analysis
+1941,China,13.965,0.065,0.082,Berkeley Earth,Regional Analysis
+1942,China,14.165,0.265,0.088,Berkeley Earth,Regional Analysis
+1943,China,13.585,-0.315,0.089,Berkeley Earth,Regional Analysis
+1944,China,13.677,-0.223,0.087,Berkeley Earth,Regional Analysis
+1945,China,14.107,0.207,0.086,Berkeley Earth,Regional Analysis
+1946,China,14.347,0.447,0.093,Berkeley Earth,Regional Analysis
+1947,China,13.983,0.083,0.083,Berkeley Earth,Regional Analysis
+1948,China,13.963,0.063,0.082,Berkeley Earth,Regional Analysis
+1949,China,14.241,0.341,0.09,Berkeley Earth,Regional Analysis
+1950,China,14.095,0.195,0.086,Berkeley Earth,Regional Analysis
+1951,China,13.981,0.081,0.082,Berkeley Earth,Regional Analysis
+1952,China,13.873,-0.027,0.081,Berkeley Earth,Regional Analysis
+1953,China,14.014,0.114,0.083,Berkeley Earth,Regional Analysis
+1954,China,13.865,-0.035,0.081,Berkeley Earth,Regional Analysis
+1955,China,13.835,-0.065,0.082,Berkeley Earth,Regional Analysis
+1956,China,14.045,0.145,0.084,Berkeley Earth,Regional Analysis
+1957,China,13.953,0.053,0.082,Berkeley Earth,Regional Analysis
+1958,China,13.963,0.063,0.082,Berkeley Earth,Regional Analysis
+1959,China,14.323,0.423,0.093,Berkeley Earth,Regional Analysis
+1960,China,14.357,0.457,0.094,Berkeley Earth,Regional Analysis
+1961,China,13.75,-0.15,0.085,Berkeley Earth,Regional Analysis
+1962,China,13.947,0.047,0.081,Berkeley Earth,Regional Analysis
+1963,China,13.904,0.004,0.08,Berkeley Earth,Regional Analysis
+1964,China,13.903,0.003,0.08,Berkeley Earth,Regional Analysis
+1965,China,13.935,0.035,0.081,Berkeley Earth,Regional Analysis
+1966,China,14.1,0.2,0.086,Berkeley Earth,Regional Analysis
+1967,China,14.072,0.172,0.085,Berkeley Earth,Regional Analysis
+1968,China,13.966,0.066,0.082,Berkeley Earth,Regional Analysis
+1969,China,14.062,0.162,0.085,Berkeley Earth,Regional Analysis
+1970,China,14.031,0.131,0.084,Berkeley Earth,Regional Analysis
+1971,China,13.883,-0.017,0.081,Berkeley Earth,Regional Analysis
+1972,China,14.135,0.235,0.087,Berkeley Earth,Regional Analysis
+1973,China,14.038,0.138,0.084,Berkeley Earth,Regional Analysis
+1974,China,13.988,0.088,0.083,Berkeley Earth,Regional Analysis
+1975,China,14.064,0.164,0.085,Berkeley Earth,Regional Analysis
+1976,China,14.042,0.142,0.084,Berkeley Earth,Regional Analysis
+1977,China,13.799,-0.101,0.083,Berkeley Earth,Regional Analysis
+1978,China,14.053,0.153,0.085,Berkeley Earth,Regional Analysis
+1979,China,13.852,-0.048,0.081,Berkeley Earth,Regional Analysis
+1980,China,14.07,0.17,0.085,Berkeley Earth,Regional Analysis
+1981,China,14.153,0.253,0.088,Berkeley Earth,Regional Analysis
+1982,China,14.017,0.117,0.084,Berkeley Earth,Regional Analysis
+1983,China,14.104,0.204,0.086,Berkeley Earth,Regional Analysis
+1984,China,14.006,0.106,0.083,Berkeley Earth,Regional Analysis
+1985,China,14.03,0.13,0.084,Berkeley Earth,Regional Analysis
+1986,China,14.266,0.366,0.091,Berkeley Earth,Regional Analysis
+1987,China,14.135,0.235,0.087,Berkeley Earth,Regional Analysis
+1988,China,14.128,0.228,0.087,Berkeley Earth,Regional Analysis
+1989,China,14.26,0.36,0.091,Berkeley Earth,Regional Analysis
+1990,China,14.167,0.267,0.088,Berkeley Earth,Regional Analysis
+1991,China,14.2,0.3,0.089,Berkeley Earth,Regional Analysis
+1992,China,14.324,0.424,0.093,Berkeley Earth,Regional Analysis
+1993,China,14.2,0.3,0.089,Berkeley Earth,Regional Analysis
+1994,China,14.541,0.641,0.099,Berkeley Earth,Regional Analysis
+1995,China,14.346,0.446,0.093,Berkeley Earth,Regional Analysis
+1996,China,14.418,0.518,0.096,Berkeley Earth,Regional Analysis
+1997,China,14.545,0.645,0.099,Berkeley Earth,Regional Analysis
+1998,China,14.44,0.54,0.096,Berkeley Earth,Regional Analysis
+1999,China,14.618,0.718,0.102,Berkeley Earth,Regional Analysis
+2000,China,14.461,0.561,0.097,Berkeley Earth,Regional Analysis
+2001,China,14.359,0.459,0.094,Berkeley Earth,Regional Analysis
+2002,China,14.334,0.434,0.093,Berkeley Earth,Regional Analysis
+2003,China,14.383,0.483,0.094,Berkeley Earth,Regional Analysis
+2004,China,14.567,0.667,0.1,Berkeley Earth,Regional Analysis
+2005,China,14.559,0.659,0.1,Berkeley Earth,Regional Analysis
+2006,China,14.706,0.806,0.104,Berkeley Earth,Regional Analysis
+2007,China,14.579,0.679,0.1,Berkeley Earth,Regional Analysis
+2008,China,14.603,0.703,0.101,Berkeley Earth,Regional Analysis
+2009,China,14.505,0.605,0.098,Berkeley Earth,Regional Analysis
+2010,China,14.768,0.868,0.106,Berkeley Earth,Regional Analysis
+2011,China,14.679,0.779,0.103,Berkeley Earth,Regional Analysis
+2012,China,14.776,0.876,0.106,Berkeley Earth,Regional Analysis
+2013,China,14.777,0.877,0.106,Berkeley Earth,Regional Analysis
+2014,China,14.554,0.654,0.1,Berkeley Earth,Regional Analysis
+2015,China,14.788,0.888,0.107,Berkeley Earth,Regional Analysis
+2016,China,14.884,0.984,0.11,Berkeley Earth,Regional Analysis
+2017,China,14.821,0.921,0.108,Berkeley Earth,Regional Analysis
+2018,China,14.803,0.903,0.107,Berkeley Earth,Regional Analysis
+2019,China,14.837,0.937,0.108,Berkeley Earth,Regional Analysis
+2020,China,14.84,0.94,0.108,Berkeley Earth,Regional Analysis
+2021,China,15.013,1.113,0.113,Berkeley Earth,Regional Analysis
+2022,China,14.958,1.058,0.112,Berkeley Earth,Regional Analysis
+2023,China,15.024,1.124,0.114,Berkeley Earth,Regional Analysis
+1850,India,13.994,0.094,0.083,Berkeley Earth,Regional Analysis
+1851,India,13.619,-0.281,0.088,Berkeley Earth,Regional Analysis
+1852,India,13.72,-0.18,0.085,Berkeley Earth,Regional Analysis
+1853,India,14.047,0.147,0.084,Berkeley Earth,Regional Analysis
+1854,India,14.007,0.107,0.083,Berkeley Earth,Regional Analysis
+1855,India,13.88,-0.02,0.081,Berkeley Earth,Regional Analysis
+1856,India,13.853,-0.047,0.081,Berkeley Earth,Regional Analysis
+1857,India,13.789,-0.111,0.083,Berkeley Earth,Regional Analysis
+1858,India,13.844,-0.056,0.082,Berkeley Earth,Regional Analysis
+1859,India,13.768,-0.132,0.084,Berkeley Earth,Regional Analysis
+1860,India,13.596,-0.304,0.089,Berkeley Earth,Regional Analysis
+1861,India,13.842,-0.058,0.082,Berkeley Earth,Regional Analysis
+1862,India,13.887,-0.013,0.08,Berkeley Earth,Regional Analysis
+1863,India,13.886,-0.014,0.08,Berkeley Earth,Regional Analysis
+1864,India,13.944,0.044,0.081,Berkeley Earth,Regional Analysis
+1865,India,13.904,0.004,0.08,Berkeley Earth,Regional Analysis
+1866,India,13.988,0.088,0.083,Berkeley Earth,Regional Analysis
+1867,India,13.927,0.027,0.081,Berkeley Earth,Regional Analysis
+1868,India,13.809,-0.091,0.083,Berkeley Earth,Regional Analysis
+1869,India,14.324,0.424,0.093,Berkeley Earth,Regional Analysis
+1870,India,14.108,0.208,0.086,Berkeley Earth,Regional Analysis
+1871,India,13.941,0.041,0.081,Berkeley Earth,Regional Analysis
+1872,India,14.113,0.213,0.086,Berkeley Earth,Regional Analysis
+1873,India,13.851,-0.049,0.081,Berkeley Earth,Regional Analysis
+1874,India,14.271,0.371,0.091,Berkeley Earth,Regional Analysis
+1875,India,13.986,0.086,0.083,Berkeley Earth,Regional Analysis
+1876,India,13.684,-0.216,0.086,Berkeley Earth,Regional Analysis
+1877,India,13.818,-0.082,0.082,Berkeley Earth,Regional Analysis
+1878,India,14.152,0.252,0.088,Berkeley Earth,Regional Analysis
+1879,India,13.893,-0.007,0.08,Berkeley Earth,Regional Analysis
+1880,India,13.803,-0.097,0.083,Berkeley Earth,Regional Analysis
+1881,India,14.112,0.212,0.086,Berkeley Earth,Regional Analysis
+1882,India,13.736,-0.164,0.085,Berkeley Earth,Regional Analysis
+1883,India,13.737,-0.163,0.085,Berkeley Earth,Regional Analysis
+1884,India,13.82,-0.08,0.082,Berkeley Earth,Regional Analysis
+1885,India,13.934,0.034,0.081,Berkeley Earth,Regional Analysis
+1886,India,13.976,0.076,0.082,Berkeley Earth,Regional Analysis
+1887,India,14.063,0.163,0.085,Berkeley Earth,Regional Analysis
+1888,India,13.758,-0.142,0.084,Berkeley Earth,Regional Analysis
+1889,India,14.182,0.282,0.088,Berkeley Earth,Regional Analysis
+1890,India,14.0,0.1,0.083,Berkeley Earth,Regional Analysis
+1891,India,13.977,0.077,0.082,Berkeley Earth,Regional Analysis
+1892,India,13.987,0.087,0.083,Berkeley Earth,Regional Analysis
+1893,India,13.732,-0.168,0.085,Berkeley Earth,Regional Analysis
+1894,India,14.223,0.323,0.09,Berkeley Earth,Regional Analysis
+1895,India,13.751,-0.149,0.084,Berkeley Earth,Regional Analysis
+1896,India,14.136,0.236,0.087,Berkeley Earth,Regional Analysis
+1897,India,13.859,-0.041,0.081,Berkeley Earth,Regional Analysis
+1898,India,13.992,0.092,0.083,Berkeley Earth,Regional Analysis
+1899,India,14.036,0.136,0.084,Berkeley Earth,Regional Analysis
+1900,India,14.142,0.242,0.087,Berkeley Earth,Regional Analysis
+1901,India,14.077,0.177,0.085,Berkeley Earth,Regional Analysis
+1902,India,14.22,0.32,0.09,Berkeley Earth,Regional Analysis
+1903,India,13.815,-0.085,0.083,Berkeley Earth,Regional Analysis
+1904,India,14.03,0.13,0.084,Berkeley Earth,Regional Analysis
+1905,India,14.185,0.285,0.089,Berkeley Earth,Regional Analysis
+1906,India,14.207,0.307,0.089,Berkeley Earth,Regional Analysis
+1907,India,13.805,-0.095,0.083,Berkeley Earth,Regional Analysis
+1908,India,13.916,0.016,0.08,Berkeley Earth,Regional Analysis
+1909,India,14.225,0.325,0.09,Berkeley Earth,Regional Analysis
+1910,India,14.013,0.113,0.083,Berkeley Earth,Regional Analysis
+1911,India,13.925,0.025,0.081,Berkeley Earth,Regional Analysis
+1912,India,14.018,0.118,0.084,Berkeley Earth,Regional Analysis
+1913,India,13.878,-0.022,0.081,Berkeley Earth,Regional Analysis
+1914,India,13.937,0.037,0.081,Berkeley Earth,Regional Analysis
+1915,India,14.093,0.193,0.086,Berkeley Earth,Regional Analysis
+1916,India,13.979,0.079,0.082,Berkeley Earth,Regional Analysis
+1917,India,14.123,0.223,0.087,Berkeley Earth,Regional Analysis
+1918,India,14.066,0.166,0.085,Berkeley Earth,Regional Analysis
+1919,India,14.181,0.281,0.088,Berkeley Earth,Regional Analysis
+1920,India,14.153,0.253,0.088,Berkeley Earth,Regional Analysis
+1921,India,13.821,-0.079,0.082,Berkeley Earth,Regional Analysis
+1922,India,14.144,0.244,0.087,Berkeley Earth,Regional Analysis
+1923,India,13.898,-0.002,0.08,Berkeley Earth,Regional Analysis
+1924,India,13.99,0.09,0.083,Berkeley Earth,Regional Analysis
+1925,India,14.376,0.476,0.094,Berkeley Earth,Regional Analysis
+1926,India,14.06,0.16,0.085,Berkeley Earth,Regional Analysis
+1927,India,13.985,0.085,0.083,Berkeley Earth,Regional Analysis
+1928,India,14.077,0.177,0.085,Berkeley Earth,Regional Analysis
+1929,India,13.988,0.088,0.083,Berkeley Earth,Regional Analysis
+1930,India,14.156,0.256,0.088,Berkeley Earth,Regional Analysis
+1931,India,13.947,0.047,0.081,Berkeley Earth,Regional Analysis
+1932,India,13.514,-0.386,0.092,Berkeley Earth,Regional Analysis
+1933,India,13.73,-0.17,0.085,Berkeley Earth,Regional Analysis
+1934,India,14.254,0.354,0.091,Berkeley Earth,Regional Analysis
+1935,India,14.265,0.365,0.091,Berkeley Earth,Regional Analysis
+1936,India,13.904,0.004,0.08,Berkeley Earth,Regional Analysis
+1937,India,13.858,-0.042,0.081,Berkeley Earth,Regional Analysis
+1938,India,13.875,-0.025,0.081,Berkeley Earth,Regional Analysis
+1939,India,13.975,0.075,0.082,Berkeley Earth,Regional Analysis
+1940,India,13.773,-0.127,0.084,Berkeley Earth,Regional Analysis
+1941,India,14.12,0.22,0.087,Berkeley Earth,Regional Analysis
+1942,India,13.866,-0.034,0.081,Berkeley Earth,Regional Analysis
+1943,India,14.194,0.294,0.089,Berkeley Earth,Regional Analysis
+1944,India,13.655,-0.245,0.087,Berkeley Earth,Regional Analysis
+1945,India,14.301,0.401,0.092,Berkeley Earth,Regional Analysis
+1946,India,14.316,0.416,0.092,Berkeley Earth,Regional Analysis
+1947,India,14.166,0.266,0.088,Berkeley Earth,Regional Analysis
+1948,India,14.091,0.191,0.086,Berkeley Earth,Regional Analysis
+1949,India,14.054,0.154,0.085,Berkeley Earth,Regional Analysis
+1950,India,13.869,-0.031,0.081,Berkeley Earth,Regional Analysis
+1951,India,14.073,0.173,0.085,Berkeley Earth,Regional Analysis
+1952,India,13.834,-0.066,0.082,Berkeley Earth,Regional Analysis
+1953,India,14.003,0.103,0.083,Berkeley Earth,Regional Analysis
+1954,India,13.835,-0.065,0.082,Berkeley Earth,Regional Analysis
+1955,India,13.919,0.019,0.081,Berkeley Earth,Regional Analysis
+1956,India,14.043,0.143,0.084,Berkeley Earth,Regional Analysis
+1957,India,14.161,0.261,0.088,Berkeley Earth,Regional Analysis
+1958,India,13.936,0.036,0.081,Berkeley Earth,Regional Analysis
+1959,India,13.972,0.072,0.082,Berkeley Earth,Regional Analysis
+1960,India,14.097,0.197,0.086,Berkeley Earth,Regional Analysis
+1961,India,14.079,0.179,0.085,Berkeley Earth,Regional Analysis
+1962,India,13.986,0.086,0.083,Berkeley Earth,Regional Analysis
+1963,India,14.063,0.163,0.085,Berkeley Earth,Regional Analysis
+1964,India,14.206,0.306,0.089,Berkeley Earth,Regional Analysis
+1965,India,14.052,0.152,0.085,Berkeley Earth,Regional Analysis
+1966,India,13.993,0.093,0.083,Berkeley Earth,Regional Analysis
+1967,India,14.01,0.11,0.083,Berkeley Earth,Regional Analysis
+1968,India,13.859,-0.041,0.081,Berkeley Earth,Regional Analysis
+1969,India,13.936,0.036,0.081,Berkeley Earth,Regional Analysis
+1970,India,14.014,0.114,0.083,Berkeley Earth,Regional Analysis
+1971,India,13.821,-0.079,0.082,Berkeley Earth,Regional Analysis
+1972,India,13.975,0.075,0.082,Berkeley Earth,Regional Analysis
+1973,India,13.856,-0.044,0.081,Berkeley Earth,Regional Analysis
+1974,India,14.177,0.277,0.088,Berkeley Earth,Regional Analysis
+1975,India,13.945,0.045,0.081,Berkeley Earth,Regional Analysis
+1976,India,13.835,-0.065,0.082,Berkeley Earth,Regional Analysis
+1977,India,13.884,-0.016,0.08,Berkeley Earth,Regional Analysis
+1978,India,13.968,0.068,0.082,Berkeley Earth,Regional Analysis
+1979,India,14.179,0.279,0.088,Berkeley Earth,Regional Analysis
+1980,India,14.169,0.269,0.088,Berkeley Earth,Regional Analysis
+1981,India,14.161,0.261,0.088,Berkeley Earth,Regional Analysis
+1982,India,13.953,0.053,0.082,Berkeley Earth,Regional Analysis
+1983,India,14.152,0.252,0.088,Berkeley Earth,Regional Analysis
+1984,India,14.122,0.222,0.087,Berkeley Earth,Regional Analysis
+1985,India,14.378,0.478,0.094,Berkeley Earth,Regional Analysis
+1986,India,14.002,0.102,0.083,Berkeley Earth,Regional Analysis
+1987,India,14.145,0.245,0.087,Berkeley Earth,Regional Analysis
+1988,India,14.096,0.196,0.086,Berkeley Earth,Regional Analysis
+1989,India,14.083,0.183,0.085,Berkeley Earth,Regional Analysis
+1990,India,14.392,0.492,0.095,Berkeley Earth,Regional Analysis
+1991,India,14.115,0.215,0.086,Berkeley Earth,Regional Analysis
+1992,India,14.344,0.444,0.093,Berkeley Earth,Regional Analysis
+1993,India,14.3,0.4,0.092,Berkeley Earth,Regional Analysis
+1994,India,14.119,0.219,0.087,Berkeley Earth,Regional Analysis
+1995,India,14.193,0.293,0.089,Berkeley Earth,Regional Analysis
+1996,India,14.373,0.473,0.094,Berkeley Earth,Regional Analysis
+1997,India,14.326,0.426,0.093,Berkeley Earth,Regional Analysis
+1998,India,14.316,0.416,0.092,Berkeley Earth,Regional Analysis
+1999,India,14.234,0.334,0.09,Berkeley Earth,Regional Analysis
+2000,India,14.452,0.552,0.097,Berkeley Earth,Regional Analysis
+2001,India,14.403,0.503,0.095,Berkeley Earth,Regional Analysis
+2002,India,14.367,0.467,0.094,Berkeley Earth,Regional Analysis
+2003,India,14.538,0.638,0.099,Berkeley Earth,Regional Analysis
+2004,India,14.421,0.521,0.096,Berkeley Earth,Regional Analysis
+2005,India,14.484,0.584,0.098,Berkeley Earth,Regional Analysis
+2006,India,14.467,0.567,0.097,Berkeley Earth,Regional Analysis
+2007,India,14.252,0.352,0.091,Berkeley Earth,Regional Analysis
+2008,India,14.601,0.701,0.101,Berkeley Earth,Regional Analysis
+2009,India,14.462,0.562,0.097,Berkeley Earth,Regional Analysis
+2010,India,14.681,0.781,0.103,Berkeley Earth,Regional Analysis
+2011,India,14.5,0.6,0.098,Berkeley Earth,Regional Analysis
+2012,India,14.649,0.749,0.102,Berkeley Earth,Regional Analysis
+2013,India,14.543,0.643,0.099,Berkeley Earth,Regional Analysis
+2014,India,14.531,0.631,0.099,Berkeley Earth,Regional Analysis
+2015,India,14.691,0.791,0.104,Berkeley Earth,Regional Analysis
+2016,India,14.719,0.819,0.105,Berkeley Earth,Regional Analysis
+2017,India,14.612,0.712,0.101,Berkeley Earth,Regional Analysis
+2018,India,14.792,0.892,0.107,Berkeley Earth,Regional Analysis
+2019,India,14.711,0.811,0.104,Berkeley Earth,Regional Analysis
+2020,India,14.879,0.979,0.109,Berkeley Earth,Regional Analysis
+2021,India,14.703,0.803,0.104,Berkeley Earth,Regional Analysis
+2022,India,14.542,0.642,0.099,Berkeley Earth,Regional Analysis
+2023,India,14.907,1.007,0.11,Berkeley Earth,Regional Analysis
+1850,Brazil,13.774,-0.126,0.084,Berkeley Earth,Regional Analysis
+1851,Brazil,13.618,-0.282,0.088,Berkeley Earth,Regional Analysis
+1852,Brazil,13.859,-0.041,0.081,Berkeley Earth,Regional Analysis
+1853,Brazil,13.936,0.036,0.081,Berkeley Earth,Regional Analysis
+1854,Brazil,13.943,0.043,0.081,Berkeley Earth,Regional Analysis
+1855,Brazil,14.061,0.161,0.085,Berkeley Earth,Regional Analysis
+1856,Brazil,13.807,-0.093,0.083,Berkeley Earth,Regional Analysis
+1857,Brazil,13.863,-0.037,0.081,Berkeley Earth,Regional Analysis
+1858,Brazil,13.891,-0.009,0.08,Berkeley Earth,Regional Analysis
+1859,Brazil,14.048,0.148,0.084,Berkeley Earth,Regional Analysis
+1860,Brazil,13.802,-0.098,0.083,Berkeley Earth,Regional Analysis
+1861,Brazil,13.705,-0.195,0.086,Berkeley Earth,Regional Analysis
+1862,Brazil,14.043,0.143,0.084,Berkeley Earth,Regional Analysis
+1863,Brazil,13.928,0.028,0.081,Berkeley Earth,Regional Analysis
+1864,Brazil,14.091,0.191,0.086,Berkeley Earth,Regional Analysis
+1865,Brazil,14.202,0.302,0.089,Berkeley Earth,Regional Analysis
+1866,Brazil,13.813,-0.087,0.083,Berkeley Earth,Regional Analysis
+1867,Brazil,14.076,0.176,0.085,Berkeley Earth,Regional Analysis
+1868,Brazil,13.86,-0.04,0.081,Berkeley Earth,Regional Analysis
+1869,Brazil,13.728,-0.172,0.085,Berkeley Earth,Regional Analysis
+1870,Brazil,13.712,-0.188,0.086,Berkeley Earth,Regional Analysis
+1871,Brazil,13.819,-0.081,0.082,Berkeley Earth,Regional Analysis
+1872,Brazil,14.012,0.112,0.083,Berkeley Earth,Regional Analysis
+1873,Brazil,13.688,-0.212,0.086,Berkeley Earth,Regional Analysis
+1874,Brazil,14.126,0.226,0.087,Berkeley Earth,Regional Analysis
+1875,Brazil,13.958,0.058,0.082,Berkeley Earth,Regional Analysis
+1876,Brazil,13.603,-0.297,0.089,Berkeley Earth,Regional Analysis
+1877,Brazil,14.147,0.247,0.087,Berkeley Earth,Regional Analysis
+1878,Brazil,13.828,-0.072,0.082,Berkeley Earth,Regional Analysis
+1879,Brazil,13.73,-0.17,0.085,Berkeley Earth,Regional Analysis
+1880,Brazil,13.736,-0.164,0.085,Berkeley Earth,Regional Analysis
+1881,Brazil,13.786,-0.114,0.083,Berkeley Earth,Regional Analysis
+1882,Brazil,13.879,-0.021,0.081,Berkeley Earth,Regional Analysis
+1883,Brazil,13.687,-0.213,0.086,Berkeley Earth,Regional Analysis
+1884,Brazil,13.686,-0.214,0.086,Berkeley Earth,Regional Analysis
+1885,Brazil,13.648,-0.252,0.088,Berkeley Earth,Regional Analysis
+1886,Brazil,14.085,0.185,0.086,Berkeley Earth,Regional Analysis
+1887,Brazil,14.424,0.524,0.096,Berkeley Earth,Regional Analysis
+1888,Brazil,14.209,0.309,0.089,Berkeley Earth,Regional Analysis
+1889,Brazil,13.876,-0.024,0.081,Berkeley Earth,Regional Analysis
+1890,Brazil,14.088,0.188,0.086,Berkeley Earth,Regional Analysis
+1891,Brazil,13.909,0.009,0.08,Berkeley Earth,Regional Analysis
+1892,Brazil,13.873,-0.027,0.081,Berkeley Earth,Regional Analysis
+1893,Brazil,14.14,0.24,0.087,Berkeley Earth,Regional Analysis
+1894,Brazil,13.715,-0.185,0.086,Berkeley Earth,Regional Analysis
+1895,Brazil,13.856,-0.044,0.081,Berkeley Earth,Regional Analysis
+1896,Brazil,13.597,-0.303,0.089,Berkeley Earth,Regional Analysis
+1897,Brazil,13.593,-0.307,0.089,Berkeley Earth,Regional Analysis
+1898,Brazil,14.193,0.293,0.089,Berkeley Earth,Regional Analysis
+1899,Brazil,13.793,-0.107,0.083,Berkeley Earth,Regional Analysis
+1900,Brazil,14.068,0.168,0.085,Berkeley Earth,Regional Analysis
+1901,Brazil,13.841,-0.059,0.082,Berkeley Earth,Regional Analysis
+1902,Brazil,13.726,-0.174,0.085,Berkeley Earth,Regional Analysis
+1903,Brazil,14.015,0.115,0.083,Berkeley Earth,Regional Analysis
+1904,Brazil,13.88,-0.02,0.081,Berkeley Earth,Regional Analysis
+1905,Brazil,13.62,-0.28,0.088,Berkeley Earth,Regional Analysis
+1906,Brazil,13.85,-0.05,0.082,Berkeley Earth,Regional Analysis
+1907,Brazil,14.066,0.166,0.085,Berkeley Earth,Regional Analysis
+1908,Brazil,14.249,0.349,0.09,Berkeley Earth,Regional Analysis
+1909,Brazil,14.04,0.14,0.084,Berkeley Earth,Regional Analysis
+1910,Brazil,14.498,0.598,0.098,Berkeley Earth,Regional Analysis
+1911,Brazil,13.976,0.076,0.082,Berkeley Earth,Regional Analysis
+1912,Brazil,13.957,0.057,0.082,Berkeley Earth,Regional Analysis
+1913,Brazil,13.775,-0.125,0.084,Berkeley Earth,Regional Analysis
+1914,Brazil,14.123,0.223,0.087,Berkeley Earth,Regional Analysis
+1915,Brazil,14.346,0.446,0.093,Berkeley Earth,Regional Analysis
+1916,Brazil,13.919,0.019,0.081,Berkeley Earth,Regional Analysis
+1917,Brazil,14.025,0.125,0.084,Berkeley Earth,Regional Analysis
+1918,Brazil,14.146,0.246,0.087,Berkeley Earth,Regional Analysis
+1919,Brazil,14.051,0.151,0.085,Berkeley Earth,Regional Analysis
+1920,Brazil,13.841,-0.059,0.082,Berkeley Earth,Regional Analysis
+1921,Brazil,13.938,0.038,0.081,Berkeley Earth,Regional Analysis
+1922,Brazil,13.987,0.087,0.083,Berkeley Earth,Regional Analysis
+1923,Brazil,13.588,-0.312,0.089,Berkeley Earth,Regional Analysis
+1924,Brazil,13.958,0.058,0.082,Berkeley Earth,Regional Analysis
+1925,Brazil,13.883,-0.017,0.081,Berkeley Earth,Regional Analysis
+1926,Brazil,13.998,0.098,0.083,Berkeley Earth,Regional Analysis
+1927,Brazil,13.699,-0.201,0.086,Berkeley Earth,Regional Analysis
+1928,Brazil,14.015,0.115,0.083,Berkeley Earth,Regional Analysis
+1929,Brazil,13.919,0.019,0.081,Berkeley Earth,Regional Analysis
+1930,Brazil,14.107,0.207,0.086,Berkeley Earth,Regional Analysis
+1931,Brazil,13.843,-0.057,0.082,Berkeley Earth,Regional Analysis
+1932,Brazil,13.912,0.012,0.08,Berkeley Earth,Regional Analysis
+1933,Brazil,13.949,0.049,0.081,Berkeley Earth,Regional Analysis
+1934,Brazil,14.103,0.203,0.086,Berkeley Earth,Regional Analysis
+1935,Brazil,13.969,0.069,0.082,Berkeley Earth,Regional Analysis
+1936,Brazil,13.949,0.049,0.081,Berkeley Earth,Regional Analysis
+1937,Brazil,13.968,0.068,0.082,Berkeley Earth,Regional Analysis
+1938,Brazil,13.813,-0.087,0.083,Berkeley Earth,Regional Analysis
+1939,Brazil,13.68,-0.22,0.087,Berkeley Earth,Regional Analysis
+1940,Brazil,14.175,0.275,0.088,Berkeley Earth,Regional Analysis
+1941,Brazil,14.201,0.301,0.089,Berkeley Earth,Regional Analysis
+1942,Brazil,13.675,-0.225,0.087,Berkeley Earth,Regional Analysis
+1943,Brazil,13.987,0.087,0.083,Berkeley Earth,Regional Analysis
+1944,Brazil,14.027,0.127,0.084,Berkeley Earth,Regional Analysis
+1945,Brazil,14.021,0.121,0.084,Berkeley Earth,Regional Analysis
+1946,Brazil,14.337,0.437,0.093,Berkeley Earth,Regional Analysis
+1947,Brazil,13.949,0.049,0.081,Berkeley Earth,Regional Analysis
+1948,Brazil,14.012,0.112,0.083,Berkeley Earth,Regional Analysis
+1949,Brazil,13.715,-0.185,0.086,Berkeley Earth,Regional Analysis
+1950,Brazil,13.948,0.048,0.081,Berkeley Earth,Regional Analysis
+1951,Brazil,14.221,0.321,0.09,Berkeley Earth,Regional Analysis
+1952,Brazil,14.112,0.212,0.086,Berkeley Earth,Regional Analysis
+1953,Brazil,13.951,0.051,0.082,Berkeley Earth,Regional Analysis
+1954,Brazil,13.745,-0.155,0.085,Berkeley Earth,Regional Analysis
+1955,Brazil,14.009,0.109,0.083,Berkeley Earth,Regional Analysis
+1956,Brazil,13.725,-0.175,0.085,Berkeley Earth,Regional Analysis
+1957,Brazil,13.698,-0.202,0.086,Berkeley Earth,Regional Analysis
+1958,Brazil,13.965,0.065,0.082,Berkeley Earth,Regional Analysis
+1959,Brazil,13.887,-0.013,0.08,Berkeley Earth,Regional Analysis
+1960,Brazil,14.037,0.137,0.084,Berkeley Earth,Regional Analysis
+1961,Brazil,14.007,0.107,0.083,Berkeley Earth,Regional Analysis
+1962,Brazil,13.805,-0.095,0.083,Berkeley Earth,Regional Analysis
+1963,Brazil,13.848,-0.052,0.082,Berkeley Earth,Regional Analysis
+1964,Brazil,14.048,0.148,0.084,Berkeley Earth,Regional Analysis
+1965,Brazil,14.055,0.155,0.085,Berkeley Earth,Regional Analysis
+1966,Brazil,14.118,0.218,0.087,Berkeley Earth,Regional Analysis
+1967,Brazil,14.015,0.115,0.083,Berkeley Earth,Regional Analysis
+1968,Brazil,13.945,0.045,0.081,Berkeley Earth,Regional Analysis
+1969,Brazil,14.105,0.205,0.086,Berkeley Earth,Regional Analysis
+1970,Brazil,13.692,-0.208,0.086,Berkeley Earth,Regional Analysis
+1971,Brazil,13.942,0.042,0.081,Berkeley Earth,Regional Analysis
+1972,Brazil,13.877,-0.023,0.081,Berkeley Earth,Regional Analysis
+1973,Brazil,13.916,0.016,0.08,Berkeley Earth,Regional Analysis
+1974,Brazil,14.097,0.197,0.086,Berkeley Earth,Regional Analysis
+1975,Brazil,14.079,0.179,0.085,Berkeley Earth,Regional Analysis
+1976,Brazil,14.152,0.252,0.088,Berkeley Earth,Regional Analysis
+1977,Brazil,13.951,0.051,0.082,Berkeley Earth,Regional Analysis
+1978,Brazil,14.018,0.118,0.084,Berkeley Earth,Regional Analysis
+1979,Brazil,13.893,-0.007,0.08,Berkeley Earth,Regional Analysis
+1980,Brazil,14.029,0.129,0.084,Berkeley Earth,Regional Analysis
+1981,Brazil,14.18,0.28,0.088,Berkeley Earth,Regional Analysis
+1982,Brazil,13.895,-0.005,0.08,Berkeley Earth,Regional Analysis
+1983,Brazil,14.144,0.244,0.087,Berkeley Earth,Regional Analysis
+1984,Brazil,13.965,0.065,0.082,Berkeley Earth,Regional Analysis
+1985,Brazil,13.978,0.078,0.082,Berkeley Earth,Regional Analysis
+1986,Brazil,13.994,0.094,0.083,Berkeley Earth,Regional Analysis
+1987,Brazil,14.172,0.272,0.088,Berkeley Earth,Regional Analysis
+1988,Brazil,13.969,0.069,0.082,Berkeley Earth,Regional Analysis
+1989,Brazil,14.123,0.223,0.087,Berkeley Earth,Regional Analysis
+1990,Brazil,14.198,0.298,0.089,Berkeley Earth,Regional Analysis
+1991,Brazil,14.327,0.427,0.093,Berkeley Earth,Regional Analysis
+1992,Brazil,14.045,0.145,0.084,Berkeley Earth,Regional Analysis
+1993,Brazil,14.256,0.356,0.091,Berkeley Earth,Regional Analysis
+1994,Brazil,14.414,0.514,0.095,Berkeley Earth,Regional Analysis
+1995,Brazil,14.182,0.282,0.088,Berkeley Earth,Regional Analysis
+1996,Brazil,14.185,0.285,0.089,Berkeley Earth,Regional Analysis
+1997,Brazil,14.244,0.344,0.09,Berkeley Earth,Regional Analysis
+1998,Brazil,14.251,0.351,0.091,Berkeley Earth,Regional Analysis
+1999,Brazil,14.141,0.241,0.087,Berkeley Earth,Regional Analysis
+2000,Brazil,14.281,0.381,0.091,Berkeley Earth,Regional Analysis
+2001,Brazil,14.293,0.393,0.092,Berkeley Earth,Regional Analysis
+2002,Brazil,14.375,0.475,0.094,Berkeley Earth,Regional Analysis
+2003,Brazil,14.437,0.537,0.096,Berkeley Earth,Regional Analysis
+2004,Brazil,14.088,0.188,0.086,Berkeley Earth,Regional Analysis
+2005,Brazil,14.37,0.47,0.094,Berkeley Earth,Regional Analysis
+2006,Brazil,14.474,0.574,0.097,Berkeley Earth,Regional Analysis
+2007,Brazil,14.367,0.467,0.094,Berkeley Earth,Regional Analysis
+2008,Brazil,14.489,0.589,0.098,Berkeley Earth,Regional Analysis
+2009,Brazil,14.364,0.464,0.094,Berkeley Earth,Regional Analysis
+2010,Brazil,14.388,0.488,0.095,Berkeley Earth,Regional Analysis
+2011,Brazil,14.568,0.668,0.1,Berkeley Earth,Regional Analysis
+2012,Brazil,14.418,0.518,0.096,Berkeley Earth,Regional Analysis
+2013,Brazil,14.453,0.553,0.097,Berkeley Earth,Regional Analysis
+2014,Brazil,14.601,0.701,0.101,Berkeley Earth,Regional Analysis
+2015,Brazil,14.478,0.578,0.097,Berkeley Earth,Regional Analysis
+2016,Brazil,14.47,0.57,0.097,Berkeley Earth,Regional Analysis
+2017,Brazil,14.549,0.649,0.099,Berkeley Earth,Regional Analysis
+2018,Brazil,14.446,0.546,0.096,Berkeley Earth,Regional Analysis
+2019,Brazil,14.777,0.877,0.106,Berkeley Earth,Regional Analysis
+2020,Brazil,14.465,0.565,0.097,Berkeley Earth,Regional Analysis
+2021,Brazil,14.63,0.73,0.102,Berkeley Earth,Regional Analysis
+2022,Brazil,14.72,0.82,0.105,Berkeley Earth,Regional Analysis
+2023,Brazil,14.766,0.866,0.106,Berkeley Earth,Regional Analysis
+1850,Germany,14.05,0.15,0.084,Berkeley Earth,Regional Analysis
+1851,Germany,13.922,0.022,0.081,Berkeley Earth,Regional Analysis
+1852,Germany,13.659,-0.241,0.087,Berkeley Earth,Regional Analysis
+1853,Germany,13.716,-0.184,0.086,Berkeley Earth,Regional Analysis
+1854,Germany,14.032,0.132,0.084,Berkeley Earth,Regional Analysis
+1855,Germany,14.027,0.127,0.084,Berkeley Earth,Regional Analysis
+1856,Germany,13.663,-0.237,0.087,Berkeley Earth,Regional Analysis
+1857,Germany,14.328,0.428,0.093,Berkeley Earth,Regional Analysis
+1858,Germany,13.635,-0.265,0.088,Berkeley Earth,Regional Analysis
+1859,Germany,14.128,0.228,0.087,Berkeley Earth,Regional Analysis
+1860,Germany,14.562,0.662,0.1,Berkeley Earth,Regional Analysis
+1861,Germany,13.791,-0.109,0.083,Berkeley Earth,Regional Analysis
+1862,Germany,13.406,-0.494,0.095,Berkeley Earth,Regional Analysis
+1863,Germany,13.947,0.047,0.081,Berkeley Earth,Regional Analysis
+1864,Germany,13.528,-0.372,0.091,Berkeley Earth,Regional Analysis
+1865,Germany,14.2,0.3,0.089,Berkeley Earth,Regional Analysis
+1866,Germany,13.731,-0.169,0.085,Berkeley Earth,Regional Analysis
+1867,Germany,13.91,0.01,0.08,Berkeley Earth,Regional Analysis
+1868,Germany,14.563,0.663,0.1,Berkeley Earth,Regional Analysis
+1869,Germany,14.103,0.203,0.086,Berkeley Earth,Regional Analysis
+1870,Germany,13.778,-0.122,0.084,Berkeley Earth,Regional Analysis
+1871,Germany,13.655,-0.245,0.087,Berkeley Earth,Regional Analysis
+1872,Germany,13.95,0.05,0.082,Berkeley Earth,Regional Analysis
+1873,Germany,13.821,-0.079,0.082,Berkeley Earth,Regional Analysis
+1874,Germany,13.987,0.087,0.083,Berkeley Earth,Regional Analysis
+1875,Germany,14.313,0.413,0.092,Berkeley Earth,Regional Analysis
+1876,Germany,13.868,-0.032,0.081,Berkeley Earth,Regional Analysis
+1877,Germany,13.933,0.033,0.081,Berkeley Earth,Regional Analysis
+1878,Germany,13.654,-0.246,0.087,Berkeley Earth,Regional Analysis
+1879,Germany,13.776,-0.124,0.084,Berkeley Earth,Regional Analysis
+1880,Germany,14.046,0.146,0.084,Berkeley Earth,Regional Analysis
+1881,Germany,13.801,-0.099,0.083,Berkeley Earth,Regional Analysis
+1882,Germany,13.702,-0.198,0.086,Berkeley Earth,Regional Analysis
+1883,Germany,13.999,0.099,0.083,Berkeley Earth,Regional Analysis
+1884,Germany,14.127,0.227,0.087,Berkeley Earth,Regional Analysis
+1885,Germany,13.977,0.077,0.082,Berkeley Earth,Regional Analysis
+1886,Germany,14.357,0.457,0.094,Berkeley Earth,Regional Analysis
+1887,Germany,14.198,0.298,0.089,Berkeley Earth,Regional Analysis
+1888,Germany,13.857,-0.043,0.081,Berkeley Earth,Regional Analysis
+1889,Germany,13.999,0.099,0.083,Berkeley Earth,Regional Analysis
+1890,Germany,14.2,0.3,0.089,Berkeley Earth,Regional Analysis
+1891,Germany,13.771,-0.129,0.084,Berkeley Earth,Regional Analysis
+1892,Germany,13.819,-0.081,0.082,Berkeley Earth,Regional Analysis
+1893,Germany,14.076,0.176,0.085,Berkeley Earth,Regional Analysis
+1894,Germany,13.75,-0.15,0.085,Berkeley Earth,Regional Analysis
+1895,Germany,13.916,0.016,0.08,Berkeley Earth,Regional Analysis
+1896,Germany,13.56,-0.34,0.09,Berkeley Earth,Regional Analysis
+1897,Germany,14.15,0.25,0.088,Berkeley Earth,Regional Analysis
+1898,Germany,13.786,-0.114,0.083,Berkeley Earth,Regional Analysis
+1899,Germany,13.955,0.055,0.082,Berkeley Earth,Regional Analysis
+1900,Germany,13.732,-0.168,0.085,Berkeley Earth,Regional Analysis
+1901,Germany,13.901,0.001,0.08,Berkeley Earth,Regional Analysis
+1902,Germany,13.904,0.004,0.08,Berkeley Earth,Regional Analysis
+1903,Germany,14.156,0.256,0.088,Berkeley Earth,Regional Analysis
+1904,Germany,13.834,-0.066,0.082,Berkeley Earth,Regional Analysis
+1905,Germany,13.913,0.013,0.08,Berkeley Earth,Regional Analysis
+1906,Germany,13.662,-0.238,0.087,Berkeley Earth,Regional Analysis
+1907,Germany,13.899,-0.001,0.08,Berkeley Earth,Regional Analysis
+1908,Germany,14.016,0.116,0.083,Berkeley Earth,Regional Analysis
+1909,Germany,14.023,0.123,0.084,Berkeley Earth,Regional Analysis
+1910,Germany,14.178,0.278,0.088,Berkeley Earth,Regional Analysis
+1911,Germany,13.842,-0.058,0.082,Berkeley Earth,Regional Analysis
+1912,Germany,14.195,0.295,0.089,Berkeley Earth,Regional Analysis
+1913,Germany,14.225,0.325,0.09,Berkeley Earth,Regional Analysis
+1914,Germany,13.674,-0.226,0.087,Berkeley Earth,Regional Analysis
+1915,Germany,14.026,0.126,0.084,Berkeley Earth,Regional Analysis
+1916,Germany,14.051,0.151,0.085,Berkeley Earth,Regional Analysis
+1917,Germany,14.054,0.154,0.085,Berkeley Earth,Regional Analysis
+1918,Germany,14.01,0.11,0.083,Berkeley Earth,Regional Analysis
+1919,Germany,14.0,0.1,0.083,Berkeley Earth,Regional Analysis
+1920,Germany,13.973,0.073,0.082,Berkeley Earth,Regional Analysis
+1921,Germany,14.026,0.126,0.084,Berkeley Earth,Regional Analysis
+1922,Germany,13.647,-0.253,0.088,Berkeley Earth,Regional Analysis
+1923,Germany,14.228,0.328,0.09,Berkeley Earth,Regional Analysis
+1924,Germany,14.214,0.314,0.089,Berkeley Earth,Regional Analysis
+1925,Germany,14.013,0.113,0.083,Berkeley Earth,Regional Analysis
+1926,Germany,14.141,0.241,0.087,Berkeley Earth,Regional Analysis
+1927,Germany,13.979,0.079,0.082,Berkeley Earth,Regional Analysis
+1928,Germany,14.353,0.453,0.094,Berkeley Earth,Regional Analysis
+1929,Germany,14.038,0.138,0.084,Berkeley Earth,Regional Analysis
+1930,Germany,13.72,-0.18,0.085,Berkeley Earth,Regional Analysis
+1931,Germany,13.99,0.09,0.083,Berkeley Earth,Regional Analysis
+1932,Germany,14.021,0.121,0.084,Berkeley Earth,Regional Analysis
+1933,Germany,14.121,0.221,0.087,Berkeley Earth,Regional Analysis
+1934,Germany,14.027,0.127,0.084,Berkeley Earth,Regional Analysis
+1935,Germany,13.96,0.06,0.082,Berkeley Earth,Regional Analysis
+1936,Germany,14.197,0.297,0.089,Berkeley Earth,Regional Analysis
+1937,Germany,13.762,-0.138,0.084,Berkeley Earth,Regional Analysis
+1938,Germany,14.046,0.146,0.084,Berkeley Earth,Regional Analysis
+1939,Germany,14.465,0.565,0.097,Berkeley Earth,Regional Analysis
+1940,Germany,14.031,0.131,0.084,Berkeley Earth,Regional Analysis
+1941,Germany,14.037,0.137,0.084,Berkeley Earth,Regional Analysis
+1942,Germany,14.095,0.195,0.086,Berkeley Earth,Regional Analysis
+1943,Germany,14.65,0.75,0.102,Berkeley Earth,Regional Analysis
+1944,Germany,14.587,0.687,0.101,Berkeley Earth,Regional Analysis
+1945,Germany,14.0,0.1,0.083,Berkeley Earth,Regional Analysis
+1946,Germany,13.752,-0.148,0.084,Berkeley Earth,Regional Analysis
+1947,Germany,13.813,-0.087,0.083,Berkeley Earth,Regional Analysis
+1948,Germany,13.823,-0.077,0.082,Berkeley Earth,Regional Analysis
+1949,Germany,13.93,0.03,0.081,Berkeley Earth,Regional Analysis
+1950,Germany,14.076,0.176,0.085,Berkeley Earth,Regional Analysis
+1951,Germany,13.847,-0.053,0.082,Berkeley Earth,Regional Analysis
+1952,Germany,13.844,-0.056,0.082,Berkeley Earth,Regional Analysis
+1953,Germany,13.979,0.079,0.082,Berkeley Earth,Regional Analysis
+1954,Germany,13.858,-0.042,0.081,Berkeley Earth,Regional Analysis
+1955,Germany,13.961,0.061,0.082,Berkeley Earth,Regional Analysis
+1956,Germany,13.938,0.038,0.081,Berkeley Earth,Regional Analysis
+1957,Germany,14.053,0.153,0.085,Berkeley Earth,Regional Analysis
+1958,Germany,14.038,0.138,0.084,Berkeley Earth,Regional Analysis
+1959,Germany,13.875,-0.025,0.081,Berkeley Earth,Regional Analysis
+1960,Germany,13.934,0.034,0.081,Berkeley Earth,Regional Analysis
+1961,Germany,14.039,0.139,0.084,Berkeley Earth,Regional Analysis
+1962,Germany,14.161,0.261,0.088,Berkeley Earth,Regional Analysis
+1963,Germany,13.793,-0.107,0.083,Berkeley Earth,Regional Analysis
+1964,Germany,13.943,0.043,0.081,Berkeley Earth,Regional Analysis
+1965,Germany,14.007,0.107,0.083,Berkeley Earth,Regional Analysis
+1966,Germany,13.947,0.047,0.081,Berkeley Earth,Regional Analysis
+1967,Germany,13.764,-0.136,0.084,Berkeley Earth,Regional Analysis
+1968,Germany,14.092,0.192,0.086,Berkeley Earth,Regional Analysis
+1969,Germany,13.875,-0.025,0.081,Berkeley Earth,Regional Analysis
+1970,Germany,13.898,-0.002,0.08,Berkeley Earth,Regional Analysis
+1971,Germany,14.194,0.294,0.089,Berkeley Earth,Regional Analysis
+1972,Germany,14.001,0.101,0.083,Berkeley Earth,Regional Analysis
+1973,Germany,14.154,0.254,0.088,Berkeley Earth,Regional Analysis
+1974,Germany,13.873,-0.027,0.081,Berkeley Earth,Regional Analysis
+1975,Germany,14.222,0.322,0.09,Berkeley Earth,Regional Analysis
+1976,Germany,14.068,0.168,0.085,Berkeley Earth,Regional Analysis
+1977,Germany,13.948,0.048,0.081,Berkeley Earth,Regional Analysis
+1978,Germany,13.907,0.007,0.08,Berkeley Earth,Regional Analysis
+1979,Germany,14.166,0.266,0.088,Berkeley Earth,Regional Analysis
+1980,Germany,14.071,0.171,0.085,Berkeley Earth,Regional Analysis
+1981,Germany,14.178,0.278,0.088,Berkeley Earth,Regional Analysis
+1982,Germany,14.235,0.335,0.09,Berkeley Earth,Regional Analysis
+1983,Germany,14.223,0.323,0.09,Berkeley Earth,Regional Analysis
+1984,Germany,14.11,0.21,0.086,Berkeley Earth,Regional Analysis
+1985,Germany,14.118,0.218,0.087,Berkeley Earth,Regional Analysis
+1986,Germany,14.164,0.264,0.088,Berkeley Earth,Regional Analysis
+1987,Germany,14.253,0.353,0.091,Berkeley Earth,Regional Analysis
+1988,Germany,14.3,0.4,0.092,Berkeley Earth,Regional Analysis
+1989,Germany,14.336,0.436,0.093,Berkeley Earth,Regional Analysis
+1990,Germany,14.253,0.353,0.091,Berkeley Earth,Regional Analysis
+1991,Germany,14.277,0.377,0.091,Berkeley Earth,Regional Analysis
+1992,Germany,14.479,0.579,0.097,Berkeley Earth,Regional Analysis
+1993,Germany,14.549,0.649,0.099,Berkeley Earth,Regional Analysis
+1994,Germany,14.214,0.314,0.089,Berkeley Earth,Regional Analysis
+1995,Germany,14.577,0.677,0.1,Berkeley Earth,Regional Analysis
+1996,Germany,14.432,0.532,0.096,Berkeley Earth,Regional Analysis
+1997,Germany,14.611,0.711,0.101,Berkeley Earth,Regional Analysis
+1998,Germany,14.628,0.728,0.102,Berkeley Earth,Regional Analysis
+1999,Germany,14.598,0.698,0.101,Berkeley Earth,Regional Analysis
+2000,Germany,14.724,0.824,0.105,Berkeley Earth,Regional Analysis
+2001,Germany,14.53,0.63,0.099,Berkeley Earth,Regional Analysis
+2002,Germany,14.765,0.865,0.106,Berkeley Earth,Regional Analysis
+2003,Germany,14.8,0.9,0.107,Berkeley Earth,Regional Analysis
+2004,Germany,14.753,0.853,0.106,Berkeley Earth,Regional Analysis
+2005,Germany,14.64,0.74,0.102,Berkeley Earth,Regional Analysis
+2006,Germany,14.785,0.885,0.107,Berkeley Earth,Regional Analysis
+2007,Germany,14.603,0.703,0.101,Berkeley Earth,Regional Analysis
+2008,Germany,14.671,0.771,0.103,Berkeley Earth,Regional Analysis
+2009,Germany,14.698,0.798,0.104,Berkeley Earth,Regional Analysis
+2010,Germany,14.788,0.888,0.107,Berkeley Earth,Regional Analysis
+2011,Germany,14.906,1.006,0.11,Berkeley Earth,Regional Analysis
+2012,Germany,14.77,0.87,0.106,Berkeley Earth,Regional Analysis
+2013,Germany,14.932,1.032,0.111,Berkeley Earth,Regional Analysis
+2014,Germany,14.961,1.061,0.112,Berkeley Earth,Regional Analysis
+2015,Germany,14.945,1.045,0.111,Berkeley Earth,Regional Analysis
+2016,Germany,15.039,1.139,0.114,Berkeley Earth,Regional Analysis
+2017,Germany,15.057,1.157,0.115,Berkeley Earth,Regional Analysis
+2018,Germany,15.031,1.131,0.114,Berkeley Earth,Regional Analysis
+2019,Germany,15.067,1.167,0.115,Berkeley Earth,Regional Analysis
+2020,Germany,15.088,1.188,0.116,Berkeley Earth,Regional Analysis
+2021,Germany,15.202,1.302,0.119,Berkeley Earth,Regional Analysis
+2022,Germany,14.954,1.054,0.112,Berkeley Earth,Regional Analysis
+2023,Germany,15.197,1.297,0.119,Berkeley Earth,Regional Analysis
+1850,Japan,14.278,0.378,0.091,Berkeley Earth,Regional Analysis
+1851,Japan,13.688,-0.212,0.086,Berkeley Earth,Regional Analysis
+1852,Japan,13.83,-0.07,0.082,Berkeley Earth,Regional Analysis
+1853,Japan,13.914,0.014,0.08,Berkeley Earth,Regional Analysis
+1854,Japan,14.026,0.126,0.084,Berkeley Earth,Regional Analysis
+1855,Japan,13.759,-0.141,0.084,Berkeley Earth,Regional Analysis
+1856,Japan,13.58,-0.32,0.09,Berkeley Earth,Regional Analysis
+1857,Japan,13.842,-0.058,0.082,Berkeley Earth,Regional Analysis
+1858,Japan,14.067,0.167,0.085,Berkeley Earth,Regional Analysis
+1859,Japan,13.973,0.073,0.082,Berkeley Earth,Regional Analysis
+1860,Japan,13.833,-0.067,0.082,Berkeley Earth,Regional Analysis
+1861,Japan,14.057,0.157,0.085,Berkeley Earth,Regional Analysis
+1862,Japan,13.662,-0.238,0.087,Berkeley Earth,Regional Analysis
+1863,Japan,13.903,0.003,0.08,Berkeley Earth,Regional Analysis
+1864,Japan,14.063,0.163,0.085,Berkeley Earth,Regional Analysis
+1865,Japan,13.971,0.071,0.082,Berkeley Earth,Regional Analysis
+1866,Japan,13.792,-0.108,0.083,Berkeley Earth,Regional Analysis
+1867,Japan,13.948,0.048,0.081,Berkeley Earth,Regional Analysis
+1868,Japan,13.862,-0.038,0.081,Berkeley Earth,Regional Analysis
+1869,Japan,13.727,-0.173,0.085,Berkeley Earth,Regional Analysis
+1870,Japan,13.887,-0.013,0.08,Berkeley Earth,Regional Analysis
+1871,Japan,13.933,0.033,0.081,Berkeley Earth,Regional Analysis
+1872,Japan,13.833,-0.067,0.082,Berkeley Earth,Regional Analysis
+1873,Japan,14.204,0.304,0.089,Berkeley Earth,Regional Analysis
+1874,Japan,14.062,0.162,0.085,Berkeley Earth,Regional Analysis
+1875,Japan,14.183,0.283,0.088,Berkeley Earth,Regional Analysis
+1876,Japan,14.052,0.152,0.085,Berkeley Earth,Regional Analysis
+1877,Japan,13.746,-0.154,0.085,Berkeley Earth,Regional Analysis
+1878,Japan,14.082,0.182,0.085,Berkeley Earth,Regional Analysis
+1879,Japan,13.922,0.022,0.081,Berkeley Earth,Regional Analysis
+1880,Japan,13.567,-0.333,0.09,Berkeley Earth,Regional Analysis
+1881,Japan,13.893,-0.007,0.08,Berkeley Earth,Regional Analysis
+1882,Japan,13.918,0.018,0.081,Berkeley Earth,Regional Analysis
+1883,Japan,13.929,0.029,0.081,Berkeley Earth,Regional Analysis
+1884,Japan,13.795,-0.105,0.083,Berkeley Earth,Regional Analysis
+1885,Japan,13.899,-0.001,0.08,Berkeley Earth,Regional Analysis
+1886,Japan,14.363,0.463,0.094,Berkeley Earth,Regional Analysis
+1887,Japan,13.844,-0.056,0.082,Berkeley Earth,Regional Analysis
+1888,Japan,13.945,0.045,0.081,Berkeley Earth,Regional Analysis
+1889,Japan,14.242,0.342,0.09,Berkeley Earth,Regional Analysis
+1890,Japan,13.736,-0.164,0.085,Berkeley Earth,Regional Analysis
+1891,Japan,14.071,0.171,0.085,Berkeley Earth,Regional Analysis
+1892,Japan,13.954,0.054,0.082,Berkeley Earth,Regional Analysis
+1893,Japan,13.969,0.069,0.082,Berkeley Earth,Regional Analysis
+1894,Japan,13.966,0.066,0.082,Berkeley Earth,Regional Analysis
+1895,Japan,14.256,0.356,0.091,Berkeley Earth,Regional Analysis
+1896,Japan,14.108,0.208,0.086,Berkeley Earth,Regional Analysis
+1897,Japan,13.921,0.021,0.081,Berkeley Earth,Regional Analysis
+1898,Japan,14.057,0.157,0.085,Berkeley Earth,Regional Analysis
+1899,Japan,13.852,-0.048,0.081,Berkeley Earth,Regional Analysis
+1900,Japan,13.88,-0.02,0.081,Berkeley Earth,Regional Analysis
+1901,Japan,13.807,-0.093,0.083,Berkeley Earth,Regional Analysis
+1902,Japan,13.89,-0.01,0.08,Berkeley Earth,Regional Analysis
+1903,Japan,13.772,-0.128,0.084,Berkeley Earth,Regional Analysis
+1904,Japan,13.806,-0.094,0.083,Berkeley Earth,Regional Analysis
+1905,Japan,13.916,0.016,0.08,Berkeley Earth,Regional Analysis
+1906,Japan,14.22,0.32,0.09,Berkeley Earth,Regional Analysis
+1907,Japan,14.203,0.303,0.089,Berkeley Earth,Regional Analysis
+1908,Japan,13.954,0.054,0.082,Berkeley Earth,Regional Analysis
+1909,Japan,14.145,0.245,0.087,Berkeley Earth,Regional Analysis
+1910,Japan,13.832,-0.068,0.082,Berkeley Earth,Regional Analysis
+1911,Japan,14.207,0.307,0.089,Berkeley Earth,Regional Analysis
+1912,Japan,13.861,-0.039,0.081,Berkeley Earth,Regional Analysis
+1913,Japan,13.998,0.098,0.083,Berkeley Earth,Regional Analysis
+1914,Japan,14.25,0.35,0.091,Berkeley Earth,Regional Analysis
+1915,Japan,13.616,-0.284,0.089,Berkeley Earth,Regional Analysis
+1916,Japan,13.742,-0.158,0.085,Berkeley Earth,Regional Analysis
+1917,Japan,14.326,0.426,0.093,Berkeley Earth,Regional Analysis
+1918,Japan,13.87,-0.03,0.081,Berkeley Earth,Regional Analysis
+1919,Japan,13.985,0.085,0.083,Berkeley Earth,Regional Analysis
+1920,Japan,14.09,0.19,0.086,Berkeley Earth,Regional Analysis
+1921,Japan,14.207,0.307,0.089,Berkeley Earth,Regional Analysis
+1922,Japan,14.033,0.133,0.084,Berkeley Earth,Regional Analysis
+1923,Japan,13.952,0.052,0.082,Berkeley Earth,Regional Analysis
+1924,Japan,13.751,-0.149,0.084,Berkeley Earth,Regional Analysis
+1925,Japan,14.124,0.224,0.087,Berkeley Earth,Regional Analysis
+1926,Japan,14.186,0.286,0.089,Berkeley Earth,Regional Analysis
+1927,Japan,13.969,0.069,0.082,Berkeley Earth,Regional Analysis
+1928,Japan,13.794,-0.106,0.083,Berkeley Earth,Regional Analysis
+1929,Japan,14.024,0.124,0.084,Berkeley Earth,Regional Analysis
+1930,Japan,14.094,0.194,0.086,Berkeley Earth,Regional Analysis
+1931,Japan,13.646,-0.254,0.088,Berkeley Earth,Regional Analysis
+1932,Japan,14.134,0.234,0.087,Berkeley Earth,Regional Analysis
+1933,Japan,14.299,0.399,0.092,Berkeley Earth,Regional Analysis
+1934,Japan,14.116,0.216,0.086,Berkeley Earth,Regional Analysis
+1935,Japan,14.131,0.231,0.087,Berkeley Earth,Regional Analysis
+1936,Japan,14.05,0.15,0.085,Berkeley Earth,Regional Analysis
+1937,Japan,14.161,0.261,0.088,Berkeley Earth,Regional Analysis
+1938,Japan,14.031,0.131,0.084,Berkeley Earth,Regional Analysis
+1939,Japan,14.058,0.158,0.085,Berkeley Earth,Regional Analysis
+1940,Japan,13.837,-0.063,0.082,Berkeley Earth,Regional Analysis
+1941,Japan,13.941,0.041,0.081,Berkeley Earth,Regional Analysis
+1942,Japan,14.266,0.366,0.091,Berkeley Earth,Regional Analysis
+1943,Japan,13.915,0.015,0.08,Berkeley Earth,Regional Analysis
+1944,Japan,13.899,-0.001,0.08,Berkeley Earth,Regional Analysis
+1945,Japan,13.971,0.071,0.082,Berkeley Earth,Regional Analysis
+1946,Japan,14.064,0.164,0.085,Berkeley Earth,Regional Analysis
+1947,Japan,14.069,0.169,0.085,Berkeley Earth,Regional Analysis
+1948,Japan,14.31,0.41,0.092,Berkeley Earth,Regional Analysis
+1949,Japan,14.083,0.183,0.085,Berkeley Earth,Regional Analysis
+1950,Japan,13.91,0.01,0.08,Berkeley Earth,Regional Analysis
+1951,Japan,13.777,-0.123,0.084,Berkeley Earth,Regional Analysis
+1952,Japan,13.984,0.084,0.083,Berkeley Earth,Regional Analysis
+1953,Japan,13.98,0.08,0.082,Berkeley Earth,Regional Analysis
+1954,Japan,13.952,0.052,0.082,Berkeley Earth,Regional Analysis
+1955,Japan,14.041,0.141,0.084,Berkeley Earth,Regional Analysis
+1956,Japan,13.664,-0.236,0.087,Berkeley Earth,Regional Analysis
+1957,Japan,14.105,0.205,0.086,Berkeley Earth,Regional Analysis
+1958,Japan,14.122,0.222,0.087,Berkeley Earth,Regional Analysis
+1959,Japan,13.897,-0.003,0.08,Berkeley Earth,Regional Analysis
+1960,Japan,13.79,-0.11,0.083,Berkeley Earth,Regional Analysis
+1961,Japan,13.889,-0.011,0.08,Berkeley Earth,Regional Analysis
+1962,Japan,13.891,-0.009,0.08,Berkeley Earth,Regional Analysis
+1963,Japan,14.024,0.124,0.084,Berkeley Earth,Regional Analysis
+1964,Japan,13.848,-0.052,0.082,Berkeley Earth,Regional Analysis
+1965,Japan,14.196,0.296,0.089,Berkeley Earth,Regional Analysis
+1966,Japan,14.037,0.137,0.084,Berkeley Earth,Regional Analysis
+1967,Japan,14.167,0.267,0.088,Berkeley Earth,Regional Analysis
+1968,Japan,14.07,0.17,0.085,Berkeley Earth,Regional Analysis
+1969,Japan,14.037,0.137,0.084,Berkeley Earth,Regional Analysis
+1970,Japan,13.918,0.018,0.081,Berkeley Earth,Regional Analysis
+1971,Japan,14.095,0.195,0.086,Berkeley Earth,Regional Analysis
+1972,Japan,14.149,0.249,0.087,Berkeley Earth,Regional Analysis
+1973,Japan,14.255,0.355,0.091,Berkeley Earth,Regional Analysis
+1974,Japan,14.175,0.275,0.088,Berkeley Earth,Regional Analysis
+1975,Japan,14.113,0.213,0.086,Berkeley Earth,Regional Analysis
+1976,Japan,13.738,-0.162,0.085,Berkeley Earth,Regional Analysis
+1977,Japan,14.131,0.231,0.087,Berkeley Earth,Regional Analysis
+1978,Japan,13.943,0.043,0.081,Berkeley Earth,Regional Analysis
+1979,Japan,13.81,-0.09,0.083,Berkeley Earth,Regional Analysis
+1980,Japan,14.076,0.176,0.085,Berkeley Earth,Regional Analysis
+1981,Japan,13.987,0.087,0.083,Berkeley Earth,Regional Analysis
+1982,Japan,14.02,0.12,0.084,Berkeley Earth,Regional Analysis
+1983,Japan,14.075,0.175,0.085,Berkeley Earth,Regional Analysis
+1984,Japan,14.032,0.132,0.084,Berkeley Earth,Regional Analysis
+1985,Japan,14.067,0.167,0.085,Berkeley Earth,Regional Analysis
+1986,Japan,14.163,0.263,0.088,Berkeley Earth,Regional Analysis
+1987,Japan,14.158,0.258,0.088,Berkeley Earth,Regional Analysis
+1988,Japan,14.381,0.481,0.094,Berkeley Earth,Regional Analysis
+1989,Japan,14.335,0.435,0.093,Berkeley Earth,Regional Analysis
+1990,Japan,14.193,0.293,0.089,Berkeley Earth,Regional Analysis
+1991,Japan,14.409,0.509,0.095,Berkeley Earth,Regional Analysis
+1992,Japan,14.207,0.307,0.089,Berkeley Earth,Regional Analysis
+1993,Japan,14.038,0.138,0.084,Berkeley Earth,Regional Analysis
+1994,Japan,14.217,0.317,0.09,Berkeley Earth,Regional Analysis
+1995,Japan,14.287,0.387,0.092,Berkeley Earth,Regional Analysis
+1996,Japan,14.381,0.481,0.094,Berkeley Earth,Regional Analysis
+1997,Japan,14.434,0.534,0.096,Berkeley Earth,Regional Analysis
+1998,Japan,14.504,0.604,0.098,Berkeley Earth,Regional Analysis
+1999,Japan,14.567,0.667,0.1,Berkeley Earth,Regional Analysis
+2000,Japan,14.268,0.368,0.091,Berkeley Earth,Regional Analysis
+2001,Japan,14.322,0.422,0.093,Berkeley Earth,Regional Analysis
+2002,Japan,14.549,0.649,0.099,Berkeley Earth,Regional Analysis
+2003,Japan,14.503,0.603,0.098,Berkeley Earth,Regional Analysis
+2004,Japan,14.41,0.51,0.095,Berkeley Earth,Regional Analysis
+2005,Japan,14.67,0.77,0.103,Berkeley Earth,Regional Analysis
+2006,Japan,14.592,0.692,0.101,Berkeley Earth,Regional Analysis
+2007,Japan,14.685,0.785,0.104,Berkeley Earth,Regional Analysis
+2008,Japan,14.638,0.738,0.102,Berkeley Earth,Regional Analysis
+2009,Japan,14.491,0.591,0.098,Berkeley Earth,Regional Analysis
+2010,Japan,14.616,0.716,0.101,Berkeley Earth,Regional Analysis
+2011,Japan,14.56,0.66,0.1,Berkeley Earth,Regional Analysis
+2012,Japan,14.573,0.673,0.1,Berkeley Earth,Regional Analysis
+2013,Japan,14.665,0.765,0.103,Berkeley Earth,Regional Analysis
+2014,Japan,14.689,0.789,0.104,Berkeley Earth,Regional Analysis
+2015,Japan,14.516,0.616,0.098,Berkeley Earth,Regional Analysis
+2016,Japan,14.701,0.801,0.104,Berkeley Earth,Regional Analysis
+2017,Japan,14.7,0.8,0.104,Berkeley Earth,Regional Analysis
+2018,Japan,14.757,0.857,0.106,Berkeley Earth,Regional Analysis
+2019,Japan,14.738,0.838,0.105,Berkeley Earth,Regional Analysis
+2020,Japan,14.73,0.83,0.105,Berkeley Earth,Regional Analysis
+2021,Japan,14.839,0.939,0.108,Berkeley Earth,Regional Analysis
+2022,Japan,14.809,0.909,0.107,Berkeley Earth,Regional Analysis
+2023,Japan,14.676,0.776,0.103,Berkeley Earth,Regional Analysis
+1850,United Kingdom,13.897,-0.003,0.08,Berkeley Earth,Regional Analysis
+1851,United Kingdom,13.75,-0.15,0.084,Berkeley Earth,Regional Analysis
+1852,United Kingdom,14.155,0.255,0.088,Berkeley Earth,Regional Analysis
+1853,United Kingdom,13.795,-0.105,0.083,Berkeley Earth,Regional Analysis
+1854,United Kingdom,13.406,-0.494,0.095,Berkeley Earth,Regional Analysis
+1855,United Kingdom,13.516,-0.384,0.092,Berkeley Earth,Regional Analysis
+1856,United Kingdom,14.039,0.139,0.084,Berkeley Earth,Regional Analysis
+1857,United Kingdom,13.524,-0.376,0.091,Berkeley Earth,Regional Analysis
+1858,United Kingdom,14.233,0.333,0.09,Berkeley Earth,Regional Analysis
+1859,United Kingdom,13.811,-0.089,0.083,Berkeley Earth,Regional Analysis
+1860,United Kingdom,13.987,0.087,0.083,Berkeley Earth,Regional Analysis
+1861,United Kingdom,14.097,0.197,0.086,Berkeley Earth,Regional Analysis
+1862,United Kingdom,13.849,-0.051,0.082,Berkeley Earth,Regional Analysis
+1863,United Kingdom,14.067,0.167,0.085,Berkeley Earth,Regional Analysis
+1864,United Kingdom,13.701,-0.199,0.086,Berkeley Earth,Regional Analysis
+1865,United Kingdom,14.042,0.142,0.084,Berkeley Earth,Regional Analysis
+1866,United Kingdom,13.84,-0.06,0.082,Berkeley Earth,Regional Analysis
+1867,United Kingdom,13.969,0.069,0.082,Berkeley Earth,Regional Analysis
+1868,United Kingdom,13.88,-0.02,0.081,Berkeley Earth,Regional Analysis
+1869,United Kingdom,13.83,-0.07,0.082,Berkeley Earth,Regional Analysis
+1870,United Kingdom,13.561,-0.339,0.09,Berkeley Earth,Regional Analysis
+1871,United Kingdom,14.272,0.372,0.091,Berkeley Earth,Regional Analysis
+1872,United Kingdom,13.758,-0.142,0.084,Berkeley Earth,Regional Analysis
+1873,United Kingdom,13.724,-0.176,0.085,Berkeley Earth,Regional Analysis
+1874,United Kingdom,13.539,-0.361,0.091,Berkeley Earth,Regional Analysis
+1875,United Kingdom,13.791,-0.109,0.083,Berkeley Earth,Regional Analysis
+1876,United Kingdom,14.284,0.384,0.092,Berkeley Earth,Regional Analysis
+1877,United Kingdom,13.856,-0.044,0.081,Berkeley Earth,Regional Analysis
+1878,United Kingdom,13.448,-0.452,0.094,Berkeley Earth,Regional Analysis
+1879,United Kingdom,14.248,0.348,0.09,Berkeley Earth,Regional Analysis
+1880,United Kingdom,14.142,0.242,0.087,Berkeley Earth,Regional Analysis
+1881,United Kingdom,14.271,0.371,0.091,Berkeley Earth,Regional Analysis
+1882,United Kingdom,13.877,-0.023,0.081,Berkeley Earth,Regional Analysis
+1883,United Kingdom,13.743,-0.157,0.085,Berkeley Earth,Regional Analysis
+1884,United Kingdom,14.178,0.278,0.088,Berkeley Earth,Regional Analysis
+1885,United Kingdom,13.834,-0.066,0.082,Berkeley Earth,Regional Analysis
+1886,United Kingdom,13.644,-0.256,0.088,Berkeley Earth,Regional Analysis
+1887,United Kingdom,13.805,-0.095,0.083,Berkeley Earth,Regional Analysis
+1888,United Kingdom,14.14,0.24,0.087,Berkeley Earth,Regional Analysis
+1889,United Kingdom,13.953,0.053,0.082,Berkeley Earth,Regional Analysis
+1890,United Kingdom,14.035,0.135,0.084,Berkeley Earth,Regional Analysis
+1891,United Kingdom,13.796,-0.104,0.083,Berkeley Earth,Regional Analysis
+1892,United Kingdom,13.876,-0.024,0.081,Berkeley Earth,Regional Analysis
+1893,United Kingdom,14.175,0.275,0.088,Berkeley Earth,Regional Analysis
+1894,United Kingdom,14.124,0.224,0.087,Berkeley Earth,Regional Analysis
+1895,United Kingdom,13.625,-0.275,0.088,Berkeley Earth,Regional Analysis
+1896,United Kingdom,13.853,-0.047,0.081,Berkeley Earth,Regional Analysis
+1897,United Kingdom,13.868,-0.032,0.081,Berkeley Earth,Regional Analysis
+1898,United Kingdom,13.867,-0.033,0.081,Berkeley Earth,Regional Analysis
+1899,United Kingdom,13.967,0.067,0.082,Berkeley Earth,Regional Analysis
+1900,United Kingdom,14.087,0.187,0.086,Berkeley Earth,Regional Analysis
+1901,United Kingdom,14.078,0.178,0.085,Berkeley Earth,Regional Analysis
+1902,United Kingdom,13.563,-0.337,0.09,Berkeley Earth,Regional Analysis
+1903,United Kingdom,14.188,0.288,0.089,Berkeley Earth,Regional Analysis
+1904,United Kingdom,14.146,0.246,0.087,Berkeley Earth,Regional Analysis
+1905,United Kingdom,14.046,0.146,0.084,Berkeley Earth,Regional Analysis
+1906,United Kingdom,13.705,-0.195,0.086,Berkeley Earth,Regional Analysis
+1907,United Kingdom,14.042,0.142,0.084,Berkeley Earth,Regional Analysis
+1908,United Kingdom,13.921,0.021,0.081,Berkeley Earth,Regional Analysis
+1909,United Kingdom,13.564,-0.336,0.09,Berkeley Earth,Regional Analysis
+1910,United Kingdom,13.918,0.018,0.081,Berkeley Earth,Regional Analysis
+1911,United Kingdom,14.251,0.351,0.091,Berkeley Earth,Regional Analysis
+1912,United Kingdom,14.069,0.169,0.085,Berkeley Earth,Regional Analysis
+1913,United Kingdom,13.867,-0.033,0.081,Berkeley Earth,Regional Analysis
+1914,United Kingdom,13.973,0.073,0.082,Berkeley Earth,Regional Analysis
+1915,United Kingdom,13.746,-0.154,0.085,Berkeley Earth,Regional Analysis
+1916,United Kingdom,13.925,0.025,0.081,Berkeley Earth,Regional Analysis
+1917,United Kingdom,14.122,0.222,0.087,Berkeley Earth,Regional Analysis
+1918,United Kingdom,13.928,0.028,0.081,Berkeley Earth,Regional Analysis
+1919,United Kingdom,13.913,0.013,0.08,Berkeley Earth,Regional Analysis
+1920,United Kingdom,14.032,0.132,0.084,Berkeley Earth,Regional Analysis
+1921,United Kingdom,14.147,0.247,0.087,Berkeley Earth,Regional Analysis
+1922,United Kingdom,13.804,-0.096,0.083,Berkeley Earth,Regional Analysis
+1923,United Kingdom,14.075,0.175,0.085,Berkeley Earth,Regional Analysis
+1924,United Kingdom,13.941,0.041,0.081,Berkeley Earth,Regional Analysis
+1925,United Kingdom,13.951,0.051,0.082,Berkeley Earth,Regional Analysis
+1926,United Kingdom,13.907,0.007,0.08,Berkeley Earth,Regional Analysis
+1927,United Kingdom,13.951,0.051,0.082,Berkeley Earth,Regional Analysis
+1928,United Kingdom,13.895,-0.005,0.08,Berkeley Earth,Regional Analysis
+1929,United Kingdom,13.934,0.034,0.081,Berkeley Earth,Regional Analysis
+1930,United Kingdom,13.993,0.093,0.083,Berkeley Earth,Regional Analysis
+1931,United Kingdom,13.921,0.021,0.081,Berkeley Earth,Regional Analysis
+1932,United Kingdom,13.956,0.056,0.082,Berkeley Earth,Regional Analysis
+1933,United Kingdom,13.996,0.096,0.083,Berkeley Earth,Regional Analysis
+1934,United Kingdom,14.273,0.373,0.091,Berkeley Earth,Regional Analysis
+1935,United Kingdom,14.154,0.254,0.088,Berkeley Earth,Regional Analysis
+1936,United Kingdom,13.794,-0.106,0.083,Berkeley Earth,Regional Analysis
+1937,United Kingdom,13.946,0.046,0.081,Berkeley Earth,Regional Analysis
+1938,United Kingdom,13.794,-0.106,0.083,Berkeley Earth,Regional Analysis
+1939,United Kingdom,13.877,-0.023,0.081,Berkeley Earth,Regional Analysis
+1940,United Kingdom,13.675,-0.225,0.087,Berkeley Earth,Regional Analysis
+1941,United Kingdom,13.942,0.042,0.081,Berkeley Earth,Regional Analysis
+1942,United Kingdom,14.16,0.26,0.088,Berkeley Earth,Regional Analysis
+1943,United Kingdom,13.973,0.073,0.082,Berkeley Earth,Regional Analysis
+1944,United Kingdom,13.708,-0.192,0.086,Berkeley Earth,Regional Analysis
+1945,United Kingdom,14.632,0.732,0.102,Berkeley Earth,Regional Analysis
+1946,United Kingdom,14.149,0.249,0.087,Berkeley Earth,Regional Analysis
+1947,United Kingdom,13.898,-0.002,0.08,Berkeley Earth,Regional Analysis
+1948,United Kingdom,14.035,0.135,0.084,Berkeley Earth,Regional Analysis
+1949,United Kingdom,14.135,0.235,0.087,Berkeley Earth,Regional Analysis
+1950,United Kingdom,13.932,0.032,0.081,Berkeley Earth,Regional Analysis
+1951,United Kingdom,14.241,0.341,0.09,Berkeley Earth,Regional Analysis
+1952,United Kingdom,13.941,0.041,0.081,Berkeley Earth,Regional Analysis
+1953,United Kingdom,14.02,0.12,0.084,Berkeley Earth,Regional Analysis
+1954,United Kingdom,13.892,-0.008,0.08,Berkeley Earth,Regional Analysis
+1955,United Kingdom,13.905,0.005,0.08,Berkeley Earth,Regional Analysis
+1956,United Kingdom,14.07,0.17,0.085,Berkeley Earth,Regional Analysis
+1957,United Kingdom,14.279,0.379,0.091,Berkeley Earth,Regional Analysis
+1958,United Kingdom,14.171,0.271,0.088,Berkeley Earth,Regional Analysis
+1959,United Kingdom,14.044,0.144,0.084,Berkeley Earth,Regional Analysis
+1960,United Kingdom,13.92,0.02,0.081,Berkeley Earth,Regional Analysis
+1961,United Kingdom,14.108,0.208,0.086,Berkeley Earth,Regional Analysis
+1962,United Kingdom,14.136,0.236,0.087,Berkeley Earth,Regional Analysis
+1963,United Kingdom,13.816,-0.084,0.083,Berkeley Earth,Regional Analysis
+1964,United Kingdom,14.251,0.351,0.091,Berkeley Earth,Regional Analysis
+1965,United Kingdom,14.041,0.141,0.084,Berkeley Earth,Regional Analysis
+1966,United Kingdom,14.019,0.119,0.084,Berkeley Earth,Regional Analysis
+1967,United Kingdom,14.1,0.2,0.086,Berkeley Earth,Regional Analysis
+1968,United Kingdom,13.952,0.052,0.082,Berkeley Earth,Regional Analysis
+1969,United Kingdom,13.928,0.028,0.081,Berkeley Earth,Regional Analysis
+1970,United Kingdom,13.871,-0.029,0.081,Berkeley Earth,Regional Analysis
+1971,United Kingdom,13.952,0.052,0.082,Berkeley Earth,Regional Analysis
+1972,United Kingdom,14.205,0.305,0.089,Berkeley Earth,Regional Analysis
+1973,United Kingdom,14.121,0.221,0.087,Berkeley Earth,Regional Analysis
+1974,United Kingdom,14.093,0.193,0.086,Berkeley Earth,Regional Analysis
+1975,United Kingdom,14.188,0.288,0.089,Berkeley Earth,Regional Analysis
+1976,United Kingdom,14.169,0.269,0.088,Berkeley Earth,Regional Analysis
+1977,United Kingdom,14.133,0.233,0.087,Berkeley Earth,Regional Analysis
+1978,United Kingdom,14.183,0.283,0.088,Berkeley Earth,Regional Analysis
+1979,United Kingdom,13.922,0.022,0.081,Berkeley Earth,Regional Analysis
+1980,United Kingdom,14.166,0.266,0.088,Berkeley Earth,Regional Analysis
+1981,United Kingdom,14.07,0.17,0.085,Berkeley Earth,Regional Analysis
+1982,United Kingdom,14.133,0.233,0.087,Berkeley Earth,Regional Analysis
+1983,United Kingdom,14.186,0.286,0.089,Berkeley Earth,Regional Analysis
+1984,United Kingdom,14.007,0.107,0.083,Berkeley Earth,Regional Analysis
+1985,United Kingdom,14.224,0.324,0.09,Berkeley Earth,Regional Analysis
+1986,United Kingdom,14.082,0.182,0.085,Berkeley Earth,Regional Analysis
+1987,United Kingdom,14.227,0.327,0.09,Berkeley Earth,Regional Analysis
+1988,United Kingdom,14.407,0.507,0.095,Berkeley Earth,Regional Analysis
+1989,United Kingdom,14.027,0.127,0.084,Berkeley Earth,Regional Analysis
+1990,United Kingdom,14.389,0.489,0.095,Berkeley Earth,Regional Analysis
+1991,United Kingdom,14.187,0.287,0.089,Berkeley Earth,Regional Analysis
+1992,United Kingdom,14.289,0.389,0.092,Berkeley Earth,Regional Analysis
+1993,United Kingdom,14.34,0.44,0.093,Berkeley Earth,Regional Analysis
+1994,United Kingdom,14.373,0.473,0.094,Berkeley Earth,Regional Analysis
+1995,United Kingdom,14.401,0.501,0.095,Berkeley Earth,Regional Analysis
+1996,United Kingdom,14.333,0.433,0.093,Berkeley Earth,Regional Analysis
+1997,United Kingdom,14.424,0.524,0.096,Berkeley Earth,Regional Analysis
+1998,United Kingdom,14.369,0.469,0.094,Berkeley Earth,Regional Analysis
+1999,United Kingdom,14.479,0.579,0.097,Berkeley Earth,Regional Analysis
+2000,United Kingdom,14.368,0.468,0.094,Berkeley Earth,Regional Analysis
+2001,United Kingdom,14.558,0.658,0.1,Berkeley Earth,Regional Analysis
+2002,United Kingdom,14.425,0.525,0.096,Berkeley Earth,Regional Analysis
+2003,United Kingdom,14.46,0.56,0.097,Berkeley Earth,Regional Analysis
+2004,United Kingdom,14.711,0.811,0.104,Berkeley Earth,Regional Analysis
+2005,United Kingdom,14.542,0.642,0.099,Berkeley Earth,Regional Analysis
+2006,United Kingdom,14.645,0.745,0.102,Berkeley Earth,Regional Analysis
+2007,United Kingdom,14.417,0.517,0.096,Berkeley Earth,Regional Analysis
+2008,United Kingdom,14.59,0.69,0.101,Berkeley Earth,Regional Analysis
+2009,United Kingdom,14.629,0.729,0.102,Berkeley Earth,Regional Analysis
+2010,United Kingdom,14.562,0.662,0.1,Berkeley Earth,Regional Analysis
+2011,United Kingdom,14.819,0.919,0.108,Berkeley Earth,Regional Analysis
+2012,United Kingdom,14.781,0.881,0.106,Berkeley Earth,Regional Analysis
+2013,United Kingdom,14.683,0.783,0.104,Berkeley Earth,Regional Analysis
+2014,United Kingdom,14.563,0.663,0.1,Berkeley Earth,Regional Analysis
+2015,United Kingdom,14.666,0.766,0.103,Berkeley Earth,Regional Analysis
+2016,United Kingdom,14.82,0.92,0.108,Berkeley Earth,Regional Analysis
+2017,United Kingdom,14.926,1.026,0.111,Berkeley Earth,Regional Analysis
+2018,United Kingdom,14.87,0.97,0.109,Berkeley Earth,Regional Analysis
+2019,United Kingdom,14.8,0.9,0.107,Berkeley Earth,Regional Analysis
+2020,United Kingdom,14.89,0.99,0.11,Berkeley Earth,Regional Analysis
+2021,United Kingdom,14.82,0.92,0.108,Berkeley Earth,Regional Analysis
+2022,United Kingdom,14.79,0.89,0.107,Berkeley Earth,Regional Analysis
+2023,United Kingdom,14.905,1.005,0.11,Berkeley Earth,Regional Analysis
+1850,France,14.306,0.406,0.092,Berkeley Earth,Regional Analysis
+1851,France,13.673,-0.227,0.087,Berkeley Earth,Regional Analysis
+1852,France,13.814,-0.086,0.083,Berkeley Earth,Regional Analysis
+1853,France,13.436,-0.464,0.094,Berkeley Earth,Regional Analysis
+1854,France,13.945,0.045,0.081,Berkeley Earth,Regional Analysis
+1855,France,13.574,-0.326,0.09,Berkeley Earth,Regional Analysis
+1856,France,13.965,0.065,0.082,Berkeley Earth,Regional Analysis
+1857,France,14.049,0.149,0.084,Berkeley Earth,Regional Analysis
+1858,France,14.056,0.156,0.085,Berkeley Earth,Regional Analysis
+1859,France,14.045,0.145,0.084,Berkeley Earth,Regional Analysis
+1860,France,13.735,-0.165,0.085,Berkeley Earth,Regional Analysis
+1861,France,14.09,0.19,0.086,Berkeley Earth,Regional Analysis
+1862,France,13.782,-0.118,0.084,Berkeley Earth,Regional Analysis
+1863,France,14.094,0.194,0.086,Berkeley Earth,Regional Analysis
+1864,France,14.399,0.499,0.095,Berkeley Earth,Regional Analysis
+1865,France,13.847,-0.053,0.082,Berkeley Earth,Regional Analysis
+1866,France,14.129,0.229,0.087,Berkeley Earth,Regional Analysis
+1867,France,14.131,0.231,0.087,Berkeley Earth,Regional Analysis
+1868,France,13.835,-0.065,0.082,Berkeley Earth,Regional Analysis
+1869,France,13.787,-0.113,0.083,Berkeley Earth,Regional Analysis
+1870,France,13.945,0.045,0.081,Berkeley Earth,Regional Analysis
+1871,France,13.74,-0.16,0.085,Berkeley Earth,Regional Analysis
+1872,France,13.894,-0.006,0.08,Berkeley Earth,Regional Analysis
+1873,France,13.862,-0.038,0.081,Berkeley Earth,Regional Analysis
+1874,France,14.14,0.24,0.087,Berkeley Earth,Regional Analysis
+1875,France,13.747,-0.153,0.085,Berkeley Earth,Regional Analysis
+1876,France,14.431,0.531,0.096,Berkeley Earth,Regional Analysis
+1877,France,13.837,-0.063,0.082,Berkeley Earth,Regional Analysis
+1878,France,13.965,0.065,0.082,Berkeley Earth,Regional Analysis
+1879,France,13.687,-0.213,0.086,Berkeley Earth,Regional Analysis
+1880,France,13.67,-0.23,0.087,Berkeley Earth,Regional Analysis
+1881,France,14.419,0.519,0.096,Berkeley Earth,Regional Analysis
+1882,France,13.724,-0.176,0.085,Berkeley Earth,Regional Analysis
+1883,France,13.645,-0.255,0.088,Berkeley Earth,Regional Analysis
+1884,France,13.733,-0.167,0.085,Berkeley Earth,Regional Analysis
+1885,France,13.672,-0.228,0.087,Berkeley Earth,Regional Analysis
+1886,France,14.035,0.135,0.084,Berkeley Earth,Regional Analysis
+1887,France,13.881,-0.019,0.081,Berkeley Earth,Regional Analysis
+1888,France,13.599,-0.301,0.089,Berkeley Earth,Regional Analysis
+1889,France,13.769,-0.131,0.084,Berkeley Earth,Regional Analysis
+1890,France,13.933,0.033,0.081,Berkeley Earth,Regional Analysis
+1891,France,14.152,0.252,0.088,Berkeley Earth,Regional Analysis
+1892,France,14.118,0.218,0.087,Berkeley Earth,Regional Analysis
+1893,France,14.137,0.237,0.087,Berkeley Earth,Regional Analysis
+1894,France,13.857,-0.043,0.081,Berkeley Earth,Regional Analysis
+1895,France,13.373,-0.527,0.096,Berkeley Earth,Regional Analysis
+1896,France,14.139,0.239,0.087,Berkeley Earth,Regional Analysis
+1897,France,13.943,0.043,0.081,Berkeley Earth,Regional Analysis
+1898,France,13.915,0.015,0.08,Berkeley Earth,Regional Analysis
+1899,France,14.013,0.113,0.083,Berkeley Earth,Regional Analysis
+1900,France,13.828,-0.072,0.082,Berkeley Earth,Regional Analysis
+1901,France,14.118,0.218,0.087,Berkeley Earth,Regional Analysis
+1902,France,13.912,0.012,0.08,Berkeley Earth,Regional Analysis
+1903,France,13.912,0.012,0.08,Berkeley Earth,Regional Analysis
+1904,France,13.927,0.027,0.081,Berkeley Earth,Regional Analysis
+1905,France,13.628,-0.272,0.088,Berkeley Earth,Regional Analysis
+1906,France,14.116,0.216,0.086,Berkeley Earth,Regional Analysis
+1907,France,14.175,0.275,0.088,Berkeley Earth,Regional Analysis
+1908,France,14.044,0.144,0.084,Berkeley Earth,Regional Analysis
+1909,France,14.036,0.136,0.084,Berkeley Earth,Regional Analysis
+1910,France,14.233,0.333,0.09,Berkeley Earth,Regional Analysis
+1911,France,13.959,0.059,0.082,Berkeley Earth,Regional Analysis
+1912,France,13.949,0.049,0.081,Berkeley Earth,Regional Analysis
+1913,France,14.196,0.296,0.089,Berkeley Earth,Regional Analysis
+1914,France,14.064,0.164,0.085,Berkeley Earth,Regional Analysis
+1915,France,13.81,-0.09,0.083,Berkeley Earth,Regional Analysis
+1916,France,13.828,-0.072,0.082,Berkeley Earth,Regional Analysis
+1917,France,14.277,0.377,0.091,Berkeley Earth,Regional Analysis
+1918,France,14.003,0.103,0.083,Berkeley Earth,Regional Analysis
+1919,France,13.804,-0.096,0.083,Berkeley Earth,Regional Analysis
+1920,France,13.892,-0.008,0.08,Berkeley Earth,Regional Analysis
+1921,France,14.274,0.374,0.091,Berkeley Earth,Regional Analysis
+1922,France,13.693,-0.207,0.086,Berkeley Earth,Regional Analysis
+1923,France,13.655,-0.245,0.087,Berkeley Earth,Regional Analysis
+1924,France,13.842,-0.058,0.082,Berkeley Earth,Regional Analysis
+1925,France,14.277,0.377,0.091,Berkeley Earth,Regional Analysis
+1926,France,14.281,0.381,0.091,Berkeley Earth,Regional Analysis
+1927,France,13.852,-0.048,0.081,Berkeley Earth,Regional Analysis
+1928,France,14.059,0.159,0.085,Berkeley Earth,Regional Analysis
+1929,France,14.255,0.355,0.091,Berkeley Earth,Regional Analysis
+1930,France,13.854,-0.046,0.081,Berkeley Earth,Regional Analysis
+1931,France,13.761,-0.139,0.084,Berkeley Earth,Regional Analysis
+1932,France,14.024,0.124,0.084,Berkeley Earth,Regional Analysis
+1933,France,14.546,0.646,0.099,Berkeley Earth,Regional Analysis
+1934,France,14.255,0.355,0.091,Berkeley Earth,Regional Analysis
+1935,France,13.897,-0.003,0.08,Berkeley Earth,Regional Analysis
+1936,France,13.797,-0.103,0.083,Berkeley Earth,Regional Analysis
+1937,France,14.142,0.242,0.087,Berkeley Earth,Regional Analysis
+1938,France,13.876,-0.024,0.081,Berkeley Earth,Regional Analysis
+1939,France,14.105,0.205,0.086,Berkeley Earth,Regional Analysis
+1940,France,13.986,0.086,0.083,Berkeley Earth,Regional Analysis
+1941,France,14.098,0.198,0.086,Berkeley Earth,Regional Analysis
+1942,France,14.032,0.132,0.084,Berkeley Earth,Regional Analysis
+1943,France,14.078,0.178,0.085,Berkeley Earth,Regional Analysis
+1944,France,14.197,0.297,0.089,Berkeley Earth,Regional Analysis
+1945,France,13.762,-0.138,0.084,Berkeley Earth,Regional Analysis
+1946,France,14.128,0.228,0.087,Berkeley Earth,Regional Analysis
+1947,France,14.228,0.328,0.09,Berkeley Earth,Regional Analysis
+1948,France,14.2,0.3,0.089,Berkeley Earth,Regional Analysis
+1949,France,13.849,-0.051,0.082,Berkeley Earth,Regional Analysis
+1950,France,13.817,-0.083,0.082,Berkeley Earth,Regional Analysis
+1951,France,14.049,0.149,0.084,Berkeley Earth,Regional Analysis
+1952,France,14.069,0.169,0.085,Berkeley Earth,Regional Analysis
+1953,France,14.022,0.122,0.084,Berkeley Earth,Regional Analysis
+1954,France,14.233,0.333,0.09,Berkeley Earth,Regional Analysis
+1955,France,14.249,0.349,0.09,Berkeley Earth,Regional Analysis
+1956,France,14.243,0.343,0.09,Berkeley Earth,Regional Analysis
+1957,France,14.046,0.146,0.084,Berkeley Earth,Regional Analysis
+1958,France,14.137,0.237,0.087,Berkeley Earth,Regional Analysis
+1959,France,13.794,-0.106,0.083,Berkeley Earth,Regional Analysis
+1960,France,13.994,0.094,0.083,Berkeley Earth,Regional Analysis
+1961,France,13.986,0.086,0.083,Berkeley Earth,Regional Analysis
+1962,France,13.982,0.082,0.082,Berkeley Earth,Regional Analysis
+1963,France,14.084,0.184,0.086,Berkeley Earth,Regional Analysis
+1964,France,14.085,0.185,0.086,Berkeley Earth,Regional Analysis
+1965,France,14.142,0.242,0.087,Berkeley Earth,Regional Analysis
+1966,France,13.971,0.071,0.082,Berkeley Earth,Regional Analysis
+1967,France,13.616,-0.284,0.089,Berkeley Earth,Regional Analysis
+1968,France,14.087,0.187,0.086,Berkeley Earth,Regional Analysis
+1969,France,14.135,0.235,0.087,Berkeley Earth,Regional Analysis
+1970,France,13.997,0.097,0.083,Berkeley Earth,Regional Analysis
+1971,France,14.484,0.584,0.098,Berkeley Earth,Regional Analysis
+1972,France,13.999,0.099,0.083,Berkeley Earth,Regional Analysis
+1973,France,14.029,0.129,0.084,Berkeley Earth,Regional Analysis
+1974,France,14.113,0.213,0.086,Berkeley Earth,Regional Analysis
+1975,France,14.111,0.211,0.086,Berkeley Earth,Regional Analysis
+1976,France,13.883,-0.017,0.081,Berkeley Earth,Regional Analysis
+1977,France,13.886,-0.014,0.08,Berkeley Earth,Regional Analysis
+1978,France,14.161,0.261,0.088,Berkeley Earth,Regional Analysis
+1979,France,13.794,-0.106,0.083,Berkeley Earth,Regional Analysis
+1980,France,13.965,0.065,0.082,Berkeley Earth,Regional Analysis
+1981,France,14.145,0.245,0.087,Berkeley Earth,Regional Analysis
+1982,France,13.966,0.066,0.082,Berkeley Earth,Regional Analysis
+1983,France,14.086,0.186,0.086,Berkeley Earth,Regional Analysis
+1984,France,14.181,0.281,0.088,Berkeley Earth,Regional Analysis
+1985,France,14.301,0.401,0.092,Berkeley Earth,Regional Analysis
+1986,France,14.029,0.129,0.084,Berkeley Earth,Regional Analysis
+1987,France,14.302,0.402,0.092,Berkeley Earth,Regional Analysis
+1988,France,14.276,0.376,0.091,Berkeley Earth,Regional Analysis
+1989,France,14.332,0.432,0.093,Berkeley Earth,Regional Analysis
+1990,France,14.265,0.365,0.091,Berkeley Earth,Regional Analysis
+1991,France,14.362,0.462,0.094,Berkeley Earth,Regional Analysis
+1992,France,14.425,0.525,0.096,Berkeley Earth,Regional Analysis
+1993,France,14.37,0.47,0.094,Berkeley Earth,Regional Analysis
+1994,France,14.294,0.394,0.092,Berkeley Earth,Regional Analysis
+1995,France,14.341,0.441,0.093,Berkeley Earth,Regional Analysis
+1996,France,14.402,0.502,0.095,Berkeley Earth,Regional Analysis
+1997,France,14.386,0.486,0.095,Berkeley Earth,Regional Analysis
+1998,France,14.32,0.42,0.093,Berkeley Earth,Regional Analysis
+1999,France,14.621,0.721,0.102,Berkeley Earth,Regional Analysis
+2000,France,14.634,0.734,0.102,Berkeley Earth,Regional Analysis
+2001,France,14.601,0.701,0.101,Berkeley Earth,Regional Analysis
+2002,France,14.635,0.735,0.102,Berkeley Earth,Regional Analysis
+2003,France,14.428,0.528,0.096,Berkeley Earth,Regional Analysis
+2004,France,14.434,0.534,0.096,Berkeley Earth,Regional Analysis
+2005,France,14.632,0.732,0.102,Berkeley Earth,Regional Analysis
+2006,France,14.866,0.966,0.109,Berkeley Earth,Regional Analysis
+2007,France,14.785,0.885,0.107,Berkeley Earth,Regional Analysis
+2008,France,14.588,0.688,0.101,Berkeley Earth,Regional Analysis
+2009,France,14.685,0.785,0.104,Berkeley Earth,Regional Analysis
+2010,France,14.851,0.951,0.109,Berkeley Earth,Regional Analysis
+2011,France,14.755,0.855,0.106,Berkeley Earth,Regional Analysis
+2012,France,14.67,0.77,0.103,Berkeley Earth,Regional Analysis
+2013,France,14.62,0.72,0.102,Berkeley Earth,Regional Analysis
+2014,France,14.807,0.907,0.107,Berkeley Earth,Regional Analysis
+2015,France,14.787,0.887,0.107,Berkeley Earth,Regional Analysis
+2016,France,14.912,1.012,0.11,Berkeley Earth,Regional Analysis
+2017,France,15.001,1.101,0.113,Berkeley Earth,Regional Analysis
+2018,France,14.938,1.038,0.111,Berkeley Earth,Regional Analysis
+2019,France,14.89,0.99,0.11,Berkeley Earth,Regional Analysis
+2020,France,15.015,1.115,0.113,Berkeley Earth,Regional Analysis
+2021,France,14.886,0.986,0.11,Berkeley Earth,Regional Analysis
+2022,France,14.837,0.937,0.108,Berkeley Earth,Regional Analysis
+2023,France,14.999,1.099,0.113,Berkeley Earth,Regional Analysis
+1850,Canada,13.84,-0.06,0.082,Berkeley Earth,Regional Analysis
+1851,Canada,13.775,-0.125,0.084,Berkeley Earth,Regional Analysis
+1852,Canada,13.862,-0.038,0.081,Berkeley Earth,Regional Analysis
+1853,Canada,14.18,0.28,0.088,Berkeley Earth,Regional Analysis
+1854,Canada,13.782,-0.118,0.084,Berkeley Earth,Regional Analysis
+1855,Canada,14.047,0.147,0.084,Berkeley Earth,Regional Analysis
+1856,Canada,14.005,0.105,0.083,Berkeley Earth,Regional Analysis
+1857,Canada,13.701,-0.199,0.086,Berkeley Earth,Regional Analysis
+1858,Canada,13.306,-0.594,0.098,Berkeley Earth,Regional Analysis
+1859,Canada,14.245,0.345,0.09,Berkeley Earth,Regional Analysis
+1860,Canada,13.705,-0.195,0.086,Berkeley Earth,Regional Analysis
+1861,Canada,14.058,0.158,0.085,Berkeley Earth,Regional Analysis
+1862,Canada,14.238,0.338,0.09,Berkeley Earth,Regional Analysis
+1863,Canada,13.724,-0.176,0.085,Berkeley Earth,Regional Analysis
+1864,Canada,13.901,0.001,0.08,Berkeley Earth,Regional Analysis
+1865,Canada,13.935,0.035,0.081,Berkeley Earth,Regional Analysis
+1866,Canada,14.042,0.142,0.084,Berkeley Earth,Regional Analysis
+1867,Canada,13.683,-0.217,0.087,Berkeley Earth,Regional Analysis
+1868,Canada,13.623,-0.277,0.088,Berkeley Earth,Regional Analysis
+1869,Canada,13.688,-0.212,0.086,Berkeley Earth,Regional Analysis
+1870,Canada,13.968,0.068,0.082,Berkeley Earth,Regional Analysis
+1871,Canada,13.445,-0.455,0.094,Berkeley Earth,Regional Analysis
+1872,Canada,14.16,0.26,0.088,Berkeley Earth,Regional Analysis
+1873,Canada,13.519,-0.381,0.091,Berkeley Earth,Regional Analysis
+1874,Canada,13.957,0.057,0.082,Berkeley Earth,Regional Analysis
+1875,Canada,13.988,0.088,0.083,Berkeley Earth,Regional Analysis
+1876,Canada,13.648,-0.252,0.088,Berkeley Earth,Regional Analysis
+1877,Canada,13.71,-0.19,0.086,Berkeley Earth,Regional Analysis
+1878,Canada,13.891,-0.009,0.08,Berkeley Earth,Regional Analysis
+1879,Canada,14.118,0.218,0.087,Berkeley Earth,Regional Analysis
+1880,Canada,13.964,0.064,0.082,Berkeley Earth,Regional Analysis
+1881,Canada,13.645,-0.255,0.088,Berkeley Earth,Regional Analysis
+1882,Canada,13.815,-0.085,0.083,Berkeley Earth,Regional Analysis
+1883,Canada,13.837,-0.063,0.082,Berkeley Earth,Regional Analysis
+1884,Canada,13.713,-0.187,0.086,Berkeley Earth,Regional Analysis
+1885,Canada,13.369,-0.531,0.096,Berkeley Earth,Regional Analysis
+1886,Canada,14.026,0.126,0.084,Berkeley Earth,Regional Analysis
+1887,Canada,13.988,0.088,0.083,Berkeley Earth,Regional Analysis
+1888,Canada,13.674,-0.226,0.087,Berkeley Earth,Regional Analysis
+1889,Canada,13.957,0.057,0.082,Berkeley Earth,Regional Analysis
+1890,Canada,13.995,0.095,0.083,Berkeley Earth,Regional Analysis
+1891,Canada,14.229,0.329,0.09,Berkeley Earth,Regional Analysis
+1892,Canada,14.225,0.325,0.09,Berkeley Earth,Regional Analysis
+1893,Canada,13.98,0.08,0.082,Berkeley Earth,Regional Analysis
+1894,Canada,14.167,0.267,0.088,Berkeley Earth,Regional Analysis
+1895,Canada,13.995,0.095,0.083,Berkeley Earth,Regional Analysis
+1896,Canada,14.16,0.26,0.088,Berkeley Earth,Regional Analysis
+1897,Canada,13.985,0.085,0.083,Berkeley Earth,Regional Analysis
+1898,Canada,13.756,-0.144,0.084,Berkeley Earth,Regional Analysis
+1899,Canada,14.299,0.399,0.092,Berkeley Earth,Regional Analysis
+1900,Canada,14.126,0.226,0.087,Berkeley Earth,Regional Analysis
+1901,Canada,13.778,-0.122,0.084,Berkeley Earth,Regional Analysis
+1902,Canada,14.222,0.322,0.09,Berkeley Earth,Regional Analysis
+1903,Canada,13.817,-0.083,0.082,Berkeley Earth,Regional Analysis
+1904,Canada,13.799,-0.101,0.083,Berkeley Earth,Regional Analysis
+1905,Canada,13.978,0.078,0.082,Berkeley Earth,Regional Analysis
+1906,Canada,13.922,0.022,0.081,Berkeley Earth,Regional Analysis
+1907,Canada,13.723,-0.177,0.085,Berkeley Earth,Regional Analysis
+1908,Canada,13.89,-0.01,0.08,Berkeley Earth,Regional Analysis
+1909,Canada,13.95,0.05,0.081,Berkeley Earth,Regional Analysis
+1910,Canada,13.463,-0.437,0.093,Berkeley Earth,Regional Analysis
+1911,Canada,13.824,-0.076,0.082,Berkeley Earth,Regional Analysis
+1912,Canada,14.226,0.326,0.09,Berkeley Earth,Regional Analysis
+1913,Canada,14.068,0.168,0.085,Berkeley Earth,Regional Analysis
+1914,Canada,14.105,0.205,0.086,Berkeley Earth,Regional Analysis
+1915,Canada,14.091,0.191,0.086,Berkeley Earth,Regional Analysis
+1916,Canada,14.142,0.242,0.087,Berkeley Earth,Regional Analysis
+1917,Canada,13.677,-0.223,0.087,Berkeley Earth,Regional Analysis
+1918,Canada,13.772,-0.128,0.084,Berkeley Earth,Regional Analysis
+1919,Canada,13.781,-0.119,0.084,Berkeley Earth,Regional Analysis
+1920,Canada,13.975,0.075,0.082,Berkeley Earth,Regional Analysis
+1921,Canada,13.895,-0.005,0.08,Berkeley Earth,Regional Analysis
+1922,Canada,13.907,0.007,0.08,Berkeley Earth,Regional Analysis
+1923,Canada,13.786,-0.114,0.083,Berkeley Earth,Regional Analysis
+1924,Canada,13.823,-0.077,0.082,Berkeley Earth,Regional Analysis
+1925,Canada,14.117,0.217,0.086,Berkeley Earth,Regional Analysis
+1926,Canada,13.932,0.032,0.081,Berkeley Earth,Regional Analysis
+1927,Canada,14.0,0.1,0.083,Berkeley Earth,Regional Analysis
+1928,Canada,14.227,0.327,0.09,Berkeley Earth,Regional Analysis
+1929,Canada,14.13,0.23,0.087,Berkeley Earth,Regional Analysis
+1930,Canada,14.17,0.27,0.088,Berkeley Earth,Regional Analysis
+1931,Canada,14.219,0.319,0.09,Berkeley Earth,Regional Analysis
+1932,Canada,13.984,0.084,0.083,Berkeley Earth,Regional Analysis
+1933,Canada,14.305,0.405,0.092,Berkeley Earth,Regional Analysis
+1934,Canada,13.773,-0.127,0.084,Berkeley Earth,Regional Analysis
+1935,Canada,14.21,0.31,0.089,Berkeley Earth,Regional Analysis
+1936,Canada,14.235,0.335,0.09,Berkeley Earth,Regional Analysis
+1937,Canada,13.791,-0.109,0.083,Berkeley Earth,Regional Analysis
+1938,Canada,14.05,0.15,0.084,Berkeley Earth,Regional Analysis
+1939,Canada,14.146,0.246,0.087,Berkeley Earth,Regional Analysis
+1940,Canada,14.146,0.246,0.087,Berkeley Earth,Regional Analysis
+1941,Canada,14.225,0.325,0.09,Berkeley Earth,Regional Analysis
+1942,Canada,14.183,0.283,0.088,Berkeley Earth,Regional Analysis
+1943,Canada,14.255,0.355,0.091,Berkeley Earth,Regional Analysis
+1944,Canada,14.183,0.283,0.088,Berkeley Earth,Regional Analysis
+1945,Canada,14.047,0.147,0.084,Berkeley Earth,Regional Analysis
+1946,Canada,13.959,0.059,0.082,Berkeley Earth,Regional Analysis
+1947,Canada,14.009,0.109,0.083,Berkeley Earth,Regional Analysis
+1948,Canada,14.219,0.319,0.09,Berkeley Earth,Regional Analysis
+1949,Canada,13.89,-0.01,0.08,Berkeley Earth,Regional Analysis
+1950,Canada,14.073,0.173,0.085,Berkeley Earth,Regional Analysis
+1951,Canada,14.027,0.127,0.084,Berkeley Earth,Regional Analysis
+1952,Canada,13.978,0.078,0.082,Berkeley Earth,Regional Analysis
+1953,Canada,13.977,0.077,0.082,Berkeley Earth,Regional Analysis
+1954,Canada,13.985,0.085,0.083,Berkeley Earth,Regional Analysis
+1955,Canada,14.233,0.333,0.09,Berkeley Earth,Regional Analysis
+1956,Canada,13.97,0.07,0.082,Berkeley Earth,Regional Analysis
+1957,Canada,13.952,0.052,0.082,Berkeley Earth,Regional Analysis
+1958,Canada,13.955,0.055,0.082,Berkeley Earth,Regional Analysis
+1959,Canada,14.15,0.25,0.088,Berkeley Earth,Regional Analysis
+1960,Canada,13.873,-0.027,0.081,Berkeley Earth,Regional Analysis
+1961,Canada,13.831,-0.069,0.082,Berkeley Earth,Regional Analysis
+1962,Canada,13.957,0.057,0.082,Berkeley Earth,Regional Analysis
+1963,Canada,14.013,0.113,0.083,Berkeley Earth,Regional Analysis
+1964,Canada,14.159,0.259,0.088,Berkeley Earth,Regional Analysis
+1965,Canada,14.112,0.212,0.086,Berkeley Earth,Regional Analysis
+1966,Canada,13.903,0.003,0.08,Berkeley Earth,Regional Analysis
+1967,Canada,14.106,0.206,0.086,Berkeley Earth,Regional Analysis
+1968,Canada,14.075,0.175,0.085,Berkeley Earth,Regional Analysis
+1969,Canada,14.246,0.346,0.09,Berkeley Earth,Regional Analysis
+1970,Canada,14.019,0.119,0.084,Berkeley Earth,Regional Analysis
+1971,Canada,14.262,0.362,0.091,Berkeley Earth,Regional Analysis
+1972,Canada,13.841,-0.059,0.082,Berkeley Earth,Regional Analysis
+1973,Canada,14.006,0.106,0.083,Berkeley Earth,Regional Analysis
+1974,Canada,13.934,0.034,0.081,Berkeley Earth,Regional Analysis
+1975,Canada,14.219,0.319,0.09,Berkeley Earth,Regional Analysis
+1976,Canada,14.128,0.228,0.087,Berkeley Earth,Regional Analysis
+1977,Canada,13.939,0.039,0.081,Berkeley Earth,Regional Analysis
+1978,Canada,14.056,0.156,0.085,Berkeley Earth,Regional Analysis
+1979,Canada,13.896,-0.004,0.08,Berkeley Earth,Regional Analysis
+1980,Canada,14.301,0.401,0.092,Berkeley Earth,Regional Analysis
+1981,Canada,14.144,0.244,0.087,Berkeley Earth,Regional Analysis
+1982,Canada,14.147,0.247,0.087,Berkeley Earth,Regional Analysis
+1983,Canada,14.413,0.513,0.095,Berkeley Earth,Regional Analysis
+1984,Canada,14.22,0.32,0.09,Berkeley Earth,Regional Analysis
+1985,Canada,14.327,0.427,0.093,Berkeley Earth,Regional Analysis
+1986,Canada,14.388,0.488,0.095,Berkeley Earth,Regional Analysis
+1987,Canada,14.348,0.448,0.093,Berkeley Earth,Regional Analysis
+1988,Canada,14.445,0.545,0.096,Berkeley Earth,Regional Analysis
+1989,Canada,14.272,0.372,0.091,Berkeley Earth,Regional Analysis
+1990,Canada,14.57,0.67,0.1,Berkeley Earth,Regional Analysis
+1991,Canada,14.458,0.558,0.097,Berkeley Earth,Regional Analysis
+1992,Canada,14.485,0.585,0.098,Berkeley Earth,Regional Analysis
+1993,Canada,14.374,0.474,0.094,Berkeley Earth,Regional Analysis
+1994,Canada,14.423,0.523,0.096,Berkeley Earth,Regional Analysis
+1995,Canada,14.624,0.724,0.102,Berkeley Earth,Regional Analysis
+1996,Canada,14.761,0.861,0.106,Berkeley Earth,Regional Analysis
+1997,Canada,14.705,0.805,0.104,Berkeley Earth,Regional Analysis
+1998,Canada,14.541,0.641,0.099,Berkeley Earth,Regional Analysis
+1999,Canada,14.493,0.593,0.098,Berkeley Earth,Regional Analysis
+2000,Canada,14.624,0.724,0.102,Berkeley Earth,Regional Analysis
+2001,Canada,14.677,0.777,0.103,Berkeley Earth,Regional Analysis
+2002,Canada,14.549,0.649,0.099,Berkeley Earth,Regional Analysis
+2003,Canada,14.737,0.837,0.105,Berkeley Earth,Regional Analysis
+2004,Canada,14.923,1.023,0.111,Berkeley Earth,Regional Analysis
+2005,Canada,14.73,0.83,0.105,Berkeley Earth,Regional Analysis
+2006,Canada,14.76,0.86,0.106,Berkeley Earth,Regional Analysis
+2007,Canada,14.87,0.97,0.109,Berkeley Earth,Regional Analysis
+2008,Canada,15.057,1.157,0.115,Berkeley Earth,Regional Analysis
+2009,Canada,14.96,1.06,0.112,Berkeley Earth,Regional Analysis
+2010,Canada,15.022,1.122,0.114,Berkeley Earth,Regional Analysis
+2011,Canada,15.115,1.215,0.116,Berkeley Earth,Regional Analysis
+2012,Canada,15.222,1.322,0.12,Berkeley Earth,Regional Analysis
+2013,Canada,14.938,1.038,0.111,Berkeley Earth,Regional Analysis
+2014,Canada,14.586,0.686,0.101,Berkeley Earth,Regional Analysis
+2015,Canada,15.137,1.237,0.117,Berkeley Earth,Regional Analysis
+2016,Canada,14.986,1.086,0.113,Berkeley Earth,Regional Analysis
+2017,Canada,15.01,1.11,0.113,Berkeley Earth,Regional Analysis
+2018,Canada,15.308,1.408,0.122,Berkeley Earth,Regional Analysis
+2019,Canada,15.017,1.117,0.114,Berkeley Earth,Regional Analysis
+2020,Canada,15.274,1.374,0.121,Berkeley Earth,Regional Analysis
+2021,Canada,15.117,1.217,0.117,Berkeley Earth,Regional Analysis
+2022,Canada,15.364,1.464,0.124,Berkeley Earth,Regional Analysis
+2023,Canada,15.236,1.336,0.12,Berkeley Earth,Regional Analysis
+1850,Australia,14.332,0.432,0.093,Berkeley Earth,Regional Analysis
+1851,Australia,13.751,-0.149,0.084,Berkeley Earth,Regional Analysis
+1852,Australia,13.663,-0.237,0.087,Berkeley Earth,Regional Analysis
+1853,Australia,14.049,0.149,0.084,Berkeley Earth,Regional Analysis
+1854,Australia,13.4,-0.5,0.095,Berkeley Earth,Regional Analysis
+1855,Australia,13.845,-0.055,0.082,Berkeley Earth,Regional Analysis
+1856,Australia,13.738,-0.162,0.085,Berkeley Earth,Regional Analysis
+1857,Australia,14.315,0.415,0.092,Berkeley Earth,Regional Analysis
+1858,Australia,13.737,-0.163,0.085,Berkeley Earth,Regional Analysis
+1859,Australia,13.938,0.038,0.081,Berkeley Earth,Regional Analysis
+1860,Australia,14.181,0.281,0.088,Berkeley Earth,Regional Analysis
+1861,Australia,14.215,0.315,0.089,Berkeley Earth,Regional Analysis
+1862,Australia,13.932,0.032,0.081,Berkeley Earth,Regional Analysis
+1863,Australia,13.958,0.058,0.082,Berkeley Earth,Regional Analysis
+1864,Australia,13.829,-0.071,0.082,Berkeley Earth,Regional Analysis
+1865,Australia,13.527,-0.373,0.091,Berkeley Earth,Regional Analysis
+1866,Australia,14.417,0.517,0.096,Berkeley Earth,Regional Analysis
+1867,Australia,14.011,0.111,0.083,Berkeley Earth,Regional Analysis
+1868,Australia,13.644,-0.256,0.088,Berkeley Earth,Regional Analysis
+1869,Australia,13.731,-0.169,0.085,Berkeley Earth,Regional Analysis
+1870,Australia,13.892,-0.008,0.08,Berkeley Earth,Regional Analysis
+1871,Australia,14.137,0.237,0.087,Berkeley Earth,Regional Analysis
+1872,Australia,13.854,-0.046,0.081,Berkeley Earth,Regional Analysis
+1873,Australia,13.587,-0.313,0.089,Berkeley Earth,Regional Analysis
+1874,Australia,13.921,0.021,0.081,Berkeley Earth,Regional Analysis
+1875,Australia,13.964,0.064,0.082,Berkeley Earth,Regional Analysis
+1876,Australia,13.87,-0.03,0.081,Berkeley Earth,Regional Analysis
+1877,Australia,14.235,0.335,0.09,Berkeley Earth,Regional Analysis
+1878,Australia,13.671,-0.229,0.087,Berkeley Earth,Regional Analysis
+1879,Australia,14.079,0.179,0.085,Berkeley Earth,Regional Analysis
+1880,Australia,13.543,-0.357,0.091,Berkeley Earth,Regional Analysis
+1881,Australia,13.952,0.052,0.082,Berkeley Earth,Regional Analysis
+1882,Australia,13.965,0.065,0.082,Berkeley Earth,Regional Analysis
+1883,Australia,13.487,-0.413,0.092,Berkeley Earth,Regional Analysis
+1884,Australia,13.792,-0.108,0.083,Berkeley Earth,Regional Analysis
+1885,Australia,13.757,-0.143,0.084,Berkeley Earth,Regional Analysis
+1886,Australia,13.794,-0.106,0.083,Berkeley Earth,Regional Analysis
+1887,Australia,13.92,0.02,0.081,Berkeley Earth,Regional Analysis
+1888,Australia,13.93,0.03,0.081,Berkeley Earth,Regional Analysis
+1889,Australia,13.991,0.091,0.083,Berkeley Earth,Regional Analysis
+1890,Australia,13.911,0.011,0.08,Berkeley Earth,Regional Analysis
+1891,Australia,13.828,-0.072,0.082,Berkeley Earth,Regional Analysis
+1892,Australia,13.897,-0.003,0.08,Berkeley Earth,Regional Analysis
+1893,Australia,13.782,-0.118,0.084,Berkeley Earth,Regional Analysis
+1894,Australia,14.068,0.168,0.085,Berkeley Earth,Regional Analysis
+1895,Australia,13.968,0.068,0.082,Berkeley Earth,Regional Analysis
+1896,Australia,14.508,0.608,0.098,Berkeley Earth,Regional Analysis
+1897,Australia,13.842,-0.058,0.082,Berkeley Earth,Regional Analysis
+1898,Australia,14.062,0.162,0.085,Berkeley Earth,Regional Analysis
+1899,Australia,13.987,0.087,0.083,Berkeley Earth,Regional Analysis
+1900,Australia,14.062,0.162,0.085,Berkeley Earth,Regional Analysis
+1901,Australia,13.79,-0.11,0.083,Berkeley Earth,Regional Analysis
+1902,Australia,14.049,0.149,0.084,Berkeley Earth,Regional Analysis
+1903,Australia,14.033,0.133,0.084,Berkeley Earth,Regional Analysis
+1904,Australia,14.07,0.17,0.085,Berkeley Earth,Regional Analysis
+1905,Australia,13.88,-0.02,0.081,Berkeley Earth,Regional Analysis
+1906,Australia,14.126,0.226,0.087,Berkeley Earth,Regional Analysis
+1907,Australia,13.838,-0.062,0.082,Berkeley Earth,Regional Analysis
+1908,Australia,14.155,0.255,0.088,Berkeley Earth,Regional Analysis
+1909,Australia,14.329,0.429,0.093,Berkeley Earth,Regional Analysis
+1910,Australia,14.328,0.428,0.093,Berkeley Earth,Regional Analysis
+1911,Australia,14.178,0.278,0.088,Berkeley Earth,Regional Analysis
+1912,Australia,13.776,-0.124,0.084,Berkeley Earth,Regional Analysis
+1913,Australia,14.121,0.221,0.087,Berkeley Earth,Regional Analysis
+1914,Australia,14.098,0.198,0.086,Berkeley Earth,Regional Analysis
+1915,Australia,14.128,0.228,0.087,Berkeley Earth,Regional Analysis
+1916,Australia,13.986,0.086,0.083,Berkeley Earth,Regional Analysis
+1917,Australia,14.307,0.407,0.092,Berkeley Earth,Regional Analysis
+1918,Australia,14.242,0.342,0.09,Berkeley Earth,Regional Analysis
+1919,Australia,14.07,0.17,0.085,Berkeley Earth,Regional Analysis
+1920,Australia,14.279,0.379,0.091,Berkeley Earth,Regional Analysis
+1921,Australia,13.961,0.061,0.082,Berkeley Earth,Regional Analysis
+1922,Australia,13.912,0.012,0.08,Berkeley Earth,Regional Analysis
+1923,Australia,13.895,-0.005,0.08,Berkeley Earth,Regional Analysis
+1924,Australia,14.122,0.222,0.087,Berkeley Earth,Regional Analysis
+1925,Australia,13.912,0.012,0.08,Berkeley Earth,Regional Analysis
+1926,Australia,14.08,0.18,0.085,Berkeley Earth,Regional Analysis
+1927,Australia,14.128,0.228,0.087,Berkeley Earth,Regional Analysis
+1928,Australia,13.975,0.075,0.082,Berkeley Earth,Regional Analysis
+1929,Australia,13.891,-0.009,0.08,Berkeley Earth,Regional Analysis
+1930,Australia,14.406,0.506,0.095,Berkeley Earth,Regional Analysis
+1931,Australia,14.026,0.126,0.084,Berkeley Earth,Regional Analysis
+1932,Australia,13.772,-0.128,0.084,Berkeley Earth,Regional Analysis
+1933,Australia,14.092,0.192,0.086,Berkeley Earth,Regional Analysis
+1934,Australia,14.088,0.188,0.086,Berkeley Earth,Regional Analysis
+1935,Australia,14.043,0.143,0.084,Berkeley Earth,Regional Analysis
+1936,Australia,14.143,0.243,0.087,Berkeley Earth,Regional Analysis
+1937,Australia,14.152,0.252,0.088,Berkeley Earth,Regional Analysis
+1938,Australia,14.094,0.194,0.086,Berkeley Earth,Regional Analysis
+1939,Australia,14.268,0.368,0.091,Berkeley Earth,Regional Analysis
+1940,Australia,13.668,-0.232,0.087,Berkeley Earth,Regional Analysis
+1941,Australia,14.082,0.182,0.085,Berkeley Earth,Regional Analysis
+1942,Australia,14.143,0.243,0.087,Berkeley Earth,Regional Analysis
+1943,Australia,14.013,0.113,0.083,Berkeley Earth,Regional Analysis
+1944,Australia,13.923,0.023,0.081,Berkeley Earth,Regional Analysis
+1945,Australia,14.193,0.293,0.089,Berkeley Earth,Regional Analysis
+1946,Australia,14.023,0.123,0.084,Berkeley Earth,Regional Analysis
+1947,Australia,14.223,0.323,0.09,Berkeley Earth,Regional Analysis
+1948,Australia,14.301,0.401,0.092,Berkeley Earth,Regional Analysis
+1949,Australia,14.159,0.259,0.088,Berkeley Earth,Regional Analysis
+1950,Australia,14.091,0.191,0.086,Berkeley Earth,Regional Analysis
+1951,Australia,14.125,0.225,0.087,Berkeley Earth,Regional Analysis
+1952,Australia,14.121,0.221,0.087,Berkeley Earth,Regional Analysis
+1953,Australia,13.706,-0.194,0.086,Berkeley Earth,Regional Analysis
+1954,Australia,13.977,0.077,0.082,Berkeley Earth,Regional Analysis
+1955,Australia,14.099,0.199,0.086,Berkeley Earth,Regional Analysis
+1956,Australia,14.181,0.281,0.088,Berkeley Earth,Regional Analysis
+1957,Australia,13.861,-0.039,0.081,Berkeley Earth,Regional Analysis
+1958,Australia,14.06,0.16,0.085,Berkeley Earth,Regional Analysis
+1959,Australia,14.134,0.234,0.087,Berkeley Earth,Regional Analysis
+1960,Australia,14.121,0.221,0.087,Berkeley Earth,Regional Analysis
+1961,Australia,13.945,0.045,0.081,Berkeley Earth,Regional Analysis
+1962,Australia,13.748,-0.152,0.085,Berkeley Earth,Regional Analysis
+1963,Australia,14.046,0.146,0.084,Berkeley Earth,Regional Analysis
+1964,Australia,13.941,0.041,0.081,Berkeley Earth,Regional Analysis
+1965,Australia,14.075,0.175,0.085,Berkeley Earth,Regional Analysis
+1966,Australia,13.984,0.084,0.083,Berkeley Earth,Regional Analysis
+1967,Australia,13.987,0.087,0.083,Berkeley Earth,Regional Analysis
+1968,Australia,14.092,0.192,0.086,Berkeley Earth,Regional Analysis
+1969,Australia,13.687,-0.213,0.086,Berkeley Earth,Regional Analysis
+1970,Australia,14.028,0.128,0.084,Berkeley Earth,Regional Analysis
+1971,Australia,14.055,0.155,0.085,Berkeley Earth,Regional Analysis
+1972,Australia,13.952,0.052,0.082,Berkeley Earth,Regional Analysis
+1973,Australia,13.836,-0.064,0.082,Berkeley Earth,Regional Analysis
+1974,Australia,13.842,-0.058,0.082,Berkeley Earth,Regional Analysis
+1975,Australia,14.054,0.154,0.085,Berkeley Earth,Regional Analysis
+1976,Australia,14.273,0.373,0.091,Berkeley Earth,Regional Analysis
+1977,Australia,13.867,-0.033,0.081,Berkeley Earth,Regional Analysis
+1978,Australia,14.226,0.326,0.09,Berkeley Earth,Regional Analysis
+1979,Australia,13.969,0.069,0.082,Berkeley Earth,Regional Analysis
+1980,Australia,13.975,0.075,0.082,Berkeley Earth,Regional Analysis
+1981,Australia,14.147,0.247,0.087,Berkeley Earth,Regional Analysis
+1982,Australia,14.124,0.224,0.087,Berkeley Earth,Regional Analysis
+1983,Australia,14.204,0.304,0.089,Berkeley Earth,Regional Analysis
+1984,Australia,14.123,0.223,0.087,Berkeley Earth,Regional Analysis
+1985,Australia,14.273,0.373,0.091,Berkeley Earth,Regional Analysis
+1986,Australia,14.308,0.408,0.092,Berkeley Earth,Regional Analysis
+1987,Australia,14.054,0.154,0.085,Berkeley Earth,Regional Analysis
+1988,Australia,14.329,0.429,0.093,Berkeley Earth,Regional Analysis
+1989,Australia,14.234,0.334,0.09,Berkeley Earth,Regional Analysis
+1990,Australia,14.151,0.251,0.088,Berkeley Earth,Regional Analysis
+1991,Australia,14.312,0.412,0.092,Berkeley Earth,Regional Analysis
+1992,Australia,14.151,0.251,0.088,Berkeley Earth,Regional Analysis
+1993,Australia,14.253,0.353,0.091,Berkeley Earth,Regional Analysis
+1994,Australia,14.263,0.363,0.091,Berkeley Earth,Regional Analysis
+1995,Australia,14.289,0.389,0.092,Berkeley Earth,Regional Analysis
+1996,Australia,14.434,0.534,0.096,Berkeley Earth,Regional Analysis
+1997,Australia,14.287,0.387,0.092,Berkeley Earth,Regional Analysis
+1998,Australia,14.486,0.586,0.098,Berkeley Earth,Regional Analysis
+1999,Australia,14.556,0.656,0.1,Berkeley Earth,Regional Analysis
+2000,Australia,14.408,0.508,0.095,Berkeley Earth,Regional Analysis
+2001,Australia,14.688,0.788,0.104,Berkeley Earth,Regional Analysis
+2002,Australia,14.488,0.588,0.098,Berkeley Earth,Regional Analysis
+2003,Australia,14.373,0.473,0.094,Berkeley Earth,Regional Analysis
+2004,Australia,14.487,0.587,0.098,Berkeley Earth,Regional Analysis
+2005,Australia,14.583,0.683,0.1,Berkeley Earth,Regional Analysis
+2006,Australia,14.75,0.85,0.105,Berkeley Earth,Regional Analysis
+2007,Australia,14.782,0.882,0.106,Berkeley Earth,Regional Analysis
+2008,Australia,14.525,0.625,0.099,Berkeley Earth,Regional Analysis
+2009,Australia,14.621,0.721,0.102,Berkeley Earth,Regional Analysis
+2010,Australia,14.7,0.8,0.104,Berkeley Earth,Regional Analysis
+2011,Australia,14.638,0.738,0.102,Berkeley Earth,Regional Analysis
+2012,Australia,14.658,0.758,0.103,Berkeley Earth,Regional Analysis
+2013,Australia,14.571,0.671,0.1,Berkeley Earth,Regional Analysis
+2014,Australia,14.743,0.843,0.105,Berkeley Earth,Regional Analysis
+2015,Australia,14.588,0.688,0.101,Berkeley Earth,Regional Analysis
+2016,Australia,14.797,0.897,0.107,Berkeley Earth,Regional Analysis
+2017,Australia,14.876,0.976,0.109,Berkeley Earth,Regional Analysis
+2018,Australia,14.957,1.057,0.112,Berkeley Earth,Regional Analysis
+2019,Australia,14.736,0.836,0.105,Berkeley Earth,Regional Analysis
+2020,Australia,14.812,0.912,0.107,Berkeley Earth,Regional Analysis
+2021,Australia,14.986,1.086,0.113,Berkeley Earth,Regional Analysis
+2022,Australia,15.027,1.127,0.114,Berkeley Earth,Regional Analysis
+2023,Australia,14.854,0.954,0.109,Berkeley Earth,Regional Analysis
+1850,Russia,13.774,-0.126,0.084,Berkeley Earth,Regional Analysis
+1851,Russia,13.336,-0.564,0.097,Berkeley Earth,Regional Analysis
+1852,Russia,13.714,-0.186,0.086,Berkeley Earth,Regional Analysis
+1853,Russia,14.259,0.359,0.091,Berkeley Earth,Regional Analysis
+1854,Russia,14.306,0.406,0.092,Berkeley Earth,Regional Analysis
+1855,Russia,13.916,0.016,0.08,Berkeley Earth,Regional Analysis
+1856,Russia,14.038,0.138,0.084,Berkeley Earth,Regional Analysis
+1857,Russia,13.735,-0.165,0.085,Berkeley Earth,Regional Analysis
+1858,Russia,13.872,-0.028,0.081,Berkeley Earth,Regional Analysis
+1859,Russia,14.108,0.208,0.086,Berkeley Earth,Regional Analysis
+1860,Russia,13.527,-0.373,0.091,Berkeley Earth,Regional Analysis
+1861,Russia,13.875,-0.025,0.081,Berkeley Earth,Regional Analysis
+1862,Russia,13.959,0.059,0.082,Berkeley Earth,Regional Analysis
+1863,Russia,13.778,-0.122,0.084,Berkeley Earth,Regional Analysis
+1864,Russia,14.154,0.254,0.088,Berkeley Earth,Regional Analysis
+1865,Russia,13.915,0.015,0.08,Berkeley Earth,Regional Analysis
+1866,Russia,13.738,-0.162,0.085,Berkeley Earth,Regional Analysis
+1867,Russia,13.848,-0.052,0.082,Berkeley Earth,Regional Analysis
+1868,Russia,14.684,0.784,0.104,Berkeley Earth,Regional Analysis
+1869,Russia,13.606,-0.294,0.089,Berkeley Earth,Regional Analysis
+1870,Russia,13.895,-0.005,0.08,Berkeley Earth,Regional Analysis
+1871,Russia,14.01,0.11,0.083,Berkeley Earth,Regional Analysis
+1872,Russia,14.138,0.238,0.087,Berkeley Earth,Regional Analysis
+1873,Russia,13.606,-0.294,0.089,Berkeley Earth,Regional Analysis
+1874,Russia,13.931,0.031,0.081,Berkeley Earth,Regional Analysis
+1875,Russia,13.968,0.068,0.082,Berkeley Earth,Regional Analysis
+1876,Russia,13.746,-0.154,0.085,Berkeley Earth,Regional Analysis
+1877,Russia,13.789,-0.111,0.083,Berkeley Earth,Regional Analysis
+1878,Russia,14.038,0.138,0.084,Berkeley Earth,Regional Analysis
+1879,Russia,14.028,0.128,0.084,Berkeley Earth,Regional Analysis
+1880,Russia,13.891,-0.009,0.08,Berkeley Earth,Regional Analysis
+1881,Russia,13.945,0.045,0.081,Berkeley Earth,Regional Analysis
+1882,Russia,13.781,-0.119,0.084,Berkeley Earth,Regional Analysis
+1883,Russia,13.892,-0.008,0.08,Berkeley Earth,Regional Analysis
+1884,Russia,13.911,0.011,0.08,Berkeley Earth,Regional Analysis
+1885,Russia,13.786,-0.114,0.083,Berkeley Earth,Regional Analysis
+1886,Russia,14.086,0.186,0.086,Berkeley Earth,Regional Analysis
+1887,Russia,13.549,-0.351,0.091,Berkeley Earth,Regional Analysis
+1888,Russia,13.576,-0.324,0.09,Berkeley Earth,Regional Analysis
+1889,Russia,13.671,-0.229,0.087,Berkeley Earth,Regional Analysis
+1890,Russia,13.293,-0.607,0.098,Berkeley Earth,Regional Analysis
+1891,Russia,14.141,0.241,0.087,Berkeley Earth,Regional Analysis
+1892,Russia,14.032,0.132,0.084,Berkeley Earth,Regional Analysis
+1893,Russia,13.893,-0.007,0.08,Berkeley Earth,Regional Analysis
+1894,Russia,14.117,0.217,0.086,Berkeley Earth,Regional Analysis
+1895,Russia,13.894,-0.006,0.08,Berkeley Earth,Regional Analysis
+1896,Russia,14.04,0.14,0.084,Berkeley Earth,Regional Analysis
+1897,Russia,13.522,-0.378,0.091,Berkeley Earth,Regional Analysis
+1898,Russia,13.539,-0.361,0.091,Berkeley Earth,Regional Analysis
+1899,Russia,13.962,0.062,0.082,Berkeley Earth,Regional Analysis
+1900,Russia,13.866,-0.034,0.081,Berkeley Earth,Regional Analysis
+1901,Russia,13.52,-0.38,0.091,Berkeley Earth,Regional Analysis
+1902,Russia,14.073,0.173,0.085,Berkeley Earth,Regional Analysis
+1903,Russia,13.891,-0.009,0.08,Berkeley Earth,Regional Analysis
+1904,Russia,13.67,-0.23,0.087,Berkeley Earth,Regional Analysis
+1905,Russia,14.078,0.178,0.085,Berkeley Earth,Regional Analysis
+1906,Russia,14.315,0.415,0.092,Berkeley Earth,Regional Analysis
+1907,Russia,14.208,0.308,0.089,Berkeley Earth,Regional Analysis
+1908,Russia,13.85,-0.05,0.082,Berkeley Earth,Regional Analysis
+1909,Russia,14.374,0.474,0.094,Berkeley Earth,Regional Analysis
+1910,Russia,14.131,0.231,0.087,Berkeley Earth,Regional Analysis
+1911,Russia,14.238,0.338,0.09,Berkeley Earth,Regional Analysis
+1912,Russia,13.783,-0.117,0.083,Berkeley Earth,Regional Analysis
+1913,Russia,13.986,0.086,0.083,Berkeley Earth,Regional Analysis
+1914,Russia,13.886,-0.014,0.08,Berkeley Earth,Regional Analysis
+1915,Russia,13.73,-0.17,0.085,Berkeley Earth,Regional Analysis
+1916,Russia,13.837,-0.063,0.082,Berkeley Earth,Regional Analysis
+1917,Russia,13.704,-0.196,0.086,Berkeley Earth,Regional Analysis
+1918,Russia,13.576,-0.324,0.09,Berkeley Earth,Regional Analysis
+1919,Russia,13.751,-0.149,0.084,Berkeley Earth,Regional Analysis
+1920,Russia,13.869,-0.031,0.081,Berkeley Earth,Regional Analysis
+1921,Russia,14.165,0.265,0.088,Berkeley Earth,Regional Analysis
+1922,Russia,13.725,-0.175,0.085,Berkeley Earth,Regional Analysis
+1923,Russia,14.118,0.218,0.087,Berkeley Earth,Regional Analysis
+1924,Russia,13.622,-0.278,0.088,Berkeley Earth,Regional Analysis
+1925,Russia,14.277,0.377,0.091,Berkeley Earth,Regional Analysis
+1926,Russia,13.799,-0.101,0.083,Berkeley Earth,Regional Analysis
+1927,Russia,14.003,0.103,0.083,Berkeley Earth,Regional Analysis
+1928,Russia,14.037,0.137,0.084,Berkeley Earth,Regional Analysis
+1929,Russia,13.767,-0.133,0.084,Berkeley Earth,Regional Analysis
+1930,Russia,13.937,0.037,0.081,Berkeley Earth,Regional Analysis
+1931,Russia,13.904,0.004,0.08,Berkeley Earth,Regional Analysis
+1932,Russia,13.92,0.02,0.081,Berkeley Earth,Regional Analysis
+1933,Russia,13.895,-0.005,0.08,Berkeley Earth,Regional Analysis
+1934,Russia,14.158,0.258,0.088,Berkeley Earth,Regional Analysis
+1935,Russia,13.882,-0.018,0.081,Berkeley Earth,Regional Analysis
+1936,Russia,14.328,0.428,0.093,Berkeley Earth,Regional Analysis
+1937,Russia,14.06,0.16,0.085,Berkeley Earth,Regional Analysis
+1938,Russia,14.27,0.37,0.091,Berkeley Earth,Regional Analysis
+1939,Russia,13.854,-0.046,0.081,Berkeley Earth,Regional Analysis
+1940,Russia,13.934,0.034,0.081,Berkeley Earth,Regional Analysis
+1941,Russia,14.156,0.256,0.088,Berkeley Earth,Regional Analysis
+1942,Russia,14.134,0.234,0.087,Berkeley Earth,Regional Analysis
+1943,Russia,14.413,0.513,0.095,Berkeley Earth,Regional Analysis
+1944,Russia,14.002,0.102,0.083,Berkeley Earth,Regional Analysis
+1945,Russia,14.296,0.396,0.092,Berkeley Earth,Regional Analysis
+1946,Russia,14.372,0.472,0.094,Berkeley Earth,Regional Analysis
+1947,Russia,14.18,0.28,0.088,Berkeley Earth,Regional Analysis
+1948,Russia,14.242,0.342,0.09,Berkeley Earth,Regional Analysis
+1949,Russia,14.431,0.531,0.096,Berkeley Earth,Regional Analysis
+1950,Russia,14.071,0.171,0.085,Berkeley Earth,Regional Analysis
+1951,Russia,13.717,-0.183,0.085,Berkeley Earth,Regional Analysis
+1952,Russia,14.241,0.341,0.09,Berkeley Earth,Regional Analysis
+1953,Russia,13.992,0.092,0.083,Berkeley Earth,Regional Analysis
+1954,Russia,14.096,0.196,0.086,Berkeley Earth,Regional Analysis
+1955,Russia,14.164,0.264,0.088,Berkeley Earth,Regional Analysis
+1956,Russia,14.006,0.106,0.083,Berkeley Earth,Regional Analysis
+1957,Russia,13.831,-0.069,0.082,Berkeley Earth,Regional Analysis
+1958,Russia,13.824,-0.076,0.082,Berkeley Earth,Regional Analysis
+1959,Russia,13.852,-0.048,0.081,Berkeley Earth,Regional Analysis
+1960,Russia,14.062,0.162,0.085,Berkeley Earth,Regional Analysis
+1961,Russia,13.895,-0.005,0.08,Berkeley Earth,Regional Analysis
+1962,Russia,14.0,0.1,0.083,Berkeley Earth,Regional Analysis
+1963,Russia,13.984,0.084,0.083,Berkeley Earth,Regional Analysis
+1964,Russia,13.963,0.063,0.082,Berkeley Earth,Regional Analysis
+1965,Russia,13.978,0.078,0.082,Berkeley Earth,Regional Analysis
+1966,Russia,14.038,0.138,0.084,Berkeley Earth,Regional Analysis
+1967,Russia,14.096,0.196,0.086,Berkeley Earth,Regional Analysis
+1968,Russia,13.771,-0.129,0.084,Berkeley Earth,Regional Analysis
+1969,Russia,13.996,0.096,0.083,Berkeley Earth,Regional Analysis
+1970,Russia,14.205,0.305,0.089,Berkeley Earth,Regional Analysis
+1971,Russia,14.007,0.107,0.083,Berkeley Earth,Regional Analysis
+1972,Russia,13.992,0.092,0.083,Berkeley Earth,Regional Analysis
+1973,Russia,13.898,-0.002,0.08,Berkeley Earth,Regional Analysis
+1974,Russia,14.131,0.231,0.087,Berkeley Earth,Regional Analysis
+1975,Russia,14.178,0.278,0.088,Berkeley Earth,Regional Analysis
+1976,Russia,14.105,0.205,0.086,Berkeley Earth,Regional Analysis
+1977,Russia,14.089,0.189,0.086,Berkeley Earth,Regional Analysis
+1978,Russia,14.276,0.376,0.091,Berkeley Earth,Regional Analysis
+1979,Russia,13.948,0.048,0.081,Berkeley Earth,Regional Analysis
+1980,Russia,14.102,0.202,0.086,Berkeley Earth,Regional Analysis
+1981,Russia,14.047,0.147,0.084,Berkeley Earth,Regional Analysis
+1982,Russia,14.18,0.28,0.088,Berkeley Earth,Regional Analysis
+1983,Russia,14.075,0.175,0.085,Berkeley Earth,Regional Analysis
+1984,Russia,14.183,0.283,0.088,Berkeley Earth,Regional Analysis
+1985,Russia,14.136,0.236,0.087,Berkeley Earth,Regional Analysis
+1986,Russia,14.251,0.351,0.091,Berkeley Earth,Regional Analysis
+1987,Russia,14.063,0.163,0.085,Berkeley Earth,Regional Analysis
+1988,Russia,14.368,0.468,0.094,Berkeley Earth,Regional Analysis
+1989,Russia,14.297,0.397,0.092,Berkeley Earth,Regional Analysis
+1990,Russia,14.362,0.462,0.094,Berkeley Earth,Regional Analysis
+1991,Russia,14.513,0.613,0.098,Berkeley Earth,Regional Analysis
+1992,Russia,14.679,0.779,0.103,Berkeley Earth,Regional Analysis
+1993,Russia,14.423,0.523,0.096,Berkeley Earth,Regional Analysis
+1994,Russia,14.479,0.579,0.097,Berkeley Earth,Regional Analysis
+1995,Russia,14.403,0.503,0.095,Berkeley Earth,Regional Analysis
+1996,Russia,14.349,0.449,0.093,Berkeley Earth,Regional Analysis
+1997,Russia,14.364,0.464,0.094,Berkeley Earth,Regional Analysis
+1998,Russia,14.718,0.818,0.105,Berkeley Earth,Regional Analysis
+1999,Russia,14.653,0.753,0.103,Berkeley Earth,Regional Analysis
+2000,Russia,14.546,0.646,0.099,Berkeley Earth,Regional Analysis
+2001,Russia,14.612,0.712,0.101,Berkeley Earth,Regional Analysis
+2002,Russia,14.748,0.848,0.105,Berkeley Earth,Regional Analysis
+2003,Russia,14.82,0.92,0.108,Berkeley Earth,Regional Analysis
+2004,Russia,14.904,1.004,0.11,Berkeley Earth,Regional Analysis
+2005,Russia,14.694,0.794,0.104,Berkeley Earth,Regional Analysis
+2006,Russia,14.735,0.835,0.105,Berkeley Earth,Regional Analysis
+2007,Russia,14.639,0.739,0.102,Berkeley Earth,Regional Analysis
+2008,Russia,14.761,0.861,0.106,Berkeley Earth,Regional Analysis
+2009,Russia,14.95,1.05,0.112,Berkeley Earth,Regional Analysis
+2010,Russia,14.94,1.04,0.111,Berkeley Earth,Regional Analysis
+2011,Russia,15.007,1.107,0.113,Berkeley Earth,Regional Analysis
+2012,Russia,14.84,0.94,0.108,Berkeley Earth,Regional Analysis
+2013,Russia,14.755,0.855,0.106,Berkeley Earth,Regional Analysis
+2014,Russia,15.053,1.153,0.115,Berkeley Earth,Regional Analysis
+2015,Russia,15.027,1.127,0.114,Berkeley Earth,Regional Analysis
+2016,Russia,15.101,1.201,0.116,Berkeley Earth,Regional Analysis
+2017,Russia,14.903,1.003,0.11,Berkeley Earth,Regional Analysis
+2018,Russia,15.09,1.19,0.116,Berkeley Earth,Regional Analysis
+2019,Russia,15.004,1.104,0.113,Berkeley Earth,Regional Analysis
+2020,Russia,15.0,1.1,0.113,Berkeley Earth,Regional Analysis
+2021,Russia,15.254,1.354,0.121,Berkeley Earth,Regional Analysis
+2022,Russia,15.238,1.338,0.12,Berkeley Earth,Regional Analysis
+2023,Russia,15.279,1.379,0.121,Berkeley Earth,Regional Analysis
+1850,Chennai,28.153,0.153,0.085,Berkeley Earth,Regional Analysis
+1851,Chennai,28.098,0.098,0.083,Berkeley Earth,Regional Analysis
+1852,Chennai,27.97,-0.03,0.081,Berkeley Earth,Regional Analysis
+1853,Chennai,28.015,0.015,0.08,Berkeley Earth,Regional Analysis
+1854,Chennai,27.956,-0.044,0.081,Berkeley Earth,Regional Analysis
+1855,Chennai,28.22,0.22,0.087,Berkeley Earth,Regional Analysis
+1856,Chennai,27.953,-0.047,0.081,Berkeley Earth,Regional Analysis
+1857,Chennai,27.976,-0.024,0.081,Berkeley Earth,Regional Analysis
+1858,Chennai,28.151,0.151,0.085,Berkeley Earth,Regional Analysis
+1859,Chennai,27.865,-0.135,0.084,Berkeley Earth,Regional Analysis
+1860,Chennai,28.05,0.05,0.081,Berkeley Earth,Regional Analysis
+1861,Chennai,27.951,-0.049,0.081,Berkeley Earth,Regional Analysis
+1862,Chennai,28.065,0.065,0.082,Berkeley Earth,Regional Analysis
+1863,Chennai,27.985,-0.015,0.08,Berkeley Earth,Regional Analysis
+1864,Chennai,27.947,-0.053,0.082,Berkeley Earth,Regional Analysis
+1865,Chennai,27.973,-0.027,0.081,Berkeley Earth,Regional Analysis
+1866,Chennai,27.875,-0.125,0.084,Berkeley Earth,Regional Analysis
+1867,Chennai,27.958,-0.042,0.081,Berkeley Earth,Regional Analysis
+1868,Chennai,28.076,0.076,0.082,Berkeley Earth,Regional Analysis
+1869,Chennai,27.937,-0.063,0.082,Berkeley Earth,Regional Analysis
+1870,Chennai,27.964,-0.036,0.081,Berkeley Earth,Regional Analysis
+1871,Chennai,28.046,0.046,0.081,Berkeley Earth,Regional Analysis
+1872,Chennai,28.12,0.12,0.084,Berkeley Earth,Regional Analysis
+1873,Chennai,28.111,0.111,0.083,Berkeley Earth,Regional Analysis
+1874,Chennai,28.078,0.078,0.082,Berkeley Earth,Regional Analysis
+1875,Chennai,28.13,0.13,0.084,Berkeley Earth,Regional Analysis
+1876,Chennai,28.056,0.056,0.082,Berkeley Earth,Regional Analysis
+1877,Chennai,27.911,-0.089,0.083,Berkeley Earth,Regional Analysis
+1878,Chennai,27.886,-0.114,0.083,Berkeley Earth,Regional Analysis
+1879,Chennai,28.014,0.014,0.08,Berkeley Earth,Regional Analysis
+1880,Chennai,27.869,-0.131,0.084,Berkeley Earth,Regional Analysis
+1881,Chennai,28.179,0.179,0.085,Berkeley Earth,Regional Analysis
+1882,Chennai,27.904,-0.096,0.083,Berkeley Earth,Regional Analysis
+1883,Chennai,27.923,-0.077,0.082,Berkeley Earth,Regional Analysis
+1884,Chennai,27.619,-0.381,0.091,Berkeley Earth,Regional Analysis
+1885,Chennai,27.693,-0.307,0.089,Berkeley Earth,Regional Analysis
+1886,Chennai,27.961,-0.039,0.081,Berkeley Earth,Regional Analysis
+1887,Chennai,27.851,-0.149,0.084,Berkeley Earth,Regional Analysis
+1888,Chennai,27.974,-0.026,0.081,Berkeley Earth,Regional Analysis
+1889,Chennai,28.064,0.064,0.082,Berkeley Earth,Regional Analysis
+1890,Chennai,27.942,-0.058,0.082,Berkeley Earth,Regional Analysis
+1891,Chennai,27.735,-0.265,0.088,Berkeley Earth,Regional Analysis
+1892,Chennai,28.337,0.337,0.09,Berkeley Earth,Regional Analysis
+1893,Chennai,27.988,-0.012,0.08,Berkeley Earth,Regional Analysis
+1894,Chennai,27.861,-0.139,0.084,Berkeley Earth,Regional Analysis
+1895,Chennai,27.772,-0.228,0.087,Berkeley Earth,Regional Analysis
+1896,Chennai,27.852,-0.148,0.084,Berkeley Earth,Regional Analysis
+1897,Chennai,28.017,0.017,0.081,Berkeley Earth,Regional Analysis
+1898,Chennai,28.012,0.012,0.08,Berkeley Earth,Regional Analysis
+1899,Chennai,28.401,0.401,0.092,Berkeley Earth,Regional Analysis
+1900,Chennai,28.27,0.27,0.088,Berkeley Earth,Regional Analysis
+1901,Chennai,27.968,-0.032,0.081,Berkeley Earth,Regional Analysis
+1902,Chennai,27.937,-0.063,0.082,Berkeley Earth,Regional Analysis
+1903,Chennai,28.207,0.207,0.086,Berkeley Earth,Regional Analysis
+1904,Chennai,28.073,0.073,0.082,Berkeley Earth,Regional Analysis
+1905,Chennai,28.166,0.166,0.085,Berkeley Earth,Regional Analysis
+1906,Chennai,27.94,-0.06,0.082,Berkeley Earth,Regional Analysis
+1907,Chennai,28.116,0.116,0.083,Berkeley Earth,Regional Analysis
+1908,Chennai,28.178,0.178,0.085,Berkeley Earth,Regional Analysis
+1909,Chennai,27.826,-0.174,0.085,Berkeley Earth,Regional Analysis
+1910,Chennai,27.826,-0.174,0.085,Berkeley Earth,Regional Analysis
+1911,Chennai,28.066,0.066,0.082,Berkeley Earth,Regional Analysis
+1912,Chennai,28.03,0.03,0.081,Berkeley Earth,Regional Analysis
+1913,Chennai,27.968,-0.032,0.081,Berkeley Earth,Regional Analysis
+1914,Chennai,27.885,-0.115,0.083,Berkeley Earth,Regional Analysis
+1915,Chennai,28.081,0.081,0.082,Berkeley Earth,Regional Analysis
+1916,Chennai,28.273,0.273,0.088,Berkeley Earth,Regional Analysis
+1917,Chennai,27.692,-0.308,0.089,Berkeley Earth,Regional Analysis
+1918,Chennai,28.191,0.191,0.086,Berkeley Earth,Regional Analysis
+1919,Chennai,28.156,0.156,0.085,Berkeley Earth,Regional Analysis
+1920,Chennai,28.246,0.246,0.087,Berkeley Earth,Regional Analysis
+1921,Chennai,28.094,0.094,0.083,Berkeley Earth,Regional Analysis
+1922,Chennai,27.838,-0.162,0.085,Berkeley Earth,Regional Analysis
+1923,Chennai,28.447,0.447,0.093,Berkeley Earth,Regional Analysis
+1924,Chennai,28.219,0.219,0.087,Berkeley Earth,Regional Analysis
+1925,Chennai,28.079,0.079,0.082,Berkeley Earth,Regional Analysis
+1926,Chennai,28.076,0.076,0.082,Berkeley Earth,Regional Analysis
+1927,Chennai,28.083,0.083,0.082,Berkeley Earth,Regional Analysis
+1928,Chennai,27.732,-0.268,0.088,Berkeley Earth,Regional Analysis
+1929,Chennai,27.772,-0.228,0.087,Berkeley Earth,Regional Analysis
+1930,Chennai,27.965,-0.035,0.081,Berkeley Earth,Regional Analysis
+1931,Chennai,27.89,-0.11,0.083,Berkeley Earth,Regional Analysis
+1932,Chennai,27.773,-0.227,0.087,Berkeley Earth,Regional Analysis
+1933,Chennai,28.148,0.148,0.084,Berkeley Earth,Regional Analysis
+1934,Chennai,27.957,-0.043,0.081,Berkeley Earth,Regional Analysis
+1935,Chennai,28.167,0.167,0.085,Berkeley Earth,Regional Analysis
+1936,Chennai,28.284,0.284,0.089,Berkeley Earth,Regional Analysis
+1937,Chennai,28.166,0.166,0.085,Berkeley Earth,Regional Analysis
+1938,Chennai,28.151,0.151,0.085,Berkeley Earth,Regional Analysis
+1939,Chennai,28.07,0.07,0.082,Berkeley Earth,Regional Analysis
+1940,Chennai,27.917,-0.083,0.082,Berkeley Earth,Regional Analysis
+1941,Chennai,28.343,0.343,0.09,Berkeley Earth,Regional Analysis
+1942,Chennai,28.191,0.191,0.086,Berkeley Earth,Regional Analysis
+1943,Chennai,27.964,-0.036,0.081,Berkeley Earth,Regional Analysis
+1944,Chennai,28.038,0.038,0.081,Berkeley Earth,Regional Analysis
+1945,Chennai,28.12,0.12,0.084,Berkeley Earth,Regional Analysis
+1946,Chennai,27.951,-0.049,0.081,Berkeley Earth,Regional Analysis
+1947,Chennai,28.203,0.203,0.086,Berkeley Earth,Regional Analysis
+1948,Chennai,28.129,0.129,0.084,Berkeley Earth,Regional Analysis
+1949,Chennai,28.384,0.384,0.092,Berkeley Earth,Regional Analysis
+1950,Chennai,28.021,0.021,0.081,Berkeley Earth,Regional Analysis
+1951,Chennai,27.982,-0.018,0.081,Berkeley Earth,Regional Analysis
+1952,Chennai,28.019,0.019,0.081,Berkeley Earth,Regional Analysis
+1953,Chennai,28.144,0.144,0.084,Berkeley Earth,Regional Analysis
+1954,Chennai,28.177,0.177,0.085,Berkeley Earth,Regional Analysis
+1955,Chennai,28.01,0.01,0.08,Berkeley Earth,Regional Analysis
+1956,Chennai,28.08,0.08,0.082,Berkeley Earth,Regional Analysis
+1957,Chennai,27.837,-0.163,0.085,Berkeley Earth,Regional Analysis
+1958,Chennai,28.226,0.226,0.087,Berkeley Earth,Regional Analysis
+1959,Chennai,28.169,0.169,0.085,Berkeley Earth,Regional Analysis
+1960,Chennai,28.144,0.144,0.084,Berkeley Earth,Regional Analysis
+1961,Chennai,28.088,0.088,0.083,Berkeley Earth,Regional Analysis
+1962,Chennai,28.069,0.069,0.082,Berkeley Earth,Regional Analysis
+1963,Chennai,28.056,0.056,0.082,Berkeley Earth,Regional Analysis
+1964,Chennai,28.004,0.004,0.08,Berkeley Earth,Regional Analysis
+1965,Chennai,28.209,0.209,0.086,Berkeley Earth,Regional Analysis
+1966,Chennai,28.153,0.153,0.085,Berkeley Earth,Regional Analysis
+1967,Chennai,28.249,0.249,0.087,Berkeley Earth,Regional Analysis
+1968,Chennai,28.294,0.294,0.089,Berkeley Earth,Regional Analysis
+1969,Chennai,28.163,0.163,0.085,Berkeley Earth,Regional Analysis
+1970,Chennai,27.93,-0.07,0.082,Berkeley Earth,Regional Analysis
+1971,Chennai,28.138,0.138,0.084,Berkeley Earth,Regional Analysis
+1972,Chennai,28.074,0.074,0.082,Berkeley Earth,Regional Analysis
+1973,Chennai,28.047,0.047,0.081,Berkeley Earth,Regional Analysis
+1974,Chennai,28.074,0.074,0.082,Berkeley Earth,Regional Analysis
+1975,Chennai,28.047,0.047,0.081,Berkeley Earth,Regional Analysis
+1976,Chennai,28.012,0.012,0.08,Berkeley Earth,Regional Analysis
+1977,Chennai,28.032,0.032,0.081,Berkeley Earth,Regional Analysis
+1978,Chennai,28.006,0.006,0.08,Berkeley Earth,Regional Analysis
+1979,Chennai,28.253,0.253,0.088,Berkeley Earth,Regional Analysis
+1980,Chennai,28.008,0.008,0.08,Berkeley Earth,Regional Analysis
+1981,Chennai,28.033,0.033,0.081,Berkeley Earth,Regional Analysis
+1982,Chennai,28.109,0.109,0.083,Berkeley Earth,Regional Analysis
+1983,Chennai,28.186,0.186,0.086,Berkeley Earth,Regional Analysis
+1984,Chennai,28.149,0.149,0.084,Berkeley Earth,Regional Analysis
+1985,Chennai,28.34,0.34,0.09,Berkeley Earth,Regional Analysis
+1986,Chennai,28.275,0.275,0.088,Berkeley Earth,Regional Analysis
+1987,Chennai,28.369,0.369,0.091,Berkeley Earth,Regional Analysis
+1988,Chennai,28.146,0.146,0.084,Berkeley Earth,Regional Analysis
+1989,Chennai,28.171,0.171,0.085,Berkeley Earth,Regional Analysis
+1990,Chennai,28.313,0.313,0.089,Berkeley Earth,Regional Analysis
+1991,Chennai,28.21,0.21,0.086,Berkeley Earth,Regional Analysis
+1992,Chennai,28.447,0.447,0.093,Berkeley Earth,Regional Analysis
+1993,Chennai,28.333,0.333,0.09,Berkeley Earth,Regional Analysis
+1994,Chennai,28.298,0.298,0.089,Berkeley Earth,Regional Analysis
+1995,Chennai,28.375,0.375,0.091,Berkeley Earth,Regional Analysis
+1996,Chennai,28.292,0.292,0.089,Berkeley Earth,Regional Analysis
+1997,Chennai,28.272,0.272,0.088,Berkeley Earth,Regional Analysis
+1998,Chennai,28.405,0.405,0.092,Berkeley Earth,Regional Analysis
+1999,Chennai,28.266,0.266,0.088,Berkeley Earth,Regional Analysis
+2000,Chennai,28.468,0.468,0.094,Berkeley Earth,Regional Analysis
+2001,Chennai,28.415,0.415,0.092,Berkeley Earth,Regional Analysis
+2002,Chennai,28.524,0.524,0.096,Berkeley Earth,Regional Analysis
+2003,Chennai,28.526,0.526,0.096,Berkeley Earth,Regional Analysis
+2004,Chennai,28.519,0.519,0.096,Berkeley Earth,Regional Analysis
+2005,Chennai,28.517,0.517,0.096,Berkeley Earth,Regional Analysis
+2006,Chennai,28.536,0.536,0.096,Berkeley Earth,Regional Analysis
+2007,Chennai,28.59,0.59,0.098,Berkeley Earth,Regional Analysis
+2008,Chennai,28.578,0.578,0.097,Berkeley Earth,Regional Analysis
+2009,Chennai,28.521,0.521,0.096,Berkeley Earth,Regional Analysis
+2010,Chennai,28.452,0.452,0.094,Berkeley Earth,Regional Analysis
+2011,Chennai,28.581,0.581,0.097,Berkeley Earth,Regional Analysis
+2012,Chennai,28.509,0.509,0.095,Berkeley Earth,Regional Analysis
+2013,Chennai,28.488,0.488,0.095,Berkeley Earth,Regional Analysis
+2014,Chennai,28.572,0.572,0.097,Berkeley Earth,Regional Analysis
+2015,Chennai,28.551,0.551,0.097,Berkeley Earth,Regional Analysis
+2016,Chennai,28.62,0.62,0.099,Berkeley Earth,Regional Analysis
+2017,Chennai,28.698,0.698,0.101,Berkeley Earth,Regional Analysis
+2018,Chennai,28.631,0.631,0.099,Berkeley Earth,Regional Analysis
+2019,Chennai,28.704,0.704,0.101,Berkeley Earth,Regional Analysis
+2020,Chennai,28.732,0.732,0.102,Berkeley Earth,Regional Analysis
+2021,Chennai,28.749,0.749,0.102,Berkeley Earth,Regional Analysis
+2022,Chennai,28.821,0.821,0.105,Berkeley Earth,Regional Analysis
+2023,Chennai,28.825,0.825,0.105,Berkeley Earth,Regional Analysis
