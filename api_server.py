@@ -41,6 +41,8 @@ app.add_middleware(
         "http://localhost:3001",
         "https://*.vercel.app",  # Vercel deployments
         "https://climate-gpt.vercel.app",  # Your specific Vercel domain
+        "https://*.onrender.com",  # Render deployments
+        "https://climate-gpt-api.onrender.com",  # Your specific Render domain
     ],
     allow_credentials=True,
     allow_methods=["*"],
